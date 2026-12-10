@@ -1,0 +1,45 @@
+{
+  "name": "framestack-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "MCP server for FrameStack: search & compare 115+ evidence-verified AI video editing tools, MCP servers, APIs, and CLI workflows",
+  "bin": {
+    "framestack-mcp": "./bin/framestack-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "data",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/smoke.test.mjs",
+    "sync": "node scripts/sync.mjs"
+  },
+  "homepage": "https://framestack.tools",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Player-YN/framestack-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Player-YN/framestack-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "framestack",
+    "ai-video-editing",
+    "video-editing",
+    "claude",
+    "cursor",
+    "codex"
+  ],
+  "author": "ExGrowth LLC",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  }
+}
