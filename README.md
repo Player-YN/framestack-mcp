@@ -3,9 +3,11 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Node.js >= 18](https://img.shields.io/badge/Node.js-%3E%3D18-brightgreen.svg)](https://nodejs.org/)
 [![MCP Server](https://img.shields.io/badge/MCP-Stdio-purple.svg)](https://modelcontextprotocol.io/)
-[![FrameStack](https://img.shields.io/badge/Catalog-framestack.tools-orange.svg)](https://framestack.tools)
+[![FrameStack Directory](https://framestack.tools/api/badge/kling-o1)](https://framestack.tools)
+[![FrameStack Catalog](https://img.shields.io/badge/Catalog-117%20Tools%20%7C%20framestack.tools-orange.svg)](https://framestack.tools)
+[![Player-YN/framestack-mcp MCP server](https://glama.ai/mcp/servers/Player-YN/framestack-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Player-YN/framestack-mcp)
 
-Official open-source Model Context Protocol (MCP) server for **[FrameStack](https://framestack.tools)** — search, inspect, and compare **115+ evidence-verified AI video editing tools, MCP servers, agent skills, APIs, and CLI workflows**.
+Official open-source Model Context Protocol (MCP) server for **[FrameStack](https://framestack.tools)** — search, inspect, and compare **117 evidence-verified AI video editing tools, MCP servers, agent skills, APIs, and CLI workflows**.
 
 Every tool attribute in FrameStack (`controlSurface`, `exports`, `autonomy`, `freeTier`, `pricingModel`, `openSource`) is backed by verbatim evidence snippets from official vendor documentation and pricing pages.
 
@@ -76,6 +78,10 @@ Add to your `claude_desktop_config.json`:
 }
 ```
 
+## Try It on Glama
+
+You can browse `framestack-mcp`'s tool definitions, check its quality score, and test the server online with MCP Inspector via its [Glama MCP Server listing](https://glama.ai/mcp/servers/Player-YN/framestack-mcp).
+
 ## Example Prompts
 
 - *"Use framestack to find open-source video editing tools with an MCP server or CLI that export to Premiere XML."*
@@ -103,6 +109,9 @@ node scripts/sync.mjs --remote
 ## Links
 
 - **FrameStack Directory**: [https://framestack.tools](https://framestack.tools)
+- **Side-by-Side Tool Comparisons**: [https://framestack.tools/compare](https://framestack.tools/compare)
+- **Video Editing MCP Servers**: [https://framestack.tools/category/mcp-servers](https://framestack.tools/category/mcp-servers)
+- **Awesome AI Video Agents List**: [https://github.com/Player-YN/awesome-ai-video-agents](https://github.com/Player-YN/awesome-ai-video-agents)
 - **Built by ExGrowth**: [https://exgrowth.tech](https://exgrowth.tech)
 - **OutboundMCP**: [https://outboundmcp.com](https://outboundmcp.com)
 

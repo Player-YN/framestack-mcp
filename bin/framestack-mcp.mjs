@@ -448,7 +448,7 @@ const TOOL_DEFINITIONS = [
   {
     name: "search_video_tools",
     description:
-      "Search and filter 115+ evidence-verified AI video editing tools, MCP servers, agent skills, APIs, and CLI workflows from FrameStack.",
+      "Search and filter 117 evidence-verified AI video editing tools, MCP servers, agent skills, APIs, and CLI workflows from FrameStack.",
     inputSchema: {
       type: "object",
       properties: {

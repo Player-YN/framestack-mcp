@@ -1,12 +1,12 @@
 {
   "source": "https://framestack.tools",
   "syncedFrom": "local-framestack-repo",
-  "syncedAt": "2026-12-10",
+  "syncedAt": "2026-12-11",
   "stats": {
-    "tools": 115,
+    "tools": 117,
     "hubs": 11,
     "curatedPairs": 24,
-    "comparePairs": 89
+    "comparePairs": 91
   },
   "hubs": [
     {
@@ -78,7 +78,7 @@
       "titleZh": "去静音与自动粗剪",
       "keyword": "remove silence from video automatically",
       "intro": "Tools that detect silences, filler words and bad takes and produce a jump-cut rough edit in seconds, often as an editable NLE timeline.",
-      "toolCount": 9,
+      "toolCount": 10,
       "url": "https://framestack.tools/category/silence-cutters"
     },
     {
@@ -96,7 +96,7 @@
       "titleZh": "提示词成片 Agent",
       "keyword": "AI video agent from script",
       "intro": "Agents that take a prompt, script, URL or slides and assemble a full edit — scenes, B-roll, voice-over and captions — that you then refine.",
-      "toolCount": 10,
+      "toolCount": 11,
       "url": "https://framestack.tools/category/prompt-to-video"
     },
     {
@@ -757,6 +757,13 @@
       "curated": false
     },
     {
+      "a": "reelpeat",
+      "b": "showtime",
+      "slug": "reelpeat-vs-showtime",
+      "url": "https://framestack.tools/compare/reelpeat-vs-showtime",
+      "curated": false
+    },
+    {
       "a": "rendi",
       "b": "json2video",
       "slug": "rendi-vs-json2video",
@@ -803,6 +810,13 @@
       "b": "eddie",
       "slug": "shotcut-mcp-vs-eddie",
       "url": "https://framestack.tools/compare/shotcut-mcp-vs-eddie",
+      "curated": false
+    },
+    {
+      "a": "silencecut-caption",
+      "b": "auto-editor",
+      "slug": "silencecut-caption-vs-auto-editor",
+      "url": "https://framestack.tools/compare/silencecut-caption-vs-auto-editor",
       "curated": false
     },
     {
@@ -1713,6 +1727,67 @@
           }
         ]
       }
+    },
+    {
+      "slug": "silencecut-caption",
+      "name": "SilenceCut Caption",
+      "url": "https://trickapples.gumroad.com/l/silencecut-caption",
+      "pricingUrl": "https://trickapples.gumroad.com/l/silencecut-caption",
+      "framestackUrl": "https://framestack.tools/tools/silencecut-caption",
+      "alternativesUrl": "https://framestack.tools/alternatives/silencecut-caption",
+      "summary": "Windows 11 desktop tool by miyabix for offline silence cutting and Whisper.cpp auto-captioning, exporting editable FCP7 XML and CMX3600 EDL timelines plus re-timed SRT subtitles for Premiere Pro and DaVinci Resolve.",
+      "summaryZh": "miyabix 开发的 Windows 11 本地桌面工具，通过离线 Whisper.cpp 自动检测静音与生成字幕，支持导出 Premiere Pro 与达芬奇可编辑 FCP7 XML / CMX3600 EDL 时间线及同步 SRT 字幕，一次性买断无订阅。",
+      "categories": [
+        "silence-cutters"
+      ],
+      "controlSurface": [
+        "app"
+      ],
+      "autonomy": "assist",
+      "editOps": [
+        "silence-removal",
+        "captions",
+        "transcription"
+      ],
+      "inputs": [
+        "video"
+      ],
+      "exports": [
+        "xml-premiere",
+        "edl",
+        "xml",
+        "premiere",
+        "resolve"
+      ],
+      "hosting": [
+        "desktop",
+        "local-desktop"
+      ],
+      "pricingModel": [
+        "one-time"
+      ],
+      "freeTier": false,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=_iAwBrfiVgA",
+        "source": "linked in official product description on https://trickapples.gumroad.com/l/silencecut-caption",
+        "license": "YouTube standard license; embed only"
+      },
+      "evidence": {
+        "controlSurface:app": "A one-time purchase for Windows 11 — no subscription.",
+        "exports:xml-premiere": "Timeline export for your editor — export the result as FCP7 XML or CMX3600 EDL for Premiere Pro and DaVinci Resolve",
+        "exports:edl": "Timeline export for your editor — export the result as FCP7 XML or CMX3600 EDL for Premiere Pro and DaVinci Resolve",
+        "exports:xml": "Timeline export for your editor — export the result as FCP7 XML or CMX3600 EDL for Premiere Pro and DaVinci Resolve",
+        "exports:premiere": "Timeline export for your editor — export the result as FCP7 XML or CMX3600 EDL for Premiere Pro and DaVinci Resolve",
+        "exports:resolve": "Timeline export for your editor — export the result as FCP7 XML or CMX3600 EDL for Premiere Pro and DaVinci Resolve",
+        "autonomy": "Automatically detects the silent gaps in your videos, lets you review and adjust the cuts, and exports an editable timeline for Premiere Pro or DaVinci Resolve. It also generates subtitles (SRT) that are re-timed to the cut timeline."
+      },
+      "agent_features_since": null,
+      "agent_features_source": null,
+      "verified_at": "2026-12-10"
     },
     {
       "slug": "capcut-mcp",
@@ -5470,6 +5545,52 @@
       "agent_features_since": null,
       "agent_features_source": null,
       "verified_at": "2026-11-04"
+    },
+    {
+      "slug": "reelpeat",
+      "name": "Reelpeat",
+      "url": "https://www.reelpeat.com/",
+      "pricingUrl": "https://www.reelpeat.com/pricing",
+      "framestackUrl": "https://framestack.tools/tools/reelpeat",
+      "alternativesUrl": "https://framestack.tools/alternatives/reelpeat",
+      "summary": "Standalone Chinese-interface AI product-video workspace for ecommerce sellers that starts from product links or images and lets teams review scripts and storyboards before video generation.",
+      "summaryZh": "面向电商卖家的独立中文界面 AI 商品视频工作台，支持从商品链接或图片起步，在视频生成前审阅和调整脚本与分镜，按积分预估并在生成成功后结算。",
+      "categories": [
+        "prompt-to-video"
+      ],
+      "controlSurface": [
+        "app"
+      ],
+      "autonomy": "copilot",
+      "editOps": [
+        "storyboard",
+        "generate"
+      ],
+      "inputs": [
+        "url",
+        "image",
+        "script"
+      ],
+      "exports": [],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "credits"
+      ],
+      "freeTier": null,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": null,
+      "evidence": {
+        "controlSurface:app": "Paste a TikTok video link. We break down its structure, swap the product, and rebuild the storyboard into a launch-ready video.",
+        "autonomy": "Replace the source content with your product, real-life scenes, and an ad-ready rhythm while retaining the viral structure.",
+        "pricingModel:credits": "Confirm the estimate and reserve credits before generation. Successful shots are settled by actual use; unused credits are released."
+      },
+      "agent_features_since": null,
+      "agent_features_source": null,
+      "verified_at": "2026-12-11"
     },
     {
       "slug": "revid",
