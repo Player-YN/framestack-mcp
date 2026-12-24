@@ -50,7 +50,14 @@ function extractHubs(hubsTs) {
   return sandbox.hubs;
 }
 
-function extractPairSeeds(catalogTs) {
+function extractPairSeeds(catalogTs, repoDir) {
+  if (repoDir) {
+    const compareConfigPath = path.join(repoDir, "src", "data", "compare-config.json");
+    if (fs.existsSync(compareConfigPath)) {
+      const cfg = JSON.parse(fs.readFileSync(compareConfigPath, "utf8"));
+      if (Array.isArray(cfg?.pairSeeds)) return cfg.pairSeeds;
+    }
+  }
   const match = catalogTs.match(/const\s+pairSeeds\s*:\s*ComparePair\[\]\s*=\s*(\[[\s\S]*?\]);/);
   if (!match) return [];
   const sandbox = {};
@@ -138,7 +145,7 @@ function syncFromLocal(repo) {
     url: `${BASE_URL}/category/${hub.slug}`,
   }));
 
-  const pairSeeds = extractPairSeeds(catalogTs);
+  const pairSeeds = extractPairSeeds(catalogTs, repo.dir);
   const curatedPairs = pairSeeds
     .filter((p) => bySlug.has(p.a) && bySlug.has(p.b))
     .map((p) => ({

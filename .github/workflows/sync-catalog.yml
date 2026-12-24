@@ -1,0 +1,81 @@
+name: Sync Catalog from FrameStack
+
+on:
+  repository_dispatch:
+    types: [sync_catalog]
+  schedule:
+    # Weekly Monday 09:00 UTC fallback sync
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+    inputs:
+      publish_npm:
+        description: "Publish patch version to npm if NPM_TOKEN is configured and catalog changed"
+        required: false
+        default: false
+        type: boolean
+
+concurrency:
+  group: framestack-mcp-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout framestack-mcp
+        uses: actions/checkout@v4
+        with:
+          path: framestack-mcp
+
+      - name: Checkout Player-YN/framestack
+        uses: actions/checkout@v4
+        with:
+          repository: Player-YN/framestack
+          path: framestack
+          token: ${{ secrets.FRAMESTACK_READ_PAT || secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          registry-url: "https://registry.npmjs.org"
+
+      - name: Install framestack-mcp dependencies
+        working-directory: framestack-mcp
+        run: npm ci
+
+      - name: Sync catalog.json and run smoke tests
+        working-directory: framestack-mcp
+        run: |
+          node scripts/sync.mjs --source ../framestack
+          npm test
+
+      - name: Commit updated data/catalog.json if changed
+        id: commit
+        working-directory: framestack-mcp
+        run: |
+          if git diff --quiet data/catalog.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No changes in data/catalog.json."
+          else
+            git config user.name "FrameStack Sync Bot"
+            git config user.email "contact@framestack.tools"
+            git add data/catalog.json
+            git commit -m "chore(catalog): sync catalog.json from Player-YN/framestack"
+            git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Optional npm patch publish
+        if: steps.commit.outputs.changed == 'true' && inputs.publish_npm == true && secrets.NPM_TOKEN != ''
+        working-directory: framestack-mcp
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          npm version patch -m "chore(release): %s catalog sync"
+          npm publish --access public
+          git push origin HEAD:main --follow-tags

@@ -3,10 +3,10 @@
   "syncedFrom": "local-framestack-repo",
   "syncedAt": "2026-12-24",
   "stats": {
-    "tools": 153,
+    "tools": 219,
     "hubs": 11,
-    "curatedPairs": 25,
-    "comparePairs": 127
+    "curatedPairs": 40,
+    "comparePairs": 185
   },
   "hubs": [
     {
@@ -24,7 +24,7 @@
       "titleZh": "Agent 原生剪辑器",
       "keyword": "AI video editor for agents",
       "intro": "Editors built so that an AI agent — Claude Code, Codex, Cursor, ChatGPT — can read and change the timeline directly, usually over MCP, with a human-visible editor for review.",
-      "toolCount": 19,
+      "toolCount": 25,
       "url": "https://framestack.tools/category/agent-native-editors"
     },
     {
@@ -33,7 +33,7 @@
       "titleZh": "剪辑 MCP 服务器",
       "keyword": "video editing MCP server",
       "intro": "MCP servers that let an AI agent operate Premiere Pro, DaVinci Resolve, CapCut, FFmpeg or a cloud editing API through typed tool calls.",
-      "toolCount": 58,
+      "toolCount": 86,
       "url": "https://framestack.tools/category/mcp-servers"
     },
     {
@@ -42,7 +42,7 @@
       "titleZh": "编程 Agent 视频技能",
       "keyword": "Claude Code video editing skill",
       "intro": "Installable skills and CLI toolkits that teach a coding agent to transcribe, cut, caption and render footage on your machine.",
-      "toolCount": 19,
+      "toolCount": 46,
       "url": "https://framestack.tools/category/agent-skills"
     },
     {
@@ -51,7 +51,7 @@
       "titleZh": "程序化视频框架",
       "keyword": "programmatic video framework",
       "intro": "Libraries where the video is code — React, HTML, TypeScript, Python or JSON — which makes them the natural output format for an agent that writes software.",
-      "toolCount": 11,
+      "toolCount": 22,
       "url": "https://framestack.tools/category/code-frameworks"
     },
     {
@@ -60,7 +60,7 @@
       "titleZh": "视频编辑 API 与 SDK",
       "keyword": "video editing API",
       "intro": "Cloud render APIs, embeddable editor SDKs and video-understanding APIs that a backend or agent can call to build edits at scale.",
-      "toolCount": 32,
+      "toolCount": 40,
       "url": "https://framestack.tools/category/video-apis"
     },
     {
@@ -69,7 +69,7 @@
       "titleZh": "Premiere/达芬奇/FCP AI 插件",
       "keyword": "AI plugin for Premiere Pro",
       "intro": "Plugins, panels and companion apps that automate work inside a professional NLE — silence cuts, multicam, captions, selects — or hand an AI rough cut back as XML.",
-      "toolCount": 17,
+      "toolCount": 25,
       "url": "https://framestack.tools/category/nle-plugins"
     },
     {
@@ -78,7 +78,7 @@
       "titleZh": "去静音与自动粗剪",
       "keyword": "remove silence from video automatically",
       "intro": "Tools that detect silences, filler words and bad takes and produce a jump-cut rough edit in seconds, often as an editable NLE timeline.",
-      "toolCount": 10,
+      "toolCount": 13,
       "url": "https://framestack.tools/category/silence-cutters"
     },
     {
@@ -87,7 +87,7 @@
       "titleZh": "自动字幕·切片·横转竖",
       "keyword": "AI clip long video into shorts",
       "intro": "Autopilot tools that turn a long video, podcast or stream into captioned, reframed vertical clips — many now with APIs and MCP servers for agents.",
-      "toolCount": 28,
+      "toolCount": 40,
       "url": "https://framestack.tools/category/captions-shorts"
     },
     {
@@ -96,7 +96,7 @@
       "titleZh": "提示词成片 Agent",
       "keyword": "AI video agent from script",
       "intro": "Agents that take a prompt, script, URL or slides and assemble a full edit — scenes, B-roll, voice-over and captions — that you then refine.",
-      "toolCount": 20,
+      "toolCount": 29,
       "url": "https://framestack.tools/category/prompt-to-video"
     },
     {
@@ -105,7 +105,7 @@
       "titleZh": "生成式视频编辑",
       "keyword": "edit video with AI prompt",
       "intro": "Models and apps that change what is inside a shot — remove objects, relight, new angle, extend a clip — from a text prompt, without masks or keyframes.",
-      "toolCount": 18,
+      "toolCount": 31,
       "url": "https://framestack.tools/category/generative-edit"
     }
   ],
@@ -283,6 +283,111 @@
       "b": "manim-mcp",
       "slug": "mcp-for-blender-vs-manim-mcp",
       "url": "https://framestack.tools/compare/mcp-for-blender-vs-manim-mcp",
+      "curated": true
+    },
+    {
+      "a": "wan-video",
+      "b": "kling-o1",
+      "slug": "wan-video-vs-kling-o1",
+      "url": "https://framestack.tools/compare/wan-video-vs-kling-o1",
+      "curated": true
+    },
+    {
+      "a": "vidu",
+      "b": "kling-o1",
+      "slug": "vidu-vs-kling-o1",
+      "url": "https://framestack.tools/compare/vidu-vs-kling-o1",
+      "curated": true
+    },
+    {
+      "a": "pixverse",
+      "b": "hailuo-ai",
+      "slug": "pixverse-vs-hailuo-ai",
+      "url": "https://framestack.tools/compare/pixverse-vs-hailuo-ai",
+      "curated": true
+    },
+    {
+      "a": "wan-video",
+      "b": "seedance",
+      "slug": "wan-video-vs-seedance",
+      "url": "https://framestack.tools/compare/wan-video-vs-seedance",
+      "curated": true
+    },
+    {
+      "a": "replicate",
+      "b": "fal-ai",
+      "slug": "replicate-vs-fal-ai",
+      "url": "https://framestack.tools/compare/replicate-vs-fal-ai",
+      "curated": true
+    },
+    {
+      "a": "wavespeed-ai",
+      "b": "fal-ai",
+      "slug": "wavespeed-ai-vs-fal-ai",
+      "url": "https://framestack.tools/compare/wavespeed-ai-vs-fal-ai",
+      "curated": true
+    },
+    {
+      "a": "sync-labs",
+      "b": "heygen",
+      "slug": "sync-labs-vs-heygen",
+      "url": "https://framestack.tools/compare/sync-labs-vs-heygen",
+      "curated": true
+    },
+    {
+      "a": "manim",
+      "b": "remotion",
+      "slug": "manim-vs-remotion",
+      "url": "https://framestack.tools/compare/manim-vs-remotion",
+      "curated": true
+    },
+    {
+      "a": "openmotion",
+      "b": "opencut",
+      "slug": "openmotion-vs-opencut",
+      "url": "https://framestack.tools/compare/openmotion-vs-opencut",
+      "curated": true
+    },
+    {
+      "a": "autoclip",
+      "b": "opus-clip",
+      "slug": "autoclip-vs-opus-clip",
+      "url": "https://framestack.tools/compare/autoclip-vs-opus-clip",
+      "curated": true
+    },
+    {
+      "a": "openshorts",
+      "b": "opus-clip",
+      "slug": "openshorts-vs-opus-clip",
+      "url": "https://framestack.tools/compare/openshorts-vs-opus-clip",
+      "curated": true
+    },
+    {
+      "a": "after-effects-mcp",
+      "b": "premiere-mcp",
+      "slug": "after-effects-mcp-vs-premiere-mcp",
+      "url": "https://framestack.tools/compare/after-effects-mcp-vs-premiere-mcp",
+      "curated": true
+    },
+    {
+      "a": "video-shotcraft",
+      "b": "claude-remotion-skill",
+      "slug": "video-shotcraft-vs-claude-remotion-skill",
+      "url": "https://framestack.tools/compare/video-shotcraft-vs-claude-remotion-skill",
+      "curated": true
+    },
+    {
+      "a": "losslesscut",
+      "b": "auto-editor",
+      "slug": "losslesscut-vs-auto-editor",
+      "url": "https://framestack.tools/compare/losslesscut-vs-auto-editor",
+      "curated": true
+    },
+    {
+      "a": "topaz-video",
+      "b": "cleanplate-ai",
+      "slug": "topaz-video-vs-cleanplate-ai",
+      "url": "https://framestack.tools/compare/topaz-video-vs-cleanplate-ai",
       "curated": true
     }
   ],
@@ -463,6 +568,111 @@
       "curated": true
     },
     {
+      "a": "wan-video",
+      "b": "kling-o1",
+      "slug": "wan-video-vs-kling-o1",
+      "url": "https://framestack.tools/compare/wan-video-vs-kling-o1",
+      "curated": true
+    },
+    {
+      "a": "vidu",
+      "b": "kling-o1",
+      "slug": "vidu-vs-kling-o1",
+      "url": "https://framestack.tools/compare/vidu-vs-kling-o1",
+      "curated": true
+    },
+    {
+      "a": "pixverse",
+      "b": "hailuo-ai",
+      "slug": "pixverse-vs-hailuo-ai",
+      "url": "https://framestack.tools/compare/pixverse-vs-hailuo-ai",
+      "curated": true
+    },
+    {
+      "a": "wan-video",
+      "b": "seedance",
+      "slug": "wan-video-vs-seedance",
+      "url": "https://framestack.tools/compare/wan-video-vs-seedance",
+      "curated": true
+    },
+    {
+      "a": "replicate",
+      "b": "fal-ai",
+      "slug": "replicate-vs-fal-ai",
+      "url": "https://framestack.tools/compare/replicate-vs-fal-ai",
+      "curated": true
+    },
+    {
+      "a": "wavespeed-ai",
+      "b": "fal-ai",
+      "slug": "wavespeed-ai-vs-fal-ai",
+      "url": "https://framestack.tools/compare/wavespeed-ai-vs-fal-ai",
+      "curated": true
+    },
+    {
+      "a": "sync-labs",
+      "b": "heygen",
+      "slug": "sync-labs-vs-heygen",
+      "url": "https://framestack.tools/compare/sync-labs-vs-heygen",
+      "curated": true
+    },
+    {
+      "a": "manim",
+      "b": "remotion",
+      "slug": "manim-vs-remotion",
+      "url": "https://framestack.tools/compare/manim-vs-remotion",
+      "curated": true
+    },
+    {
+      "a": "openmotion",
+      "b": "opencut",
+      "slug": "openmotion-vs-opencut",
+      "url": "https://framestack.tools/compare/openmotion-vs-opencut",
+      "curated": true
+    },
+    {
+      "a": "autoclip",
+      "b": "opus-clip",
+      "slug": "autoclip-vs-opus-clip",
+      "url": "https://framestack.tools/compare/autoclip-vs-opus-clip",
+      "curated": true
+    },
+    {
+      "a": "openshorts",
+      "b": "opus-clip",
+      "slug": "openshorts-vs-opus-clip",
+      "url": "https://framestack.tools/compare/openshorts-vs-opus-clip",
+      "curated": true
+    },
+    {
+      "a": "after-effects-mcp",
+      "b": "premiere-mcp",
+      "slug": "after-effects-mcp-vs-premiere-mcp",
+      "url": "https://framestack.tools/compare/after-effects-mcp-vs-premiere-mcp",
+      "curated": true
+    },
+    {
+      "a": "video-shotcraft",
+      "b": "claude-remotion-skill",
+      "slug": "video-shotcraft-vs-claude-remotion-skill",
+      "url": "https://framestack.tools/compare/video-shotcraft-vs-claude-remotion-skill",
+      "curated": true
+    },
+    {
+      "a": "losslesscut",
+      "b": "auto-editor",
+      "slug": "losslesscut-vs-auto-editor",
+      "url": "https://framestack.tools/compare/losslesscut-vs-auto-editor",
+      "curated": true
+    },
+    {
+      "a": "topaz-video",
+      "b": "cleanplate-ai",
+      "slug": "topaz-video-vs-cleanplate-ai",
+      "url": "https://framestack.tools/compare/topaz-video-vs-cleanplate-ai",
+      "curated": true
+    },
+    {
       "a": "24fps",
       "b": "kunavo-claude-plugin",
       "slug": "24fps-vs-kunavo-claude-plugin",
@@ -471,9 +681,9 @@
     },
     {
       "a": "adobe-premiere",
-      "b": "simonsays",
-      "slug": "adobe-premiere-vs-simonsays",
-      "url": "https://framestack.tools/compare/adobe-premiere-vs-simonsays",
+      "b": "sync-labs",
+      "slug": "adobe-premiere-vs-sync-labs",
+      "url": "https://framestack.tools/compare/adobe-premiere-vs-sync-labs",
       "curated": false
     },
     {
@@ -498,6 +708,20 @@
       "curated": false
     },
     {
+      "a": "anything2explainer",
+      "b": "showtime",
+      "slug": "anything2explainer-vs-showtime",
+      "url": "https://framestack.tools/compare/anything2explainer-vs-showtime",
+      "curated": false
+    },
+    {
+      "a": "artokun-comfyui-mcp",
+      "b": "akool",
+      "slug": "artokun-comfyui-mcp-vs-akool",
+      "url": "https://framestack.tools/compare/artokun-comfyui-mcp-vs-akool",
+      "curated": false
+    },
+    {
       "a": "autopod",
       "b": "simonsays",
       "slug": "autopod-vs-simonsays",
@@ -519,6 +743,13 @@
       "curated": false
     },
     {
+      "a": "bibigpt-skill",
+      "b": "kling-o1",
+      "slug": "bibigpt-skill-vs-kling-o1",
+      "url": "https://framestack.tools/compare/bibigpt-skill-vs-kling-o1",
+      "curated": false
+    },
+    {
       "a": "capcut",
       "b": "captions",
       "slug": "capcut-vs-captions",
@@ -527,9 +758,9 @@
     },
     {
       "a": "capcut-ai-editor",
-      "b": "eddie",
-      "slug": "capcut-ai-editor-vs-eddie",
-      "url": "https://framestack.tools/compare/capcut-ai-editor-vs-eddie",
+      "b": "makemyclip-editor",
+      "slug": "capcut-ai-editor-vs-makemyclip-editor",
+      "url": "https://framestack.tools/compare/capcut-ai-editor-vs-makemyclip-editor",
       "curated": false
     },
     {
@@ -541,9 +772,9 @@
     },
     {
       "a": "cartcut",
-      "b": "firered-openstoryline",
-      "slug": "cartcut-vs-firered-openstoryline",
-      "url": "https://framestack.tools/compare/cartcut-vs-firered-openstoryline",
+      "b": "chatcut-agent-plugin",
+      "slug": "cartcut-vs-chatcut-agent-plugin",
+      "url": "https://framestack.tools/compare/cartcut-vs-chatcut-agent-plugin",
       "curated": false
     },
     {
@@ -554,10 +785,24 @@
       "curated": false
     },
     {
+      "a": "claude-animated-shorts",
+      "b": "claude-motion-design",
+      "slug": "claude-animated-shorts-vs-claude-motion-design",
+      "url": "https://framestack.tools/compare/claude-animated-shorts-vs-claude-motion-design",
+      "curated": false
+    },
+    {
       "a": "claude-code-video-toolkit",
       "b": "orkas",
       "slug": "claude-code-video-toolkit-vs-orkas",
       "url": "https://framestack.tools/compare/claude-code-video-toolkit-vs-orkas",
+      "curated": false
+    },
+    {
+      "a": "claude-shorts",
+      "b": "ghost-editor",
+      "slug": "claude-shorts-vs-ghost-editor",
+      "url": "https://framestack.tools/compare/claude-shorts-vs-ghost-editor",
       "curated": false
     },
     {
@@ -575,10 +820,38 @@
       "curated": false
     },
     {
+      "a": "code-video-showcase",
+      "b": "claude-animated-shorts",
+      "slug": "code-video-showcase-vs-claude-animated-shorts",
+      "url": "https://framestack.tools/compare/code-video-showcase-vs-claude-animated-shorts",
+      "curated": false
+    },
+    {
+      "a": "comecut",
+      "b": "diffusion-studio",
+      "slug": "comecut-vs-diffusion-studio",
+      "url": "https://framestack.tools/compare/comecut-vs-diffusion-studio",
+      "curated": false
+    },
+    {
+      "a": "comfyui-agent-kit",
+      "b": "kling-o1",
+      "slug": "comfyui-agent-kit-vs-kling-o1",
+      "url": "https://framestack.tools/compare/comfyui-agent-kit-vs-kling-o1",
+      "curated": false
+    },
+    {
       "a": "concat",
       "b": "pogclip",
       "slug": "concat-vs-pogclip",
       "url": "https://framestack.tools/compare/concat-vs-pogclip",
+      "curated": false
+    },
+    {
+      "a": "contentskills",
+      "b": "opencreator",
+      "slug": "contentskills-vs-opencreator",
+      "url": "https://framestack.tools/compare/contentskills-vs-opencreator",
       "curated": false
     },
     {
@@ -590,9 +863,16 @@
     },
     {
       "a": "cutcli",
-      "b": "24fps",
-      "slug": "cutcli-vs-24fps",
-      "url": "https://framestack.tools/compare/cutcli-vs-24fps",
+      "b": "claude-animated-shorts",
+      "slug": "cutcli-vs-claude-animated-shorts",
+      "url": "https://framestack.tools/compare/cutcli-vs-claude-animated-shorts",
+      "curated": false
+    },
+    {
+      "a": "davinci-resolve-ai-bridge-mcp",
+      "b": "davinci-resolve-mcp",
+      "slug": "davinci-resolve-ai-bridge-mcp-vs-davinci-resolve-mcp",
+      "url": "https://framestack.tools/compare/davinci-resolve-ai-bridge-mcp-vs-davinci-resolve-mcp",
       "curated": false
     },
     {
@@ -600,6 +880,13 @@
       "b": "imgly",
       "slug": "diffio-vs-imgly",
       "url": "https://framestack.tools/compare/diffio-vs-imgly",
+      "curated": false
+    },
+    {
+      "a": "director-videodb",
+      "b": "rendley",
+      "slug": "director-videodb-vs-rendley",
+      "url": "https://framestack.tools/compare/director-videodb-vs-rendley",
       "curated": false
     },
     {
@@ -638,6 +925,13 @@
       "curated": false
     },
     {
+      "a": "explainer-video-skill",
+      "b": "claude-animated-shorts",
+      "slug": "explainer-video-skill-vs-claude-animated-shorts",
+      "url": "https://framestack.tools/compare/explainer-video-skill-vs-claude-animated-shorts",
+      "curated": false
+    },
+    {
       "a": "fablecut",
       "b": "concat",
       "slug": "fablecut-vs-concat",
@@ -673,6 +967,13 @@
       "curated": false
     },
     {
+      "a": "firered-openstoryline",
+      "b": "cartcut",
+      "slug": "firered-openstoryline-vs-cartcut",
+      "url": "https://framestack.tools/compare/firered-openstoryline-vs-cartcut",
+      "curated": false
+    },
+    {
       "a": "firstcut-studio",
       "b": "descript",
       "slug": "firstcut-studio-vs-descript",
@@ -687,6 +988,20 @@
       "curated": false
     },
     {
+      "a": "genmedia-mcp",
+      "b": "json2video",
+      "slug": "genmedia-mcp-vs-json2video",
+      "url": "https://framestack.tools/compare/genmedia-mcp-vs-json2video",
+      "curated": false
+    },
+    {
+      "a": "gflow-cli",
+      "b": "kling-o1",
+      "slug": "gflow-cli-vs-kling-o1",
+      "url": "https://framestack.tools/compare/gflow-cli-vs-kling-o1",
+      "curated": false
+    },
+    {
       "a": "happywan-model",
       "b": "akool",
       "slug": "happywan-model-vs-akool",
@@ -698,6 +1013,27 @@
       "b": "runway-aleph",
       "slug": "hedra-vs-runway-aleph",
       "url": "https://framestack.tools/compare/hedra-vs-runway-aleph",
+      "curated": false
+    },
+    {
+      "a": "herk-edit-kit",
+      "b": "claude-shorts",
+      "slug": "herk-edit-kit-vs-claude-shorts",
+      "url": "https://framestack.tools/compare/herk-edit-kit-vs-claude-shorts",
+      "curated": false
+    },
+    {
+      "a": "hunyuan-video",
+      "b": "ltx-video",
+      "slug": "hunyuan-video-vs-ltx-video",
+      "url": "https://framestack.tools/compare/hunyuan-video-vs-ltx-video",
+      "curated": false
+    },
+    {
+      "a": "imagera-mcp",
+      "b": "akool",
+      "slug": "imagera-mcp-vs-akool",
+      "url": "https://framestack.tools/compare/imagera-mcp-vs-akool",
       "curated": false
     },
     {
@@ -723,9 +1059,9 @@
     },
     {
       "a": "jumper",
-      "b": "premiere-mcp",
-      "slug": "jumper-vs-premiere-mcp",
-      "url": "https://framestack.tools/compare/jumper-vs-premiere-mcp",
+      "b": "sync-labs",
+      "slug": "jumper-vs-sync-labs",
+      "url": "https://framestack.tools/compare/jumper-vs-sync-labs",
       "curated": false
     },
     {
@@ -771,6 +1107,20 @@
       "curated": false
     },
     {
+      "a": "manim-skill",
+      "b": "claude-animated-shorts",
+      "slug": "manim-skill-vs-claude-animated-shorts",
+      "url": "https://framestack.tools/compare/manim-skill-vs-claude-animated-shorts",
+      "curated": false
+    },
+    {
+      "a": "mcp-aftereffects",
+      "b": "davinci-resolve-mcp",
+      "slug": "mcp-aftereffects-vs-davinci-resolve-mcp",
+      "url": "https://framestack.tools/compare/mcp-aftereffects-vs-davinci-resolve-mcp",
+      "curated": false
+    },
+    {
       "a": "mcp-kdenlive",
       "b": "eddie",
       "slug": "mcp-kdenlive-vs-eddie",
@@ -778,10 +1128,52 @@
       "curated": false
     },
     {
+      "a": "mcp-server-youtube-transcript",
+      "b": "eddie",
+      "slug": "mcp-server-youtube-transcript-vs-eddie",
+      "url": "https://framestack.tools/compare/mcp-server-youtube-transcript-vs-eddie",
+      "curated": false
+    },
+    {
+      "a": "mcp-video-analyzer",
+      "b": "eddie",
+      "slug": "mcp-video-analyzer-vs-eddie",
+      "url": "https://framestack.tools/compare/mcp-video-analyzer-vs-eddie",
+      "curated": false
+    },
+    {
+      "a": "mcp-youtube-transcript",
+      "b": "eddie",
+      "slug": "mcp-youtube-transcript-vs-eddie",
+      "url": "https://framestack.tools/compare/mcp-youtube-transcript-vs-eddie",
+      "curated": false
+    },
+    {
+      "a": "minimax-mcp",
+      "b": "runway-aleph",
+      "slug": "minimax-mcp-vs-runway-aleph",
+      "url": "https://framestack.tools/compare/minimax-mcp-vs-runway-aleph",
+      "curated": false
+    },
+    {
+      "a": "moneyprinter-turbo",
+      "b": "akool",
+      "slug": "moneyprinter-turbo-vs-akool",
+      "url": "https://framestack.tools/compare/moneyprinter-turbo-vs-akool",
+      "curated": false
+    },
+    {
       "a": "mosaic",
       "b": "diffusion-studio",
       "slug": "mosaic-vs-diffusion-studio",
       "url": "https://framestack.tools/compare/mosaic-vs-diffusion-studio",
+      "curated": false
+    },
+    {
+      "a": "motion-skills",
+      "b": "claude-animated-shorts",
+      "slug": "motion-skills-vs-claude-animated-shorts",
+      "url": "https://framestack.tools/compare/motion-skills-vs-claude-animated-shorts",
       "curated": false
     },
     {
@@ -813,6 +1205,20 @@
       "curated": false
     },
     {
+      "a": "obs-mcp",
+      "b": "eddie",
+      "slug": "obs-mcp-vs-eddie",
+      "url": "https://framestack.tools/compare/obs-mcp-vs-eddie",
+      "curated": false
+    },
+    {
+      "a": "oh-my-cassette",
+      "b": "chatcut-agent-plugin",
+      "slug": "oh-my-cassette-vs-chatcut-agent-plugin",
+      "url": "https://framestack.tools/compare/oh-my-cassette-vs-chatcut-agent-plugin",
+      "curated": false
+    },
+    {
       "a": "openchatcut",
       "b": "framecompose",
       "slug": "openchatcut-vs-framecompose",
@@ -831,6 +1237,13 @@
       "b": "diffusion-studio",
       "slug": "palmier-vs-diffusion-studio",
       "url": "https://framestack.tools/compare/palmier-vs-diffusion-studio",
+      "curated": false
+    },
+    {
+      "a": "piapi-mcp-server",
+      "b": "json2video",
+      "slug": "piapi-mcp-server-vs-json2video",
+      "url": "https://framestack.tools/compare/piapi-mcp-server-vs-json2video",
       "curated": false
     },
     {
@@ -862,10 +1275,24 @@
       "curated": false
     },
     {
+      "a": "podcli",
+      "b": "autoclip",
+      "slug": "podcli-vs-autoclip",
+      "url": "https://framestack.tools/compare/podcli-vs-autoclip",
+      "curated": false
+    },
+    {
       "a": "premiere-pro-mcp-hetpatel",
       "b": "eddie",
       "slug": "premiere-pro-mcp-hetpatel-vs-eddie",
       "url": "https://framestack.tools/compare/premiere-pro-mcp-hetpatel-vs-eddie",
+      "curated": false
+    },
+    {
+      "a": "product-launch-motion",
+      "b": "showtime",
+      "slug": "product-launch-motion-vs-showtime",
+      "url": "https://framestack.tools/compare/product-launch-motion-vs-showtime",
       "curated": false
     },
     {
@@ -904,17 +1331,17 @@
       "curated": false
     },
     {
-      "a": "rendley",
-      "b": "json2video",
-      "slug": "rendley-vs-json2video",
-      "url": "https://framestack.tools/compare/rendley-vs-json2video",
-      "curated": false
-    },
-    {
       "a": "resolve",
       "b": "premiere-mcp",
       "slug": "resolve-vs-premiere-mcp",
       "url": "https://framestack.tools/compare/resolve-vs-premiere-mcp",
+      "curated": false
+    },
+    {
+      "a": "resolve-claude-mcp",
+      "b": "davinci-resolve-mcp",
+      "slug": "resolve-claude-mcp-vs-davinci-resolve-mcp",
+      "url": "https://framestack.tools/compare/resolve-claude-mcp-vs-davinci-resolve-mcp",
       "curated": false
     },
     {
@@ -932,6 +1359,20 @@
       "curated": false
     },
     {
+      "a": "scenario-blender-mcp",
+      "b": "premiere-mcp",
+      "slug": "scenario-blender-mcp-vs-premiere-mcp",
+      "url": "https://framestack.tools/compare/scenario-blender-mcp-vs-premiere-mcp",
+      "curated": false
+    },
+    {
+      "a": "scenario-skills",
+      "b": "kunavo-claude-plugin",
+      "slug": "scenario-skills-vs-kunavo-claude-plugin",
+      "url": "https://framestack.tools/compare/scenario-skills-vs-kunavo-claude-plugin",
+      "curated": false
+    },
+    {
       "a": "scenemixer",
       "b": "akool",
       "slug": "scenemixer-vs-akool",
@@ -939,10 +1380,17 @@
       "curated": false
     },
     {
-      "a": "seedance",
-      "b": "runway-aleph",
-      "slug": "seedance-vs-runway-aleph",
-      "url": "https://framestack.tools/compare/seedance-vs-runway-aleph",
+      "a": "seedance2-skill",
+      "b": "kling-o1",
+      "slug": "seedance2-skill-vs-kling-o1",
+      "url": "https://framestack.tools/compare/seedance2-skill-vs-kling-o1",
+      "curated": false
+    },
+    {
+      "a": "shorts-studio-skills",
+      "b": "claude-shorts",
+      "slug": "shorts-studio-skills-vs-claude-shorts",
+      "url": "https://framestack.tools/compare/shorts-studio-skills-vs-claude-shorts",
       "curated": false
     },
     {
@@ -981,10 +1429,24 @@
       "curated": false
     },
     {
+      "a": "sonic-match-mcp",
+      "b": "eddie",
+      "slug": "sonic-match-mcp-vs-eddie",
+      "url": "https://framestack.tools/compare/sonic-match-mcp-vs-eddie",
+      "curated": false
+    },
+    {
       "a": "splicekit",
       "b": "premiere-mcp",
       "slug": "splicekit-vs-premiere-mcp",
       "url": "https://framestack.tools/compare/splicekit-vs-premiere-mcp",
+      "curated": false
+    },
+    {
+      "a": "stickman-video-director",
+      "b": "showtime",
+      "slug": "stickman-video-director-vs-showtime",
+      "url": "https://framestack.tools/compare/stickman-video-director-vs-showtime",
       "curated": false
     },
     {
@@ -1100,6 +1562,20 @@
       "curated": false
     },
     {
+      "a": "video-talkcraft",
+      "b": "claude-animated-shorts",
+      "slug": "video-talkcraft-vs-claude-animated-shorts",
+      "url": "https://framestack.tools/compare/video-talkcraft-vs-claude-animated-shorts",
+      "curated": false
+    },
+    {
+      "a": "videolingo",
+      "b": "autoclip",
+      "slug": "videolingo-vs-autoclip",
+      "url": "https://framestack.tools/compare/videolingo-vs-autoclip",
+      "curated": false
+    },
+    {
       "a": "videoventure",
       "b": "framecompose",
       "slug": "videoventure-vs-framecompose",
@@ -1129,9 +1605,16 @@
     },
     {
       "a": "vlog-auto-edit-skill",
-      "b": "auto-editor",
-      "slug": "vlog-auto-edit-skill-vs-auto-editor",
-      "url": "https://framestack.tools/compare/vlog-auto-edit-skill-vs-auto-editor",
+      "b": "ghost-editor",
+      "slug": "vlog-auto-edit-skill-vs-ghost-editor",
+      "url": "https://framestack.tools/compare/vlog-auto-edit-skill-vs-ghost-editor",
+      "curated": false
+    },
+    {
+      "a": "vox-director",
+      "b": "showtime",
+      "slug": "vox-director-vs-showtime",
+      "url": "https://framestack.tools/compare/vox-director-vs-showtime",
       "curated": false
     },
     {
@@ -1142,10 +1625,17 @@
       "curated": false
     },
     {
+      "a": "whisperx",
+      "b": "reap",
+      "slug": "whisperx-vs-reap",
+      "url": "https://framestack.tools/compare/whisperx-vs-reap",
+      "curated": false
+    },
+    {
       "a": "wisecut",
-      "b": "opus-clip",
-      "slug": "wisecut-vs-opus-clip",
-      "url": "https://framestack.tools/compare/wisecut-vs-opus-clip",
+      "b": "ghost-editor",
+      "slug": "wisecut-vs-ghost-editor",
+      "url": "https://framestack.tools/compare/wisecut-vs-ghost-editor",
       "curated": false
     },
     {
@@ -1160,6 +1650,27 @@
       "b": "eddie",
       "slug": "wordcut-vs-eddie",
       "url": "https://framestack.tools/compare/wordcut-vs-eddie",
+      "curated": false
+    },
+    {
+      "a": "youtube-clipper-skill",
+      "b": "claude-shorts",
+      "slug": "youtube-clipper-skill-vs-claude-shorts",
+      "url": "https://framestack.tools/compare/youtube-clipper-skill-vs-claude-shorts",
+      "curated": false
+    },
+    {
+      "a": "youtube-mcp-server",
+      "b": "eddie",
+      "slug": "youtube-mcp-server-vs-eddie",
+      "url": "https://framestack.tools/compare/youtube-mcp-server-vs-eddie",
+      "curated": false
+    },
+    {
+      "a": "yutu",
+      "b": "kling-o1",
+      "slug": "yutu-vs-kling-o1",
+      "url": "https://framestack.tools/compare/yutu-vs-kling-o1",
       "curated": false
     },
     {
@@ -4745,6 +5256,61 @@
       "verified_at": "2026-12-09"
     },
     {
+      "slug": "cleanplate-ai",
+      "name": "CleanPlate AI",
+      "url": "https://cleanplate.valerlabs.com/?lang=en",
+      "pricingUrl": "https://cleanplate.valerlabs.com/#licensing",
+      "framestackUrl": "https://framestack.tools/tools/cleanplate-ai",
+      "alternativesUrl": "https://framestack.tools/alternatives/cleanplate-ai",
+      "summary": "Standalone pure C++ OpenFX 1.4 plugin for DaVinci Resolve Free and Studio on Win64 and Apple Silicon macOS. Automatically tracks and blurs passersby faces with zero-halo 32-bit linear optical privacy, main-subject protection, and 100% offline air-gapped processing ($59 Early Bird / $89 perpetual; unlimited watermarked 4K trial).",
+      "summaryZh": "Valer Labs 开发的纯 C++ OpenFX 1.4 插件，适配 DaVinci Resolve 免费版与 Studio（支持 Windows 64 位与 Apple Silicon macOS）。100% 纯本地离线零联网运行，在调色页单节点实现多行人自动人脸追踪与光学无光晕隐私模糊、主体保护及 32 位线性处理。提供不限时无注册 4K 水印试用版，早鸟买断 $59（常规永久许可 $89）。",
+      "categories": [
+        "nle-plugins"
+      ],
+      "controlSurface": [
+        "plugin"
+      ],
+      "autonomy": "assist",
+      "editOps": [
+        "effects",
+        "object-remove",
+        "color"
+      ],
+      "inputs": [
+        "video",
+        "resolve-project"
+      ],
+      "exports": [
+        "resolve"
+      ],
+      "hosting": [
+        "local-desktop",
+        "plugin"
+      ],
+      "pricingModel": [
+        "one-time"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://cleanplate.valerlabs.com/assets/web/privacy_bokeh_1920.webp",
+        "source": "https://cleanplate.valerlabs.com/?lang=en",
+        "license": "Vendor promotional asset (cleanplate.valerlabs.com)"
+      },
+      "evidence": {
+        "controlSurface:plugin": "Lightweight standalone native C++ OpenFX 1.4 plugin for Win64 and Apple Silicon macOS inside DaVinci Resolve Free and Studio.",
+        "autonomy": "Automatically detect and blur passersby inside DaVinci Resolve Free or Studio while protecting your main subject offline.",
+        "exports:resolve": "Runs natively as a single Color-page OpenFX node inside DaVinci Resolve Free and Studio with 32-bit float linear output.",
+        "freeTier": "Test first with an unlimited, no-signup watermarked 4K trial before unlocking the one-time perpetual license."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://cleanplate.valerlabs.com/?lang=en",
+      "verified_at": "2026-12-24"
+    },
+    {
       "slug": "cloudinary-video",
       "name": "Cloudinary Video",
       "url": "https://cloudinary.com/products/video",
@@ -5404,6 +5970,131 @@
       "verified_at": "2026-11-04"
     },
     {
+      "slug": "imagera-mcp",
+      "name": "Imagera MCP",
+      "url": "https://imagera.ai/mcp",
+      "pricingUrl": "https://imagera.ai/pricing",
+      "framestackUrl": "https://framestack.tools/tools/imagera-mcp",
+      "alternativesUrl": "https://framestack.tools/alternatives/imagera-mcp",
+      "summary": "Hosted OAuth Model Context Protocol server (https://mcp.imagera.ai/mcp) connecting Claude, ChatGPT, Claude Code, Cursor, and VS Code to Imagera AI for generating video, images, voice, and music using studio credits with no API keys required.",
+      "summaryZh": "Imagera 官方托管的远程 OAuth MCP 服务器（https://mcp.imagera.ai/mcp），支持 Claude、ChatGPT、Claude Code、Cursor 与 VS Code 浏览器登录直连（无需粘贴 API Key），在对话中直接调用多模型生成视频、图像、配音与音乐，使用工作室统一积分（月付 $19.99 起或一次性积分包）。",
+      "categories": [
+        "mcp-servers",
+        "generative-edit",
+        "prompt-to-video"
+      ],
+      "controlSurface": [
+        "mcp",
+        "chat",
+        "app"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "generate",
+        "generative-edit",
+        "voiceover",
+        "avatar",
+        "effects"
+      ],
+      "inputs": [
+        "prompt",
+        "image",
+        "video",
+        "audio"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "subscription",
+        "credits"
+      ],
+      "freeTier": null,
+      "apiPricing": "Starter from $19.99/mo (380 credits) or one-time credit packs from $19.99",
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://cdn.imagera.ai/site/social-image-meta.jpg",
+        "source": "https://imagera.ai/mcp",
+        "license": "Vendor promotional asset (imagera.ai)"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Connect Imagera to Claude, ChatGPT, Cursor, or any MCP client via the hosted OAuth endpoint at mcp.imagera.ai.",
+        "controlSurface:chat": "Add the remote MCP URL and Claude, Cursor or ChatGPT can create images, video, voice and music on your Imagera account.",
+        "autonomy": "Imagera tools appear directly in Agent chats so assistants generate hero images, product shots, or short videos into your project.",
+        "apiPricing": "Imagera pricing offers monthly plans from $19.99 and one-time credit packs from $19.99 sharing credits with Studio."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://imagera.ai/mcp",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "makemyclip-editor",
+      "name": "MakeMyClip Editor",
+      "url": "https://github.com/MakeMyClip/editor",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/makemyclip-editor",
+      "alternativesUrl": "https://framestack.tools/alternatives/makemyclip-editor",
+      "summary": "Open-source MIT local AI video editor for Claude Code and any MCP client that removes silence and repeated takes, edits by transcript, adds captions, and exports to Final Cut Pro, DaVinci Resolve, and Premiere Pro.",
+      "summaryZh": "开源 MIT 的本地 AI 视频剪辑器与 MCP 服务器，支持 Claude Code 及任意 MCP 客户端去除静音与重拍片段、文稿剪辑、添加字幕，并导出至 Final Cut Pro、达芬奇与 Premiere Pro。",
+      "categories": [
+        "mcp-servers",
+        "silence-cutters",
+        "agent-native-editors"
+      ],
+      "controlSurface": [
+        "mcp",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "silence-removal",
+        "bad-takes",
+        "rough-cut",
+        "captions",
+        "timeline-edit"
+      ],
+      "inputs": [
+        "video"
+      ],
+      "exports": [
+        "mp4",
+        "premiere",
+        "resolve",
+        "fcp"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/MakeMyClip/editor",
+        "source": "GitHub social preview of https://github.com/MakeMyClip/editor",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Open-source AI video editor for Claude Code and any MCP client running locally on top of FFmpeg.",
+        "exports:premiere": "Removes silence, edits by transcript, adds captions, and exports directly to Final Cut Pro, DaVinci Resolve, or Premiere Pro.",
+        "exports:resolve": "Supports local NLE timeline export to DaVinci Resolve, Final Cut Pro, and Adobe Premiere Pro.",
+        "freeTier": "Free open-source MIT video editor running completely on your own machine."
+      },
+      "agent_features_since": "2026-05",
+      "agent_features_source": "https://github.com/MakeMyClip/editor",
+      "verified_at": "2026-12-24"
+    },
+    {
       "slug": "nexrender",
       "name": "Nexrender",
       "url": "https://www.nexrender.com",
@@ -5697,6 +6388,59 @@
       "agent_features_since": null,
       "agent_features_source": null,
       "verified_at": "2026-11-04"
+    },
+    {
+      "slug": "replicate",
+      "name": "Replicate",
+      "url": "https://replicate.com",
+      "pricingUrl": "https://replicate.com/pricing",
+      "framestackUrl": "https://framestack.tools/tools/replicate",
+      "alternativesUrl": "https://framestack.tools/alternatives/replicate",
+      "summary": "Cloud AI model hosting and inference API for running open-source and proprietary video, image, and audio models (Kling, Wan, Veo, LTX, Hunyuan) with one-line Node, Python, or HTTP SDK calls and pay-per-use billing.",
+      "summaryZh": "旗舰云端 AI 模型推理 API 平台，通过一行 Node、Python 或 HTTP 代码按秒/按量调用 Kling、Wan、Veo、LTX、Hunyuan 等开源与闭源视频生成和编辑模型。",
+      "categories": [
+        "video-apis"
+      ],
+      "controlSurface": [
+        "api",
+        "sdk",
+        "app"
+      ],
+      "autonomy": "programmatic",
+      "editOps": [
+        "generate",
+        "generative-edit",
+        "render"
+      ],
+      "inputs": [
+        "prompt",
+        "image",
+        "video",
+        "audio"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "usage-based"
+      ],
+      "freeTier": true,
+      "apiPricing": "Pay-per-second hardware or per-output usage billing",
+      "openSource": false,
+      "license": null,
+      "demo": null,
+      "evidence": {
+        "controlSurface:api": "Run and fine-tune open-source and proprietary machine learning models with a cloud API using Node, Python, or HTTP.",
+        "controlSurface:sdk": "Official Node and Python SDKs execute hosted video and image models with one line of code.",
+        "apiPricing": "You only pay for what you use on Replicate, billed by hardware runtime or per input and output.",
+        "freeTier": "Offers a get-started-for-free playground and usage-based billing with no upfront subscription."
+      },
+      "agent_features_since": "2024-01",
+      "agent_features_source": "https://replicate.com",
+      "verified_at": "2026-12-24"
     },
     {
       "slug": "submagic",
@@ -6029,6 +6773,64 @@
       "verified_at": "2026-11-04"
     },
     {
+      "slug": "after-effects-mcp",
+      "name": "After Effects MCP (DaxPerera)",
+      "url": "https://github.com/DaxPerera/after-effects-mcp",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/after-effects-mcp",
+      "alternativesUrl": "https://framestack.tools/alternatives/after-effects-mcp",
+      "summary": "MIT Model Context Protocol server for Adobe After Effects enabling AI assistants to remotely create and control compositions, text, shape layers, keyframes, and animation properties.",
+      "summaryZh": "开源 MIT 的 Adobe After Effects MCP 服务器（1,000+ Star），允许 AI 助手通过标准 MCP 协议远程创建合成、操控文字与形状图层、关键帧及动画属性。",
+      "categories": [
+        "mcp-servers",
+        "nle-plugins"
+      ],
+      "controlSurface": [
+        "mcp",
+        "plugin",
+        "scripting-api"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "compose",
+        "effects",
+        "timeline-edit",
+        "render"
+      ],
+      "inputs": [
+        "ae-project",
+        "prompt"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/DaxPerera/after-effects-mcp",
+        "source": "GitHub social preview of https://github.com/DaxPerera/after-effects-mcp",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:mcp": "A Model Context Protocol server for Adobe After Effects enabling AI assistants to control compositions, layers, and animations.",
+        "autonomy": "Provides remote agentic control over compositions, text, shapes, solids, properties, and keyframe animation inside After Effects.",
+        "freeTier": "Free open-source MIT server running locally with Adobe After Effects."
+      },
+      "agent_features_since": "2025-04",
+      "agent_features_source": "https://github.com/DaxPerera/after-effects-mcp",
+      "verified_at": "2026-12-24"
+    },
+    {
       "slug": "agentreel",
       "name": "AgentReel",
       "url": "https://agentreel.ai/",
@@ -6125,6 +6927,64 @@
           }
         ]
       }
+    },
+    {
+      "slug": "wan-video",
+      "name": "Alibaba Wan (Wan Video)",
+      "url": "https://wan.video",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/wan-video",
+      "alternativesUrl": "https://framestack.tools/alternatives/wan-video",
+      "summary": "Alibaba's flagship Wan AI video generation platform and open-weights model family (Wan2.2 MoE) offering text-to-video, image-to-video, cinematic lighting control, and open Apache-2.0 weights.",
+      "summaryZh": "阿里巴巴通义万相（Wan）旗舰 AI 视频生成平台与开源大模型家族（含 Apache-2.0 开源 MoE 架构 Wan2.2），支持文生视频、图生视频、电影级光影控制与本地部署。",
+      "categories": [
+        "generative-edit",
+        "prompt-to-video"
+      ],
+      "controlSurface": [
+        "app",
+        "api"
+      ],
+      "autonomy": "autopilot",
+      "editOps": [
+        "generate",
+        "generative-edit"
+      ],
+      "inputs": [
+        "prompt",
+        "image",
+        "video"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "freemium",
+        "credits",
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "Apache-2.0",
+      "demo": {
+        "type": "og-image",
+        "url": "https://img.alicdn.com/imgextra/i1/O1CN01WlNesT1EWvfm8mzKw_!!6000000000360-2-tps-600-315.png",
+        "source": "https://wan.video",
+        "license": "Vendor promotional asset (wan.video)"
+      },
+      "evidence": {
+        "controlSurface:app": "Wan is an AI creative platform offering text-to-video, image-to-video, text-to-image, and image editing on the web.",
+        "autonomy": "Generates cinematic video from text or reference images using Alibaba's Mixture-of-Experts video diffusion models.",
+        "freeTier": "Open-weights Wan2.2 foundation models are publicly released under Apache-2.0 alongside the Wan web platform."
+      },
+      "agent_features_since": "2025-02",
+      "agent_features_source": "https://github.com/Wan-Video/Wan2.2",
+      "verified_at": "2026-12-24"
     },
     {
       "slug": "animgen",
@@ -6225,6 +7085,65 @@
           }
         ]
       }
+    },
+    {
+      "slug": "autoclip",
+      "name": "AutoClip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/autoclip",
+      "alternativesUrl": "https://framestack.tools/alternatives/autoclip",
+      "summary": "Open-source MIT OpusClip alternative offering local-first AI clipping for podcasts, interviews, and streams with smart reframing, captions, covers, and a built-in MCP server for AI agents.",
+      "summaryZh": "开源 MIT 的本地优先 OpusClip 替代方案，支持播客、访谈与直播视频自动切片、智能横转竖构图、字幕与封面生成，并内置 MCP 服务器供 AI Agent 调用，零订阅费。",
+      "categories": [
+        "mcp-servers",
+        "captions-shorts"
+      ],
+      "controlSurface": [
+        "mcp",
+        "cli",
+        "app"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "clipping",
+        "reframe",
+        "captions",
+        "transcription",
+        "render"
+      ],
+      "inputs": [
+        "video",
+        "media-url"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/zhouxiaoka/autoclip",
+        "source": "GitHub social preview of https://github.com/zhouxiaoka/autoclip",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:mcp": "The open-source OpusClip alternative offering local-first AI clipping with smart reframing, captions, and built-in MCP for agents.",
+        "autonomy": "Turns any long video, link, or live stream into ready-to-post vertical clips with captions, covers, and titles.",
+        "freeTier": "Zero subscriptions and no paywall, released open source under the MIT license."
+      },
+      "agent_features_since": "2025-07",
+      "agent_features_source": "https://github.com/zhouxiaoka/autoclip",
+      "verified_at": "2026-12-24"
     },
     {
       "slug": "autopod",
@@ -6339,6 +7258,67 @@
       "verified_at": "2026-12-16"
     },
     {
+      "slug": "bibigpt-skill",
+      "name": "BibiGPT MCP & Skill",
+      "url": "https://github.com/JimmyLv/bibigpt-skill",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/bibigpt-skill",
+      "alternativesUrl": "https://framestack.tools/alternatives/bibigpt-skill",
+      "summary": "MIT video summarizer MCP server, CLI (bibi), and agent skills for Claude Code, Codex, Cursor, and ChatGPT to extract timestamped summaries, SRT/VTT transcripts, and mind maps from YouTube, Bilibili, podcasts, and local videos.",
+      "summaryZh": "BibiGPT 开源 MIT 的视频总结 MCP 服务器、CLI 与 Agent 技能包，支持从 YouTube、B 站、小红书、抖音、播客及本地视频提取带时间戳摘要、SRT/VTT 字幕与思维导图。",
+      "categories": [
+        "mcp-servers",
+        "agent-skills"
+      ],
+      "controlSurface": [
+        "mcp",
+        "skill",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "summarize",
+        "transcription",
+        "captions",
+        "chapters"
+      ],
+      "inputs": [
+        "media-url",
+        "video",
+        "audio"
+      ],
+      "exports": [
+        "json"
+      ],
+      "hosting": [
+        "cloud",
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss",
+        "freemium"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/JimmyLv/bibigpt-skill",
+        "source": "GitHub social preview of https://github.com/JimmyLv/bibigpt-skill",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:mcp": "This video summarizer works via a hosted MCP server and agent skills across Claude Code, Cursor, Codex, and ChatGPT.",
+        "controlSurface:cli": "Provides the bibi CLI and multiple agent skills for summarizing YouTube, Bilibili, podcasts, and local video files.",
+        "freeTier": "Open-source MIT skill and CLI wrapper with timestamped transcript extraction."
+      },
+      "agent_features_since": "2026-03",
+      "agent_features_source": "https://github.com/JimmyLv/bibigpt-skill",
+      "verified_at": "2026-12-24"
+    },
+    {
       "slug": "capcut",
       "name": "CapCut",
       "url": "https://www.capcut.com",
@@ -6450,6 +7430,126 @@
       "verified_at": "2026-11-04"
     },
     {
+      "slug": "chatcut-agent-plugin",
+      "name": "ChatCut Agent Plugin & MCP",
+      "url": "https://github.com/ChatCut-Inc/agent-plugin",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/chatcut-agent-plugin",
+      "alternativesUrl": "https://framestack.tools/alternatives/chatcut-agent-plugin",
+      "summary": "Apache-2.0 AI video editor plugin and MCP server for Claude Code, Codex, ChatGPT, Cursor, Gemini CLI, and Antigravity to cut footage, add captions, remove silences, and generate motion graphics.",
+      "summaryZh": "ChatCut 开源 Apache-2.0 的 Agent 插件与 MCP 服务器，让 Claude Code、Codex、ChatGPT、Cursor 与 Antigravity 直接剪辑素材、加字幕、去静音与生成动态图形。",
+      "categories": [
+        "mcp-servers",
+        "agent-native-editors",
+        "agent-skills"
+      ],
+      "controlSurface": [
+        "mcp",
+        "skill",
+        "plugin"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "rough-cut",
+        "silence-removal",
+        "filler-removal",
+        "captions",
+        "effects",
+        "generate"
+      ],
+      "inputs": [
+        "video",
+        "prompt"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss",
+        "freemium"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "Apache-2.0",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/ChatCut-Inc/agent-plugin",
+        "source": "GitHub social preview of https://github.com/ChatCut-Inc/agent-plugin",
+        "license": "GitHub repo preview image; Apache-2.0"
+      },
+      "evidence": {
+        "controlSurface:mcp": "ChatCut is an AI video editor MCP server and plugin for Codex, ChatGPT, Claude Code, Cursor, Gemini CLI, and Antigravity.",
+        "autonomy": "Enables coding agents to edit footage, add captions, remove silences and filler words, create motion graphics, and generate voice.",
+        "freeTier": "Open-source Apache-2.0 plugin and MCP connector for ChatCut workflows."
+      },
+      "agent_features_since": "2026-06",
+      "agent_features_source": "https://github.com/ChatCut-Inc/agent-plugin",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "claude-animated-shorts",
+      "name": "Claude Animated Shorts",
+      "url": "https://github.com/mromidev/claude-animated-shorts",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/claude-animated-shorts",
+      "alternativesUrl": "https://framestack.tools/alternatives/claude-animated-shorts",
+      "summary": "Free MIT Claude Code skill that generates 55-70s vertical animated story shorts combining 2D characters in a 3D Three.js world rendered inside Remotion with score and SFX.",
+      "summaryZh": "免费开源 MIT 的 Claude 视频技能，基于 Three.js 与 Remotion 渲染 55-70 秒竖屏故事动画短片，支持 2D 角色与 3D 场景融合、运镜和音效合成。",
+      "categories": [
+        "agent-skills",
+        "code-frameworks"
+      ],
+      "controlSurface": [
+        "skill",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "storyboard",
+        "compose",
+        "effects",
+        "render"
+      ],
+      "inputs": [
+        "prompt",
+        "script",
+        "code-react"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/mromidev/claude-animated-shorts",
+        "source": "GitHub social preview of https://github.com/mromidev/claude-animated-shorts",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:skill": "Free Claude skill for creating viral vertical animated story shorts with 2D characters in a 3D world using Three.js and Remotion.",
+        "autonomy": "Generates complete 55 to 70 second vertical animated story shorts with gliding cameras, painted towns, and sound effects.",
+        "freeTier": "Released free under the MIT license for local rendering with Three.js inside Remotion."
+      },
+      "agent_features_since": "2026-11",
+      "agent_features_source": "https://github.com/mromidev/claude-animated-shorts",
+      "verified_at": "2026-12-24"
+    },
+    {
       "slug": "claude-code-video-toolkit",
       "name": "Claude Code Video Toolkit",
       "url": "https://github.com/digitalsamba/agent-video-toolkit",
@@ -6502,6 +7602,292 @@
       "agent_features_since": "2025-12",
       "agent_features_source": "GitHub repo created_at (agent-native project) https://github.com/digitalsamba/claude-code-video-toolkit",
       "verified_at": "2026-12-09"
+    },
+    {
+      "slug": "claude-remotion-skill",
+      "name": "Claude Remotion Skill",
+      "url": "https://github.com/haidrrrry/claude-remotion-skill",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/claude-remotion-skill",
+      "alternativesUrl": "https://framestack.tools/alternatives/claude-remotion-skill",
+      "summary": "Open-source MIT Claude agent skill turning Claude Code, Claude Desktop, and Claude AI into a Remotion motion-graphics editor with springs, choreography, color grades, and word-synced captions.",
+      "summaryZh": "开源 MIT 的 Remotion 专项 Claude 技能，将 Claude Code 与 Claude Desktop 变成动效剪辑师，掌握弹簧曲线、分步编排、胶片颗粒与逐词同步字幕。",
+      "categories": [
+        "agent-skills",
+        "code-frameworks"
+      ],
+      "controlSurface": [
+        "skill"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "compose",
+        "captions",
+        "color",
+        "effects",
+        "render"
+      ],
+      "inputs": [
+        "prompt",
+        "code-react"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/haidrrrry/claude-remotion-skill",
+        "source": "GitHub social preview of https://github.com/haidrrrry/claude-remotion-skill",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:skill": "Open-source Claude agent skill that teaches Claude Code, Claude Desktop, and Claude AI to create and edit videos with Remotion.",
+        "autonomy": "Produces professional motion graphics including springs, staggered choreography, color grades, film grain, and word-synced captions.",
+        "freeTier": "Released free under the MIT license for Claude Code and Claude Desktop."
+      },
+      "agent_features_since": "2026-06",
+      "agent_features_source": "https://github.com/haidrrrry/claude-remotion-skill",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "claude-motion-design",
+      "name": "claude-motion-design",
+      "url": "https://github.com/howseen-ai/claude-motion-design",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/claude-motion-design",
+      "alternativesUrl": "https://framestack.tools/alternatives/claude-motion-design",
+      "summary": "MIT Claude Code skill for creating pure-code motion design videos using HTML, Playwright, and FFmpeg with computed motion blur, beat-cut pacing, and peak-aligned sound effects—no NLE required.",
+      "summaryZh": "开源 MIT 的纯代码动态图形 Claude Code 技能，利用 HTML + Playwright + FFmpeg 逐帧计算动态模糊并按音乐节拍和峰值对齐音效，无需 After Effects 或 Remotion 许可。",
+      "categories": [
+        "agent-skills",
+        "code-frameworks"
+      ],
+      "controlSurface": [
+        "skill",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "compose",
+        "effects",
+        "audio-mix",
+        "render"
+      ],
+      "inputs": [
+        "prompt",
+        "code-html"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/howseen-ai/claude-motion-design",
+        "source": "GitHub social preview of https://github.com/howseen-ai/claude-motion-design",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:skill": "A Claude Code skill to make motion design videos in pure code using HTML, Playwright, and FFmpeg without an editing app.",
+        "autonomy": "Computes every frame from time, blends motion blur, cuts to the beat of the music, and aligns sound effects to audio peaks.",
+        "freeTier": "Open-source MIT skill with zero commercial framework license fees."
+      },
+      "agent_features_since": "2026-09",
+      "agent_features_source": "https://github.com/howseen-ai/claude-motion-design",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "claude-shorts",
+      "name": "claude-shorts",
+      "url": "https://github.com/AgriciDaniel/claude-shorts",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/claude-shorts",
+      "alternativesUrl": "https://framestack.tools/alternatives/claude-shorts",
+      "summary": "Interactive MIT Claude Code skill that orchestrates a 10-step longform-to-shortform pipeline, extracting viral vertical clips with Remotion-rendered animated captions.",
+      "summaryZh": "开源 MIT 的长视频转短视频交互式 Claude Code 技能，通过 10 步编排流程自动挑选高光片段并用 Remotion 渲染动态字幕竖屏成片。",
+      "categories": [
+        "agent-skills",
+        "captions-shorts"
+      ],
+      "controlSurface": [
+        "skill",
+        "cli"
+      ],
+      "autonomy": "copilot",
+      "editOps": [
+        "clipping",
+        "captions",
+        "reframe",
+        "render"
+      ],
+      "inputs": [
+        "video"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/AgriciDaniel/claude-shorts",
+        "source": "GitHub social preview of https://github.com/AgriciDaniel/claude-shorts",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:skill": "Interactive longform-to-shortform video creator skill powered by Claude Code with Remotion-rendered animated captions.",
+        "autonomy": "Guides creators through a structured 10-step pipeline extracting vertical clips from long videos with animated captions.",
+        "freeTier": "Free and open source under the MIT license for local Claude Code workflows."
+      },
+      "agent_features_since": "2026-02",
+      "agent_features_source": "https://github.com/AgriciDaniel/claude-shorts",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "code-video-showcase",
+      "name": "code-video-showcase",
+      "url": "https://github.com/Moessif/code-video-showcase",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/code-video-showcase",
+      "alternativesUrl": "https://framestack.tools/alternatives/code-video-showcase",
+      "summary": "Pure-code beat-synced showcase video Agent Skill (MIT): draws every frame with HTML, Canvas, SVG, and Three.js, synthesizes audio in Python, and assembles via FFmpeg with zero generative models.",
+      "summaryZh": "开源 MIT 的纯代码卡点展示片 Agent 技能，用 HTML / Canvas / SVG / Three.js 逐帧绘制画面、Python 合成音频并由 FFmpeg 拼装，完全无需生成式视频或音乐模型。",
+      "categories": [
+        "agent-skills",
+        "code-frameworks"
+      ],
+      "controlSurface": [
+        "skill",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "compose",
+        "effects",
+        "audio-mix",
+        "render"
+      ],
+      "inputs": [
+        "prompt",
+        "code-html"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/Moessif/code-video-showcase",
+        "source": "GitHub social preview of https://github.com/Moessif/code-video-showcase",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:skill": "Pure-code beat-synced showcase video Agent Skill drawing frames with HTML, Canvas, SVG, and Three.js assembled via FFmpeg.",
+        "autonomy": "Produces complete 30 to 90 second style showcase films with synthesized Python audio and zero external media generation models.",
+        "freeTier": "Open-source MIT skill running entirely locally with Python and FFmpeg."
+      },
+      "agent_features_since": "2026-10",
+      "agent_features_source": "https://github.com/Moessif/code-video-showcase",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "comecut",
+      "name": "ComeCut",
+      "url": "https://github.com/juntaosun/ComeCut",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/comecut",
+      "alternativesUrl": "https://framestack.tools/alternatives/comecut",
+      "summary": "Open-source AGPL-3.0 CapCut-inspired lightweight video editor for web and desktop featuring MCP support and one-click AI video translation.",
+      "summaryZh": "「来剪」ComeCut 是一款开源 AGPL-3.0 轻量级网页与桌面视频剪辑器，功能参考 CapCut，支持 MCP 协议调用与一键 AI 视频翻译。",
+      "categories": [
+        "mcp-servers",
+        "agent-native-editors"
+      ],
+      "controlSurface": [
+        "app",
+        "mcp"
+      ],
+      "autonomy": "copilot",
+      "editOps": [
+        "timeline-edit",
+        "translate",
+        "captions",
+        "effects",
+        "render"
+      ],
+      "inputs": [
+        "video",
+        "audio"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud",
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "AGPL-3.0",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/juntaosun/ComeCut",
+        "source": "GitHub social preview of https://github.com/juntaosun/ComeCut",
+        "license": "GitHub repo preview image; AGPL-3.0"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Lightweight CapCut-inspired video editor for web and desktop with built-in Model Context Protocol support for AI agents.",
+        "controlSurface:app": "Free open-source web and desktop editing suite with automatic video translation.",
+        "freeTier": "Free to use across web and desktop under the open-source AGPL-3.0 license."
+      },
+      "agent_features_since": "2025-09",
+      "agent_features_source": "https://github.com/juntaosun/ComeCut",
+      "verified_at": "2026-12-24"
     },
     {
       "slug": "comfyui-mcp",
@@ -6559,6 +7945,182 @@
       "verified_at": "2026-12-09"
     },
     {
+      "slug": "comfyui-agent-kit",
+      "name": "ComfyUI Agent Kit",
+      "url": "https://github.com/SlavaSexton/ComfyUI-Agent-Kit",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/comfyui-agent-kit",
+      "alternativesUrl": "https://framestack.tools/alternatives/comfyui-agent-kit",
+      "summary": "Apache-2.0 local-first ComfyUI agent skill for Claude Code, Codex, Gemini CLI, and Qwen Code to build, inspect, and execute local ComfyUI video, image, and audio workflows on your own GPU.",
+      "summaryZh": "Apache-2.0 开源本地 ComfyUI Agent 技能套件，支持 Claude Code、Codex、Gemini CLI 与 Qwen Code 直接调度本机 GPU 编排并运行视频、图像和音频工作流。",
+      "categories": [
+        "agent-skills",
+        "generative-edit"
+      ],
+      "controlSurface": [
+        "skill",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "generate",
+        "generative-edit",
+        "compose",
+        "render"
+      ],
+      "inputs": [
+        "prompt",
+        "image",
+        "video"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "Apache-2.0",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/SlavaSexton/ComfyUI-Agent-Kit",
+        "source": "GitHub social preview of https://github.com/SlavaSexton/ComfyUI-Agent-Kit",
+        "license": "GitHub repo preview image; Apache-2.0"
+      },
+      "evidence": {
+        "controlSurface:skill": "Local-first ComfyUI skill for Claude Code, Codex, Gemini CLI, and Qwen Code running on your own GPU with no cloud account.",
+        "autonomy": "Lets coding agents build and execute ComfyUI workflows, pick local model variants, and generate video, images, and audio.",
+        "freeTier": "Open-source Apache-2.0 kit running 100% locally on your own hardware."
+      },
+      "agent_features_since": "2026-06",
+      "agent_features_source": "https://github.com/SlavaSexton/ComfyUI-Agent-Kit",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "artokun-comfyui-mcp",
+      "name": "ComfyUI Control Plane MCP",
+      "url": "https://github.com/artokun/comfyui-mcp",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/artokun-comfyui-mcp",
+      "alternativesUrl": "https://framestack.tools/alternatives/artokun-comfyui-mcp",
+      "summary": "Local-first MIT agent-native control plane for ComfyUI combining an MCP server and live sidebar agent that inspects local models, wires node graphs, manages VRAM, and renders video, images, and audio.",
+      "summaryZh": "开源 MIT 的本地优先 ComfyUI Agent 控制平面，集 MCP 服务器与侧边栏 Agent 于一体，自动读取本机已装模型、连线搭建节点图、释放显存并渲染视频与图像。",
+      "categories": [
+        "mcp-servers",
+        "generative-edit"
+      ],
+      "controlSurface": [
+        "mcp",
+        "app",
+        "chat"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "generate",
+        "generative-edit",
+        "compose",
+        "render"
+      ],
+      "inputs": [
+        "prompt",
+        "image",
+        "video"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/artokun/comfyui-mcp",
+        "source": "GitHub social preview of https://github.com/artokun/comfyui-mcp",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Local-first agent-native control plane for ComfyUI combining an MCP server and live sidebar agent to drive any LLM.",
+        "autonomy": "Reads locally installed models, wires the ComfyUI node graph, frees VRAM, and executes image, video, and audio renders end to end.",
+        "freeTier": "Open-source MIT server and sidebar agent running completely locally."
+      },
+      "agent_features_since": "2026-02",
+      "agent_features_source": "https://github.com/artokun/comfyui-mcp",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "contentskills",
+      "name": "ContentSkills (Blotato)",
+      "url": "https://github.com/blotato/contentskills",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/contentskills",
+      "alternativesUrl": "https://framestack.tools/alternatives/contentskills",
+      "summary": "MIT agent skills suite for creating and editing vertical short videos with a web review app: agents draft storyboards, share live previews for notes, apply effects, and render final edits.",
+      "summaryZh": "Blotato 开源 MIT 的内容创作 Agent 技能集，让 AI Agent 生成分镜并在网页端发起实时预览审片、收集修改意见、应用特效并输出竖屏短视频。",
+      "categories": [
+        "agent-skills",
+        "captions-shorts"
+      ],
+      "controlSurface": [
+        "skill",
+        "app"
+      ],
+      "autonomy": "copilot",
+      "editOps": [
+        "storyboard",
+        "rough-cut",
+        "effects",
+        "captions",
+        "render"
+      ],
+      "inputs": [
+        "video",
+        "prompt",
+        "script"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/blotato/contentskills",
+        "source": "GitHub social preview of https://github.com/blotato/contentskills",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:skill": "Content Skills for AI Agents to create videos, edit footage, write scripts, and apply effects with a live preview review loop.",
+        "autonomy": "Your agent writes a storyboard, sends a web preview link for notes and approval, and produces the final vertical video.",
+        "freeTier": "Published as an open-source MIT repository of agent content skills."
+      },
+      "agent_features_since": "2026-11",
+      "agent_features_source": "https://github.com/blotato/contentskills",
+      "verified_at": "2026-12-24"
+    },
+    {
       "slug": "cutcli",
       "name": "cutcli",
       "url": "https://github.com/xuliang2024/cutcli-cookbook",
@@ -6612,6 +8174,122 @@
       "agent_features_since": "2026-04",
       "agent_features_source": "GitHub repo created_at (agent-native project) https://github.com/xuliang2024/cutcli-cookbook",
       "verified_at": "2026-11-04"
+    },
+    {
+      "slug": "davinci-resolve-ai-bridge-mcp",
+      "name": "DaVinci Resolve AI Bridge MCP",
+      "url": "https://github.com/flamexnreal/davinci-resolve-ai-bridge-mcp",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/davinci-resolve-ai-bridge-mcp",
+      "alternativesUrl": "https://framestack.tools/alternatives/davinci-resolve-ai-bridge-mcp",
+      "summary": "MIT MCP server supporting both DaVinci Resolve Free and Studio for Claude, Cursor, Codex, and Antigravity to inspect timelines, place media, animate zooms, grade color, and test edits safely on duplicate timelines.",
+      "summaryZh": "开源 MIT 的 DaVinci Resolve 免费版与 Studio 双适配 MCP 服务器，支持 Claude、Cursor、Codex 与 Antigravity 读取时间线、放置素材、缩放关键帧、调色并在副本时间线安全试剪。",
+      "categories": [
+        "mcp-servers",
+        "nle-plugins"
+      ],
+      "controlSurface": [
+        "mcp",
+        "scripting-api"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "timeline-edit",
+        "zoom",
+        "color",
+        "markers"
+      ],
+      "inputs": [
+        "resolve-project"
+      ],
+      "exports": [
+        "resolve"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/flamexnreal/davinci-resolve-ai-bridge-mcp",
+        "source": "GitHub social preview of https://github.com/flamexnreal/davinci-resolve-ai-bridge-mcp",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:mcp": "This local MCP bridge connects Claude, Cursor, Codex, and Antigravity to DaVinci Resolve Free and Studio for full timeline editing.",
+        "exports:resolve": "Places media, animates zooms, adjusts color, and tests edits on duplicate timelines directly inside DaVinci Resolve.",
+        "freeTier": "Open-source MIT MCP bridge working with both DaVinci Resolve Free and Studio."
+      },
+      "agent_features_since": "2026-07",
+      "agent_features_source": "https://github.com/flamexnreal/davinci-resolve-ai-bridge-mcp",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "director-videodb",
+      "name": "Director (VideoDB)",
+      "url": "https://github.com/video-db/Director",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/director-videodb",
+      "alternativesUrl": "https://framestack.tools/alternatives/director-videodb",
+      "summary": "Open-source MIT AI video agents framework built on VideoDB's Video-as-Data infrastructure so reasoning agents can search, edit, compile, generate, and stream video edits from natural language.",
+      "summaryZh": "VideoDB 开源 MIT 的 AI 视频智能体框架，基于 Video-as-Data 底层架构让推理 Agent 通过自然语言完成视频检索、剪辑、混剪汇编、生成并即时流式输出。",
+      "categories": [
+        "agent-native-editors",
+        "video-apis"
+      ],
+      "controlSurface": [
+        "chat",
+        "sdk",
+        "api"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "search",
+        "rough-cut",
+        "clipping",
+        "compose",
+        "generate"
+      ],
+      "inputs": [
+        "video",
+        "prompt"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss",
+        "byok"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/video-db/Director",
+        "source": "GitHub social preview of https://github.com/video-db/Director",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:chat": "Framework to build video agents that reason through search, editing, compilation, and generation from natural language commands.",
+        "controlSurface:sdk": "Built open source on top of VideoDB Video-as-Data infrastructure with Python SDK and hosted chat integrations.",
+        "freeTier": "Open-source MIT agent framework runnable with VideoDB API access."
+      },
+      "agent_features_since": "2024-10",
+      "agent_features_source": "https://github.com/video-db/Director",
+      "verified_at": "2026-12-24"
     },
     {
       "slug": "easyclippers",
@@ -6774,6 +8452,64 @@
           }
         ]
       }
+    },
+    {
+      "slug": "explainer-video-skill",
+      "name": "Explainer Video Skill",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/explainer-video-skill",
+      "alternativesUrl": "https://framestack.tools/alternatives/explainer-video-skill",
+      "summary": "Pure-code AI agent skill recreating 100+ viral YouTube 3D and motion explainer channel styles (Vox, Kurzgesagt, Fern, 3Blue1Brown) using 132 deterministic Three.js, WebGL, and Canvas templates.",
+      "summaryZh": "纯代码驱动的 YouTube 解说视频 Agent 技能，内置 132 套 Three.js / WebGL / Canvas 确定性模板，零视频模型成本复刻 Vox、Kurzgesagt、3Blue1Brown 等 100+ 热门频道视觉风格。",
+      "categories": [
+        "agent-skills",
+        "code-frameworks"
+      ],
+      "controlSurface": [
+        "skill",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "storyboard",
+        "templates",
+        "voiceover",
+        "captions",
+        "render"
+      ],
+      "inputs": [
+        "prompt",
+        "script"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/doorlessai/explainer-video",
+        "source": "GitHub social preview of https://github.com/doorlessai/explainer-video",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:skill": "Agent skill that recreates the visual styles of over 100 viral YouTube 3D and animation channels in pure code.",
+        "exports:mp4": "Renders finished 1080p MP4 explainer videos with voice, captions, and sound from 132 deterministic Three.js and Canvas templates.",
+        "freeTier": "Open-source MIT skill producing deterministic explainer videos with zero AI video generation API cost."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://github.com/doorlessai/explainer-video",
+      "verified_at": "2026-12-24"
     },
     {
       "slug": "fablecut",
@@ -6947,6 +8683,178 @@
       "verified_at": "2026-11-04"
     },
     {
+      "slug": "genmedia-mcp",
+      "name": "genmedia-mcp",
+      "url": "https://github.com/Hikhakk/genmedia-mcp",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/genmedia-mcp",
+      "alternativesUrl": "https://framestack.tools/alternatives/genmedia-mcp",
+      "summary": "Local-first MIT MCP server wrapping 85 typed image and video generation models behind one tool surface for Claude Desktop, Claude Code, and Cursor, including Seedance 2.5, Kling 3.0, and Wan 3 via Higgsfield API.",
+      "summaryZh": "开源 MIT 的本地优先多模型生成 MCP 服务器，为 Claude Code 与 Cursor 统一封装 85 个强类型视频与图像模型接口（覆盖 Seedance 2.5、Kling 3.0、Wan 3 等 Higgsfield API 模型）。",
+      "categories": [
+        "mcp-servers",
+        "video-apis"
+      ],
+      "controlSurface": [
+        "mcp",
+        "api"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "generate",
+        "generative-edit"
+      ],
+      "inputs": [
+        "prompt",
+        "image"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "cloud",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss",
+        "byok"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/Hikhakk/genmedia-mcp",
+        "source": "GitHub social preview of https://github.com/Hikhakk/genmedia-mcp",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:mcp": "This local-first MCP server supports calling 85 typed image and video models from Claude Desktop, Claude Code, and Cursor.",
+        "controlSurface:api": "Connects to generative video APIs including Seedance 2.5, Kling 3.0, and Wan 3 through one typed MCP tool surface.",
+        "freeTier": "Open-source MIT local server using your own provider API keys."
+      },
+      "agent_features_since": "2026-04",
+      "agent_features_source": "https://github.com/Hikhakk/genmedia-mcp",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "gflow-cli",
+      "name": "gflow (Google Flow MCP)",
+      "url": "https://github.com/ffroliva/gflow-cli",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/gflow-cli",
+      "alternativesUrl": "https://framestack.tools/alternatives/gflow-cli",
+      "summary": "Open-source MIT MCP server and CLI automating Google Flow to generate Veo 3.1 and Omni video plus Nano Banana images directly from Claude Code, Cursor, Codex, and VS Code.",
+      "summaryZh": "开源 MIT 的 Google Flow MCP 服务器与 CLI 工具，让 Claude Code、Cursor、Codex 与 VS Code 直接自动化调用 Google Veo 3.1 与 Omni 生成视频与图像。",
+      "categories": [
+        "mcp-servers",
+        "generative-edit"
+      ],
+      "controlSurface": [
+        "mcp",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "generate",
+        "generative-edit"
+      ],
+      "inputs": [
+        "prompt",
+        "image"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss",
+        "byok"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/ffroliva/gflow-cli",
+        "source": "GitHub social preview of https://github.com/ffroliva/gflow-cli",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:mcp": "This open-source MCP server and CLI supports automating Google Flow for Veo 3.1 and Omni video generation from Claude Code, Cursor, and Codex.",
+        "controlSurface:cli": "Runs as both a standalone command-line tool and a local MCP server across desktop coding agents.",
+        "freeTier": "Open-source MIT client tooling using your existing Google Flow account."
+      },
+      "agent_features_since": "2026-05",
+      "agent_features_source": "https://github.com/ffroliva/gflow-cli",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "ghost-editor",
+      "name": "ghost-editor",
+      "url": "https://github.com/kurbaitaev/ghost-editor",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/ghost-editor",
+      "alternativesUrl": "https://framestack.tools/alternatives/ghost-editor",
+      "summary": "Open-source MIT Claude Code video editing skill that turns raw talking-head phone recordings into polished 1080x1920 vertical reels in 21 styles with automated silence cuts and local Mac rendering.",
+      "summaryZh": "开源 MIT 的 Claude Code 口播短视频剪辑技能，自动清理手机原片中的停顿与口误，内置 21 套视觉风格，在 Mac 本机直接输出 1080x1920 成片。",
+      "categories": [
+        "agent-skills",
+        "silence-cutters",
+        "captions-shorts"
+      ],
+      "controlSurface": [
+        "skill",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "rough-cut",
+        "silence-removal",
+        "bad-takes",
+        "captions",
+        "reframe",
+        "render"
+      ],
+      "inputs": [
+        "video"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/kurbaitaev/ghost-editor",
+        "source": "GitHub social preview of https://github.com/kurbaitaev/ghost-editor",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:skill": "Free open-source Claude Code video editing skill under the MIT license that turns raw talking-head footage into vertical reels.",
+        "autonomy": "Automatically trims stumbles from a raw recording and renders a finished vertical reel in 21 styles locally on macOS.",
+        "freeTier": "Free open-source MIT license with local execution."
+      },
+      "agent_features_since": "2026-09",
+      "agent_features_source": "https://github.com/kurbaitaev/ghost-editor",
+      "verified_at": "2026-12-24"
+    },
+    {
       "slug": "kapwing",
       "name": "Kapwing",
       "url": "https://www.kapwing.com",
@@ -7104,6 +9012,568 @@
           }
         ]
       }
+    },
+    {
+      "slug": "losslesscut",
+      "name": "LosslessCut",
+      "url": "https://github.com/mifi/lossless-cut",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/losslesscut",
+      "alternativesUrl": "https://framestack.tools/alternatives/losslesscut",
+      "summary": "Cross-platform GPL-2.0 FFmpeg GUI and CLI swiss army knife (47k+ stars) for ultra-fast lossless trimming, silence and scene-cut detection, batch segment export, and multi-track stream remuxing.",
+      "summaryZh": "跨平台开源 GPL-2.0 的无损视频/音频剪辑瑞士军刀（47k+ Star），基于 FFmpeg 实现秒级无重编码剪切、静音与镜头切换检测、批量分段导出与多轨混流。",
+      "categories": [
+        "silence-cutters"
+      ],
+      "controlSurface": [
+        "app",
+        "cli"
+      ],
+      "autonomy": "assist",
+      "editOps": [
+        "silence-removal",
+        "rough-cut",
+        "concat",
+        "transcode"
+      ],
+      "inputs": [
+        "video",
+        "audio"
+      ],
+      "exports": [
+        "mp4",
+        "webm",
+        "edl"
+      ],
+      "hosting": [
+        "local-desktop",
+        "desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "GPL-2.0",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/mifi/lossless-cut",
+        "source": "GitHub social preview of https://github.com/mifi/lossless-cut",
+        "license": "GitHub repo preview image; GPL-2.0"
+      },
+      "evidence": {
+        "controlSurface:app": "LosslessCut is a cross-platform FFmpeg GUI built for extremely fast and lossless trimming and cutting of video and audio files.",
+        "autonomy": "Provides automated silence and scene detection alongside lossless segment cutting without re-encoding.",
+        "freeTier": "Free open-source GPL-2.0 desktop releases on GitHub alongside optional store builds."
+      },
+      "agent_features_since": "2016-10",
+      "agent_features_source": "https://github.com/mifi/lossless-cut",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "ltx-video",
+      "name": "LTX-Video (Lightricks)",
+      "url": "https://github.com/Lightricks/LTX-Video",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/ltx-video",
+      "alternativesUrl": "https://framestack.tools/alternatives/ltx-video",
+      "summary": "Lightricks' official Apache-2.0 open-weights video generation model repository (LTX-Video / LTX-2.5) delivering real-time multi-shot generation with synchronized audio and local GPU inference.",
+      "summaryZh": "Lightricks 官方开源 Apache-2.0 视频生成模型仓库（含 LTX-Video 与 LTX-2.5），支持原生多镜头生成、音画同步与本地高效推理。",
+      "categories": [
+        "generative-edit"
+      ],
+      "controlSurface": [
+        "sdk",
+        "cli"
+      ],
+      "autonomy": "programmatic",
+      "editOps": [
+        "generate",
+        "generative-edit"
+      ],
+      "inputs": [
+        "prompt",
+        "image",
+        "video"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "Apache-2.0",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/Lightricks/LTX-Video",
+        "source": "GitHub social preview of https://github.com/Lightricks/LTX-Video",
+        "license": "GitHub repo preview image; Apache-2.0"
+      },
+      "evidence": {
+        "controlSurface:sdk": "Official open-source repository for LTX-Video and LTX-2.5 with local inference weights and Python pipeline code.",
+        "autonomy": "Delivers native multi-shot video generation with synchronized audio and video for local and studio pipelines.",
+        "freeTier": "Open-weights model code and inference pipelines released under Apache-2.0."
+      },
+      "agent_features_since": "2024-11",
+      "agent_features_source": "https://github.com/Lightricks/LTX-Video",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "manim",
+      "name": "Manim Community",
+      "url": "https://www.manim.community",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/manim",
+      "alternativesUrl": "https://framestack.tools/alternatives/manim",
+      "summary": "Community-maintained open-source MIT Python animation engine (44k+ GitHub stars) for creating precise programmatic mathematical, technical, and data-driven explainer videos via code.",
+      "summaryZh": "社区维护的开源 MIT Python 程序化动画引擎（GitHub 44k+ Star），广泛用于编写数学推导、技术原理与数据可视化解说视频，天然适配编程 Agent 代码生成。",
+      "categories": [
+        "code-frameworks"
+      ],
+      "controlSurface": [
+        "sdk",
+        "cli"
+      ],
+      "autonomy": "programmatic",
+      "editOps": [
+        "compose",
+        "effects",
+        "render"
+      ],
+      "inputs": [
+        "code-python"
+      ],
+      "exports": [
+        "mp4",
+        "gif",
+        "webm"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://www.manim.community/banner.png",
+        "source": "https://www.manim.community",
+        "license": "Community asset (manim.community, MIT)"
+      },
+      "evidence": {
+        "controlSurface:sdk": "Manim is a community-maintained Python library for creating programmatic mathematical animations from code.",
+        "autonomy": "Renders deterministic vector and mathematical scenes programmatically from Python scripts via CLI.",
+        "freeTier": "Completely free and open source under the MIT license."
+      },
+      "agent_features_since": "2024-01",
+      "agent_features_source": "https://github.com/ManimCommunity/manim",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "manim-skill",
+      "name": "Manim Skill",
+      "url": "https://github.com/adithya-s-k/manim_skill",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/manim-skill",
+      "alternativesUrl": "https://framestack.tools/alternatives/manim-skill",
+      "summary": "MIT agent skills repository providing battle-tested patterns and guidelines for coding agents to create 3Blue1Brown-style mathematical animations in Manim Community Edition and ManimGL.",
+      "summaryZh": "开源 MIT 的 Manim Agent 技能库，汇总 Manim Community 与 ManimGL（3Blue1Brown 同款）最佳实践与代码范式，帮助编程 Agent 稳定生成高质量数学动画。",
+      "categories": [
+        "agent-skills",
+        "code-frameworks"
+      ],
+      "controlSurface": [
+        "skill"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "compose",
+        "effects",
+        "render"
+      ],
+      "inputs": [
+        "prompt",
+        "code-python"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/adithya-s-k/manim_skill",
+        "source": "GitHub social preview of https://github.com/adithya-s-k/manim_skill",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:skill": "Agent skills repository providing best practices, patterns, and examples for both Manim Community Edition and ManimGL.",
+        "autonomy": "Equips coding agents with reusable guidelines and code patterns for generating mathematical explainer animations.",
+        "freeTier": "Open-source MIT skill repository installable in any Agent Skills compatible tool."
+      },
+      "agent_features_since": "2026-01",
+      "agent_features_source": "https://github.com/adithya-s-k/manim_skill",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "mcp-aftereffects",
+      "name": "mcp-aftereffects (TypeScript)",
+      "url": "https://github.com/kumoproductions/mcp-aftereffects",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/mcp-aftereffects",
+      "alternativesUrl": "https://framestack.tools/alternatives/mcp-aftereffects",
+      "summary": "Cross-platform TypeScript MIT MCP server for Adobe After Effects (Windows & macOS) supporting live project, comp, and layer introspection, atomic edits, and rendering.",
+      "summaryZh": "支持 Windows 与 macOS 的 TypeScript 开源 MIT Adobe After Effects MCP 服务器，可实时读取工程、合成与图层结构并执行原子编辑与渲染。",
+      "categories": [
+        "mcp-servers",
+        "nle-plugins"
+      ],
+      "controlSurface": [
+        "mcp",
+        "scripting-api"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "compose",
+        "timeline-edit",
+        "effects",
+        "render"
+      ],
+      "inputs": [
+        "ae-project"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/kumoproductions/mcp-aftereffects",
+        "source": "GitHub social preview of https://github.com/kumoproductions/mcp-aftereffects",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:mcp": "TypeScript MCP server for Adobe After Effects on Windows and macOS connecting Claude Code or Claude Desktop to a live project.",
+        "autonomy": "Allows AI clients to inspect compositions and layers, perform atomic edits, and trigger rendering inside After Effects.",
+        "freeTier": "Open-source MIT server running locally alongside After Effects."
+      },
+      "agent_features_since": "2026-08",
+      "agent_features_source": "https://github.com/kumoproductions/mcp-aftereffects",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "mcp-video-analyzer",
+      "name": "mcp-video-analyzer",
+      "url": "https://github.com/guimatheus92/mcp-video-analyzer",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/mcp-video-analyzer",
+      "alternativesUrl": "https://framestack.tools/alternatives/mcp-video-analyzer",
+      "summary": "MIT MCP server that turns YouTube, Instagram, TikTok, Loom, X, Vimeo, direct URLs, and local video files into structured transcripts, key visual frames, OCR text, and metadata for AI agents.",
+      "summaryZh": "开源 MIT 的全平台视频理解 MCP 服务器，将 YouTube、TikTok、Instagram、Loom、Vimeo 及本地视频一键提取为文稿、关键帧、OCR 文字与元数据供 Agent 分析。",
+      "categories": [
+        "mcp-servers"
+      ],
+      "controlSurface": [
+        "mcp"
+      ],
+      "autonomy": "assist",
+      "editOps": [
+        "transcription",
+        "search",
+        "summarize"
+      ],
+      "inputs": [
+        "media-url",
+        "video"
+      ],
+      "exports": [
+        "json"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/guimatheus92/mcp-video-analyzer",
+        "source": "GitHub social preview of https://github.com/guimatheus92/mcp-video-analyzer",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:mcp": "MCP server that turns YouTube, Instagram, TikTok, Loom, Vimeo, direct URLs, and local video files into agent-ready context.",
+        "autonomy": "Combines audio transcripts, extracted visual key frames, OCR text, and metadata in a single MCP tool pipeline.",
+        "freeTier": "Open-source MIT server running locally with yt-dlp and media analyzers."
+      },
+      "agent_features_since": "2026-03",
+      "agent_features_source": "https://github.com/guimatheus92/mcp-video-analyzer",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "mcp-youtube-transcript",
+      "name": "mcp-youtube-transcript (jkawamoto)",
+      "url": "https://github.com/jkawamoto/mcp-youtube-transcript",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/mcp-youtube-transcript",
+      "alternativesUrl": "https://framestack.tools/alternatives/mcp-youtube-transcript",
+      "summary": "MIT MCP server for retrieving paginated YouTube transcripts and video metadata with proxy support for reliable long-form video ingestion into AI agents.",
+      "summaryZh": "开源 MIT 的 YouTube 字幕与元数据 MCP 服务器，针对长视频提供自动分页与代理支持，方便 AI Agent 稳定读取长视频文稿。",
+      "categories": [
+        "mcp-servers"
+      ],
+      "controlSurface": [
+        "mcp"
+      ],
+      "autonomy": "assist",
+      "editOps": [
+        "transcription",
+        "summarize"
+      ],
+      "inputs": [
+        "media-url"
+      ],
+      "exports": [
+        "json"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/jkawamoto/mcp-youtube-transcript",
+        "source": "GitHub social preview of https://github.com/jkawamoto/mcp-youtube-transcript",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Model Context Protocol server that fetches transcripts and metadata from YouTube videos directly into LLM workflows.",
+        "autonomy": "Automatically handles long-form video transcripts with pagination and proxy support for AI agent pipelines.",
+        "freeTier": "Open-source MIT package runnable locally for fetching YouTube video transcripts."
+      },
+      "agent_features_since": "2025-02",
+      "agent_features_source": "https://github.com/jkawamoto/mcp-youtube-transcript",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "minimax-mcp",
+      "name": "MiniMax MCP",
+      "url": "https://github.com/MiniMax-AI/MiniMax-MCP",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/minimax-mcp",
+      "alternativesUrl": "https://framestack.tools/alternatives/minimax-mcp",
+      "summary": "Official MIT Model Context Protocol server from MiniMax enabling Claude Desktop, Cursor, Windsurf, and OpenAI Agents to call MiniMax Hailuo video generation, TTS, voice cloning, and image APIs.",
+      "summaryZh": "MiniMax 官方开源 MIT 的 MCP 服务器，让 Claude Desktop、Cursor、Windsurf 等客户端直接调用海螺视频生成、语音合成、声音克隆与图像生成 API。",
+      "categories": [
+        "mcp-servers",
+        "generative-edit",
+        "video-apis"
+      ],
+      "controlSurface": [
+        "mcp",
+        "api"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "generate",
+        "voiceover"
+      ],
+      "inputs": [
+        "prompt",
+        "image",
+        "script"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "cloud",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss",
+        "byok"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/MiniMax-AI/MiniMax-MCP",
+        "source": "GitHub social preview of https://github.com/MiniMax-AI/MiniMax-MCP",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:mcp": "This official MiniMax MCP server supports generating video, speech, voice clones, and images from Claude Desktop, Cursor, and Windsurf.",
+        "controlSurface:api": "Wraps MiniMax Text to Speech, voice cloning, and video and image generation APIs behind standardized MCP tools.",
+        "freeTier": "Open-source MIT MCP server connecting with your MiniMax platform API key."
+      },
+      "agent_features_since": "2025-04",
+      "agent_features_source": "https://github.com/MiniMax-AI/MiniMax-MCP",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "moneyprinter-turbo",
+      "name": "MoneyPrinterTurbo",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/moneyprinter-turbo",
+      "alternativesUrl": "https://framestack.tools/alternatives/moneyprinter-turbo",
+      "summary": "Open-source MIT automated short-video factory (150k+ stars) with WebUI and REST API that turns a topic or keyword into a scripted, voiced, subtitled, and B-roll-matched HD short video.",
+      "summaryZh": "开源 MIT 的一站式 AI 短视频自动生成神器（150k+ Star），提供 WebUI 与 REST API，输入主题或关键词即可全自动写脚本、匹配高清素材、生成配音字幕与背景音乐并合成成片。",
+      "categories": [
+        "prompt-to-video"
+      ],
+      "controlSurface": [
+        "app",
+        "api"
+      ],
+      "autonomy": "autopilot",
+      "editOps": [
+        "story",
+        "b-roll",
+        "voiceover",
+        "captions",
+        "compose",
+        "render"
+      ],
+      "inputs": [
+        "prompt",
+        "script"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss",
+        "byok"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/harry0703/MoneyPrinterTurbo",
+        "source": "GitHub social preview of https://github.com/harry0703/MoneyPrinterTurbo",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:app": "Provides a WebUI and REST API to generate HD short videos automatically from a single topic or keyword.",
+        "autonomy": "Automatically writes scripts, matches stock video footage, generates subtitles and voiceover, and composites HD shorts.",
+        "freeTier": "Open-source MIT project self-hosted locally with bring-your-own LLM keys."
+      },
+      "agent_features_since": "2024-03",
+      "agent_features_source": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "motion-skills",
+      "name": "Motion Skills (iArt)",
+      "url": "https://github.com/iart-ai/motion-skills",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/motion-skills",
+      "alternativesUrl": "https://framestack.tools/alternatives/motion-skills",
+      "summary": "Collection of 56 open-source MIT skills teaching AI coding agents to produce motion graphics, kinetic typography, animated charts, lower thirds, Remotion videos, and HTML Canvas explainers.",
+      "summaryZh": "开源 MIT 的 56 套动效与视频 Agent 技能合集，让编程 Agent 用代码制作动态字体、数据图表、透明字幕条、Remotion 影片与 Canvas 解说动画。",
+      "categories": [
+        "agent-skills",
+        "code-frameworks"
+      ],
+      "controlSurface": [
+        "skill"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "templates",
+        "effects",
+        "compose",
+        "b-roll",
+        "render"
+      ],
+      "inputs": [
+        "prompt",
+        "code-react"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/iart-ai/motion-skills",
+        "source": "GitHub social preview of https://github.com/iart-ai/motion-skills",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:skill": "Provides 56 open-source skills that teach AI coding agents to make motion graphics, animated charts, and Remotion videos.",
+        "autonomy": "Generates explainers, social videos, talking-head b-roll, launch videos, and transparent lower thirds from a prompt.",
+        "freeTier": "Free and open source under the MIT license for any SKILL.md-compatible coding agent."
+      },
+      "agent_features_since": "2026-06",
+      "agent_features_source": "https://github.com/iart-ai/motion-skills",
+      "verified_at": "2026-12-24"
     },
     {
       "slug": "moviepy",
@@ -7320,6 +9790,300 @@
       }
     },
     {
+      "slug": "obs-mcp",
+      "name": "OBS MCP Server",
+      "url": "https://github.com/royshil/obs-mcp",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/obs-mcp",
+      "alternativesUrl": "https://framestack.tools/alternatives/obs-mcp",
+      "summary": "GPL-2.0 Model Context Protocol server controlling OBS Studio over obs-websocket for scene switching, source control, transitions, streaming, and local video recording automation.",
+      "summaryZh": "开源 GPL-2.0 的 OBS Studio MCP 服务器，通过 OBS WebSocket 协议让 AI Agent 远程控制场景切换、源管理、转场、推流与本地录屏录制。",
+      "categories": [
+        "mcp-servers"
+      ],
+      "controlSurface": [
+        "mcp"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "compose",
+        "effects",
+        "render"
+      ],
+      "inputs": [
+        "video",
+        "audio"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "GPL-2.0",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/royshil/obs-mcp",
+        "source": "GitHub social preview of https://github.com/royshil/obs-mcp",
+        "license": "GitHub repo preview image; GPL-2.0"
+      },
+      "evidence": {
+        "controlSurface:mcp": "An MCP server for OBS Studio that provides standardized tools to control OBS via the OBS WebSocket protocol.",
+        "autonomy": "Exposes tools for scene management, source control, scene item manipulation, transitions, streaming, and recording.",
+        "freeTier": "Free and open source under the GPL-2.0 license for local OBS Studio automation."
+      },
+      "agent_features_since": "2025-03",
+      "agent_features_source": "https://github.com/royshil/obs-mcp",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "oh-my-cassette",
+      "name": "Oh My Cassette",
+      "url": "https://github.com/Cassette-Editor/oh-my-cassette",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/oh-my-cassette",
+      "alternativesUrl": "https://framestack.tools/alternatives/oh-my-cassette",
+      "summary": "MIT AI video editing plugin, skill, and MCP server connecting Claude Code, Codex, OpenCode, or Hermes to the Cassette desktop app for conversational video montage editing.",
+      "summaryZh": "开源 MIT 的随身 AI 剪辑搭档插件与 MCP 服务器，将 Cassette 桌面剪辑工具与技能接入 Claude Code、Codex 与 OpenCode 实现对话式蒙太奇剪辑。",
+      "categories": [
+        "mcp-servers",
+        "agent-skills",
+        "agent-native-editors"
+      ],
+      "controlSurface": [
+        "mcp",
+        "skill",
+        "plugin"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "rough-cut",
+        "timeline-edit",
+        "selects",
+        "compose"
+      ],
+      "inputs": [
+        "video"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/Cassette-Editor/oh-my-cassette",
+        "source": "GitHub social preview of https://github.com/Cassette-Editor/oh-my-cassette",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:mcp": "AI video editing plugin and MCP server for Claude Code, Codex, OpenCode, and Hermes backed by the Cassette desktop app.",
+        "controlSurface:skill": "Installs editing tools alongside a companion agent skill so coding agents can cut multi-clip video montages.",
+        "freeTier": "Open-source MIT plugin connecting to local editing tools."
+      },
+      "agent_features_since": "2026-06",
+      "agent_features_source": "https://github.com/Cassette-Editor/oh-my-cassette",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "opencreator",
+      "name": "OpenCreator (formerly KrillinAI)",
+      "url": "https://github.com/krillinai/OpenCreator",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/opencreator",
+      "alternativesUrl": "https://framestack.tools/alternatives/opencreator",
+      "summary": "Apache-2.0 open-source AI creator workspace and reusable Agent Skills suite (15k+ stars) unifying video translation and dubbing across 120+ languages with script, voice, and video editing agents.",
+      "summaryZh": "原 KrillinAI 升级而来的开源 Apache-2.0 创作者 AI 工作台与 Agent 技能系统（15k+ Star），支持 120+ 语种视频翻译配音，并整合脚本、画面、配音与剪辑 Agent。",
+      "categories": [
+        "captions-shorts",
+        "agent-skills"
+      ],
+      "controlSurface": [
+        "app",
+        "skill",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "translate",
+        "dubbing",
+        "captions",
+        "transcription",
+        "rough-cut"
+      ],
+      "inputs": [
+        "video",
+        "media-url",
+        "script"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss",
+        "byok"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "Apache-2.0",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/krillinai/OpenCreator",
+        "source": "GitHub social preview of https://github.com/krillinai/OpenCreator",
+        "license": "GitHub repo preview image; Apache-2.0"
+      },
+      "evidence": {
+        "controlSurface:skill": "Open-source AI workspace and reusable Skills bringing agents together for scripts, video, voice, translation, and editing.",
+        "autonomy": "Automates video translation and dubbing across 120+ languages alongside agent-driven creator workflows.",
+        "freeTier": "Open-source Apache-2.0 creator workspace formerly known as KrillinAI."
+      },
+      "agent_features_since": "2024-12",
+      "agent_features_source": "https://github.com/krillinai/OpenCreator",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "openmotion",
+      "name": "OpenMotion",
+      "url": "https://github.com/nexu-io/openmotion",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/openmotion",
+      "alternativesUrl": "https://framestack.tools/alternatives/openmotion",
+      "summary": "Open-source Apache-2.0 Claude Motion and CapCut alternative (20k+ stars) that turns reference videos into editable motion graphics with brand kits and browser or local MP4 export.",
+      "summaryZh": "开源 Apache-2.0 的 Claude Motion 与 CapCut 替代品（20k+ Star），将参考视频拆解为可编辑动态图形，套用品牌套件后在浏览器或本地导出成片。",
+      "categories": [
+        "agent-native-editors",
+        "code-frameworks"
+      ],
+      "controlSurface": [
+        "app",
+        "chat",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "compose",
+        "effects",
+        "templates",
+        "timeline-edit",
+        "render"
+      ],
+      "inputs": [
+        "video",
+        "prompt"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud",
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss",
+        "freemium"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "Apache-2.0",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/nexu-io/openmotion",
+        "source": "GitHub social preview of https://github.com/nexu-io/openmotion",
+        "license": "GitHub repo preview image; Apache-2.0"
+      },
+      "evidence": {
+        "controlSurface:app": "The open-source Claude Motion and CapCut alternative that turns a reference video into editable motion graphics.",
+        "exports:mp4": "Remix reference videos, apply your brand kit, and export ready-to-post MP4s directly in your browser or locally.",
+        "freeTier": "Open-source Apache-2.0 engine with free local self-hosting and hosted cloud studio."
+      },
+      "agent_features_since": "2026-05",
+      "agent_features_source": "https://github.com/nexu-io/openmotion",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "openshorts",
+      "name": "OpenShorts",
+      "url": "https://github.com/mutonby/openshorts",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/openshorts",
+      "alternativesUrl": "https://framestack.tools/alternatives/openshorts",
+      "summary": "Open-source MIT OpusClip alternative (10k+ stars) turning long videos into viral 9:16 Shorts, TikToks, and Reels with AI moment detection, face tracking, captions, Docker self-hosting, REST API, and MCP server.",
+      "summaryZh": "开源 MIT 的 OpusClip 替代品（10k+ Star），通过 AI 爆点识别、人脸追踪与动态字幕将长视频切为 9:16 短视频，支持 Docker 免费无水印自托管、API 与 MCP 服务器。",
+      "categories": [
+        "captions-shorts",
+        "mcp-servers"
+      ],
+      "controlSurface": [
+        "mcp",
+        "api",
+        "app"
+      ],
+      "autonomy": "autopilot",
+      "editOps": [
+        "clipping",
+        "reframe",
+        "captions",
+        "transcription",
+        "render"
+      ],
+      "inputs": [
+        "video",
+        "media-url"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "open-source-self-host",
+        "cloud"
+      ],
+      "pricingModel": [
+        "free-oss",
+        "freemium"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/mutonby/openshorts",
+        "source": "GitHub social preview of https://github.com/mutonby/openshorts",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Open-source OpusClip alternative offering both an API and MCP server alongside Docker self-hosting.",
+        "autonomy": "Turns long videos into viral vertical Shorts, TikToks, and Reels with AI moment detection and face tracking.",
+        "freeTier": "Free without watermark when self-hosted via Docker under the open-source MIT license."
+      },
+      "agent_features_since": "2025-12",
+      "agent_features_source": "https://github.com/mutonby/openshorts",
+      "verified_at": "2026-12-24"
+    },
+    {
       "slug": "openvfx",
       "name": "OpenVFX",
       "url": "https://openvfx.ai/",
@@ -7475,6 +10239,61 @@
       "verified_at": "2026-12-09"
     },
     {
+      "slug": "piapi-mcp-server",
+      "name": "PiAPI MCP Server",
+      "url": "https://github.com/apinetwork/piapi-mcp-server",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/piapi-mcp-server",
+      "alternativesUrl": "https://framestack.tools/alternatives/piapi-mcp-server",
+      "summary": "Official TypeScript MIT MCP server from PiAPI letting Claude and MCP clients generate video, images, music, and 3D assets across Kling, Luma, Flux, Midjourney, and Udio APIs.",
+      "summaryZh": "PiAPI 官方 TypeScript 开源 MIT MCP 服务器，让 Claude 等 MCP 客户端统一调用 Kling、Luma、Flux、Midjourney、Udio 等多模型 API 生成视频、图像与配乐。",
+      "categories": [
+        "mcp-servers",
+        "video-apis"
+      ],
+      "controlSurface": [
+        "mcp",
+        "api"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "generate"
+      ],
+      "inputs": [
+        "prompt",
+        "image"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss",
+        "byok"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/apinetwork/piapi-mcp-server",
+        "source": "GitHub social preview of https://github.com/apinetwork/piapi-mcp-server",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:mcp": "TypeScript Model Context Protocol server integrating PiAPI with Claude and any MCP-compatible assistant.",
+        "controlSurface:api": "Generates media with Kling, Luma, Flux, Midjourney, Udio, and Trellis through PiAPI unified API endpoints.",
+        "freeTier": "Open-source MIT MCP server using your PiAPI account credits."
+      },
+      "agent_features_since": "2024-12",
+      "agent_features_source": "https://github.com/apinetwork/piapi-mcp-server",
+      "verified_at": "2026-12-24"
+    },
+    {
       "slug": "pika",
       "name": "Pika",
       "url": "https://pika.art",
@@ -7526,6 +10345,184 @@
       "agent_features_since": null,
       "agent_features_source": null,
       "verified_at": "2026-12-09"
+    },
+    {
+      "slug": "pixverse",
+      "name": "PixVerse AI",
+      "url": "https://pixverse.ai/en",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/pixverse",
+      "alternativesUrl": "https://framestack.tools/alternatives/pixverse",
+      "summary": "AI video creation platform and developer ecosystem (PixVerse V6/V7, PixVerse Agent, Plugin & CLI) featuring text/image-to-video, camera motion control, object replacement, lip-sync, and video extension.",
+      "summaryZh": "PixVerse AI 视频创作平台与开发者套件（含 PixVerse V6/V7、PixVerse Agent、Plugin 与 CLI），支持文/图生视频、镜头运镜控制、物体替换、口型同步与视频延展。",
+      "categories": [
+        "generative-edit",
+        "prompt-to-video"
+      ],
+      "controlSurface": [
+        "app",
+        "cli",
+        "plugin",
+        "api"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "generate",
+        "generative-edit",
+        "object-remove",
+        "effects",
+        "reframe"
+      ],
+      "inputs": [
+        "prompt",
+        "image",
+        "video"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "freemium",
+        "subscription",
+        "credits"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://cdn.pixverse.ai/media/pixverse/default.jpg",
+        "source": "https://pixverse.ai/en",
+        "license": "Vendor promotional asset (pixverse.ai)"
+      },
+      "evidence": {
+        "controlSurface:cli": "PixVerse extends its AI video generation and editing platform across Web, Canvas, Plugin, and CLI workflows.",
+        "controlSurface:app": "This platform includes PixVerse Agent, an AI video editor, camera motion controls, object replacement, video extension, and lip sync.",
+        "autonomy": "Combines PixVerse V7 and V6 video models with PixVerse Agent for automated ad, animation, and in-shot editing workflows."
+      },
+      "agent_features_since": "2026-01",
+      "agent_features_source": "https://pixverse.ai/en",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "podcli",
+      "name": "podcli",
+      "url": "https://github.com/nmbrthirteen/podcli",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/podcli",
+      "alternativesUrl": "https://framestack.tools/alternatives/podcli",
+      "summary": "Open-source AGPL-3.0 AI podcast clipper with CLI, web studio, and MCP server: transcribes long episodes, selects highlight moments, applies face-tracking vertical crops, and burns in captions.",
+      "summaryZh": "开源 AGPL-3.0 的 AI 播客切片工具，提供 CLI、网页工作室与 MCP 服务器，一条命令即可自动转写长播客、筛选高光片段、人脸追踪竖屏裁切并烧录字幕。",
+      "categories": [
+        "mcp-servers",
+        "captions-shorts"
+      ],
+      "controlSurface": [
+        "mcp",
+        "cli",
+        "app"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "clipping",
+        "transcription",
+        "reframe",
+        "captions",
+        "render"
+      ],
+      "inputs": [
+        "video",
+        "audio"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "AGPL-3.0",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/nmbrthirteen/podcli",
+        "source": "GitHub social preview of https://github.com/nmbrthirteen/podcli",
+        "license": "GitHub repo preview image; AGPL-3.0"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Open-source AI podcast clipper drivable from the CLI, a web studio, or your coding agent via its MCP server.",
+        "autonomy": "Transcribes a long episode, picks the moments worth clipping, crops to the visible face, and burns captions in automatically.",
+        "freeTier": "Free open-source AGPL-3.0 self-hosted podcast clipper."
+      },
+      "agent_features_since": "2026-02",
+      "agent_features_source": "https://github.com/nmbrthirteen/podcli",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "product-launch-motion",
+      "name": "Product Launch Motion",
+      "url": "https://github.com/AbubakrChan/product-launch-motion",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/product-launch-motion",
+      "alternativesUrl": "https://framestack.tools/alternatives/product-launch-motion",
+      "summary": "MIT Claude Code skill that turns a website URL into a Dribbble-style code-driven product launch video using continuous spring choreography and automated browser capture.",
+      "summaryZh": "开源 MIT 的产品发布动效片 Claude Code 技能，粘贴官网网址即可自动制作 Dribbble 风格的连续弹簧动效产品发布视频。",
+      "categories": [
+        "agent-skills",
+        "prompt-to-video"
+      ],
+      "controlSurface": [
+        "skill",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "storyboard",
+        "compose",
+        "effects",
+        "render"
+      ],
+      "inputs": [
+        "url",
+        "prompt"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/AbubakrChan/product-launch-motion",
+        "source": "GitHub social preview of https://github.com/AbubakrChan/product-launch-motion",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:skill": "Claude Code skill for generating polished product launch videos directly from code by pasting your website URL.",
+        "autonomy": "Automates launch video creation in Claude Code from a single website URL prompt with spring-driven motion choreography.",
+        "freeTier": "Open-source MIT skill installable via npx skills update."
+      },
+      "agent_features_since": "2026-07",
+      "agent_features_source": "https://github.com/AbubakrChan/product-launch-motion",
+      "verified_at": "2026-12-24"
     },
     {
       "slug": "quickture",
@@ -7625,6 +10622,62 @@
       "agent_features_since": null,
       "agent_features_source": null,
       "verified_at": "2026-12-11"
+    },
+    {
+      "slug": "resolve-claude-mcp",
+      "name": "Resolve Claude MCP",
+      "url": "https://github.com/barckley75/resolve-claude-mcp",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/resolve-claude-mcp",
+      "alternativesUrl": "https://framestack.tools/alternatives/resolve-claude-mcp",
+      "summary": "MIT Model Context Protocol bridge connecting DaVinci Resolve Studio to Claude AI for natural-language timeline editing, color grading, and Fusion compositing.",
+      "summaryZh": "开源 MIT 的 DaVinci Resolve Studio MCP 桥接服务器，让 Claude AI 通过自然语言控制达芬奇时间线剪辑、调色与 Fusion 合成。",
+      "categories": [
+        "mcp-servers",
+        "nle-plugins"
+      ],
+      "controlSurface": [
+        "mcp",
+        "scripting-api"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "timeline-edit",
+        "color",
+        "compose",
+        "effects"
+      ],
+      "inputs": [
+        "resolve-project"
+      ],
+      "exports": [
+        "resolve"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/barckley75/resolve-claude-mcp",
+        "source": "GitHub social preview of https://github.com/barckley75/resolve-claude-mcp",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Connects DaVinci Resolve Studio to Claude AI through the Model Context Protocol for timeline editing and color grading.",
+        "exports:resolve": "Applies AI-assisted edits, color grading, and Fusion compositing directly inside your open DaVinci Resolve Studio project.",
+        "freeTier": "Open-source MIT bridge requiring a local DaVinci Resolve Studio installation."
+      },
+      "agent_features_since": "2026-04",
+      "agent_features_source": "https://github.com/barckley75/resolve-claude-mcp",
+      "verified_at": "2026-12-24"
     },
     {
       "slug": "revid",
@@ -7728,6 +10781,235 @@
       "agent_features_since": null,
       "agent_features_source": null,
       "verified_at": "2026-12-09"
+    },
+    {
+      "slug": "scenario-skills",
+      "name": "Scenario Agent Skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/scenario-skills",
+      "alternativesUrl": "https://framestack.tools/alternatives/scenario-skills",
+      "summary": "Official MIT agent skills library teaching Claude Code, Cursor, Codex, and Copilot to generate production video, images, audio, and 3D assets through the Scenario MCP server.",
+      "summaryZh": "Scenario 官方开源 MIT 的 Agent 技能库，教 Claude Code、Cursor、Codex 等通过 Scenario MCP 服务器自动选型并生成商用级视频、图像、音频与 3D 资产。",
+      "categories": [
+        "agent-skills",
+        "mcp-servers"
+      ],
+      "controlSurface": [
+        "skill",
+        "mcp"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "generate",
+        "effects",
+        "compose"
+      ],
+      "inputs": [
+        "prompt",
+        "image"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss",
+        "byok"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/scenario-labs/skills",
+        "source": "GitHub social preview of https://github.com/scenario-labs/skills",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:skill": "Agent Skills that teach coding agents how to create production-ready video, images, audio, and 3D assets with Scenario.",
+        "controlSurface:mcp": "This skill library connects coding agents such as Claude Code, Cursor, and Codex to creative pipelines through the Scenario MCP server.",
+        "freeTier": "Published under the MIT license as an open-source skill repository paired with your Scenario account."
+      },
+      "agent_features_since": "2026-08",
+      "agent_features_source": "https://github.com/scenario-labs/skills",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "scenario-blender-mcp",
+      "name": "Scenario for Blender MCP",
+      "url": "https://github.com/scenario-labs/blender-plugin",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/scenario-blender-mcp",
+      "alternativesUrl": "https://framestack.tools/alternatives/scenario-blender-mcp",
+      "summary": "GPL-3.0 Blender addon and local MCP server bringing AI video, image, 3D, PBR material, audio, and camera-move generation directly into the Blender viewport for agents and artists.",
+      "summaryZh": "Scenario 开源 GPL-3.0 的 Blender 插件与本地 MCP 服务器，将 AI 视频、图像、3D 网格、PBR 材质、音频与镜头运镜直接接入 Blender 视口供 Agent 调用。",
+      "categories": [
+        "mcp-servers",
+        "nle-plugins"
+      ],
+      "controlSurface": [
+        "mcp",
+        "plugin"
+      ],
+      "autonomy": "copilot",
+      "editOps": [
+        "generate",
+        "effects",
+        "compose"
+      ],
+      "inputs": [
+        "prompt",
+        "image",
+        "3d-scene"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "plugin",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss",
+        "byok"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "GPL-3.0",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/scenario-labs/blender-plugin",
+        "source": "GitHub social preview of https://github.com/scenario-labs/blender-plugin",
+        "license": "GitHub repo preview image; GPL-3.0"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Ships a local MCP server alongside the Blender viewport composer and sidebar for AI image, video, and 3D generation.",
+        "controlSurface:plugin": "Blender viewport plugin using scene captures and selected meshes as inputs for camera moves and greybox blockouts.",
+        "freeTier": "Open-source GPL-3.0 plugin with bring-your-own Scenario API credentials."
+      },
+      "agent_features_since": "2026-08",
+      "agent_features_source": "https://github.com/scenario-labs/blender-plugin",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "seedance2-skill",
+      "name": "Seedance 2.0 Prompt Skill",
+      "url": "https://github.com/dexhunter/seedance2-skill",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/seedance2-skill",
+      "alternativesUrl": "https://framestack.tools/alternatives/seedance2-skill",
+      "summary": "Open-source MIT agent skill for Claude Code, Cursor, and Cline specializing in ByteDance Seedance 2.0 video generation prompts, @-reference syntax, camera language, and multimodal shot templates.",
+      "summaryZh": "面向 Claude Code、Cursor、Cline 的字节跳动即梦 Seedance 2.0 提示词工程 Agent 技能，内置 @ 参考语法规范、镜头运镜词典与多模态视频分镜模板。",
+      "categories": [
+        "agent-skills",
+        "generative-edit"
+      ],
+      "controlSurface": [
+        "skill"
+      ],
+      "autonomy": "copilot",
+      "editOps": [
+        "storyboard",
+        "generate"
+      ],
+      "inputs": [
+        "prompt",
+        "image",
+        "video"
+      ],
+      "exports": [
+        "json"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/dexhunter/seedance2-skill",
+        "source": "GitHub social preview of https://github.com/dexhunter/seedance2-skill",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:skill": "Agent skills for writing structured video generation prompts for Seedance 2.0 in Claude Code, Cursor, and Cline.",
+        "autonomy": "Guides coding agents through input constraints, reference syntax, camera language, and reusable shot prompt templates.",
+        "freeTier": "Free open-source MIT prompt skill repository with ready-to-use templates."
+      },
+      "agent_features_since": "2026-02",
+      "agent_features_source": "https://github.com/dexhunter/seedance2-skill",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "shorts-studio-skills",
+      "name": "Shorts Studio Skills",
+      "url": "https://github.com/fahniazz/shorts-studio-skills",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/shorts-studio-skills",
+      "alternativesUrl": "https://framestack.tools/alternatives/shorts-studio-skills",
+      "summary": "MIT bundle of four agent skills for Claude Code, OpenAI Codex, and Google Gemini CLI to produce vertical YouTube Shorts, TikToks, and Reels with 3D animation and word-synced captions locally.",
+      "summaryZh": "开源 MIT 的竖屏短视频四合一 Agent 技能包，支持 Claude Code、Codex 与 Gemini CLI 在本地制作 3D 故事短片、逐词同步字幕与脚本动画。",
+      "categories": [
+        "agent-skills",
+        "captions-shorts"
+      ],
+      "controlSurface": [
+        "skill",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "story",
+        "captions",
+        "compose",
+        "reframe",
+        "render"
+      ],
+      "inputs": [
+        "prompt",
+        "script"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/fahniazz/shorts-studio-skills",
+        "source": "GitHub social preview of https://github.com/fahniazz/shorts-studio-skills",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:skill": "This repository supports Claude Code, OpenAI Codex, and Google Gemini CLI with four skills for creating vertical short videos locally.",
+        "autonomy": "Builds animated 3D story shorts, word-synced captions, and code-driven vertical short videos directly on your machine.",
+        "freeTier": "Free open-source MIT repository running locally on your computer."
+      },
+      "agent_features_since": "2026-11",
+      "agent_features_source": "https://github.com/fahniazz/shorts-studio-skills",
+      "verified_at": "2026-12-24"
     },
     {
       "slug": "shotcut-mcp",
@@ -7879,8 +11161,8 @@
     {
       "slug": "siu",
       "name": "Siu",
-      "url": "https://siu.siuwork.com/",
-      "pricingUrl": "https://siu.siuwork.com/#plans",
+      "url": "https://siu.siuwork.com/en/",
+      "pricingUrl": "https://siu.siuwork.com/en/#plans",
       "framestackUrl": "https://framestack.tools/tools/siu",
       "alternativesUrl": "https://framestack.tools/alternatives/siu",
       "summary": "Apple Silicon Mac desktop rough-cut editor for travel footage. Describe your story to organize chapters, select shots, cut to music beats locally, revise shots or full edits via comment on a mind map or timeline, and export MP4 or Premiere Pro XML.",
@@ -7919,7 +11201,7 @@
       "demo": {
         "type": "og-image",
         "url": "https://siu.siuwork.com/og-cover.png",
-        "source": "https://siu.siuwork.com/",
+        "source": "https://siu.siuwork.com/en/",
         "license": "Vendor promotional asset (siu.siuwork.com)"
       },
       "evidence": {
@@ -7928,7 +11210,61 @@
         "editOps:rough-cut": "Plans chapters from user footage, cuts to beat markers locally, and revises individual shots or full edits by comment (siu.siuwork.com)."
       },
       "agent_features_since": "2026-12",
-      "agent_features_source": "https://siu.siuwork.com/",
+      "agent_features_source": "https://siu.siuwork.com/en/",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "sonic-match-mcp",
+      "name": "Sonicmatch MCP",
+      "url": "https://github.com/js713-lab/sonic-match-mcp",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/sonic-match-mcp",
+      "alternativesUrl": "https://framestack.tools/alternatives/sonic-match-mcp",
+      "summary": "Video-native MIT MCP server for Claude Desktop, Cursor, and Codex that watches footage visually to return royalty-free BGM matches, 12-20s hook windows, and FFmpeg audio ducking specs.",
+      "summaryZh": "开源 MIT 的视频原生配乐 MCP 服务器，直接「观看」视频画面而非仅读文案，返回无版权背景音乐候选、12-20 秒高潮窗口与 FFmpeg 自动闪避混音参数。",
+      "categories": [
+        "mcp-servers"
+      ],
+      "controlSurface": [
+        "mcp",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "audio-mix",
+        "search",
+        "selects"
+      ],
+      "inputs": [
+        "video"
+      ],
+      "exports": [
+        "json"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/js713-lab/sonic-match-mcp",
+        "source": "GitHub social preview of https://github.com/js713-lab/sonic-match-mcp",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:mcp": "This video-native MCP server works with Claude Desktop, Cursor, and Codex to return license-safe BGM matches from footage.",
+        "autonomy": "Watches the video footage directly and returns a music shortlist, hook window timing, and an FFmpeg ducking specification.",
+        "freeTier": "Open-source MIT MCP package runnable via sonicmatch-mcp."
+      },
+      "agent_features_since": "2026-09",
+      "agent_features_source": "https://github.com/js713-lab/sonic-match-mcp",
       "verified_at": "2026-12-24"
     },
     {
@@ -7988,6 +11324,64 @@
       "agent_features_since": "2026-03",
       "agent_features_source": "GitHub repo created_at (agent-native project) https://github.com/elliotttate/SpliceKit",
       "verified_at": "2026-11-04"
+    },
+    {
+      "slug": "stickman-video-director",
+      "name": "Stickman Video Director",
+      "url": "https://github.com/doorlessai/stickman-video-director",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/stickman-video-director",
+      "alternativesUrl": "https://framestack.tools/alternatives/stickman-video-director",
+      "summary": "Open-source MIT AI agent skill for Claude Code and Codex that turns a single prompt or script into animated stickman videos with voiceover, captions, and sound across 20 visual styles.",
+      "summaryZh": "开源 MIT 的 Claude Code / Codex 视频导演技能，输入一句话或脚本即可全自动生成包含配音、字幕与音效的火柴人动画短视频，内置 20 种爆款风格。",
+      "categories": [
+        "agent-skills",
+        "prompt-to-video"
+      ],
+      "controlSurface": [
+        "skill",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "story",
+        "voiceover",
+        "captions",
+        "compose",
+        "render"
+      ],
+      "inputs": [
+        "prompt",
+        "script"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/doorlessai/stickman-video-director",
+        "source": "GitHub social preview of https://github.com/doorlessai/stickman-video-director",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:skill": "AI Agent Skill for Claude Code and Codex that turns any script into animated stickman videos for faceless YouTube channels.",
+        "autonomy": "Send your AI agent one message and get back a finished stickman video with script, voiceover, captions, and sound.",
+        "freeTier": "Open-source MIT agent skill runnable locally with 20 battle-tested animation styles."
+      },
+      "agent_features_since": "2026-08",
+      "agent_features_source": "https://github.com/doorlessai/stickman-video-director",
+      "verified_at": "2026-12-24"
     },
     {
       "slug": "sum-video-to-text",
@@ -8122,6 +11516,67 @@
       "agent_features_since": null,
       "agent_features_source": null,
       "verified_at": "2026-11-04"
+    },
+    {
+      "slug": "sync-labs",
+      "name": "Sync (sync. labs)",
+      "url": "https://sync.so",
+      "pricingUrl": "https://sync.so/pricing",
+      "framestackUrl": "https://framestack.tools/tools/sync-labs",
+      "alternativesUrl": "https://framestack.tools/alternatives/sync-labs",
+      "summary": "Studio-grade AI lip-sync and visual dubbing platform (Sync-3 / Lipsync-2-Pro) delivering 4K ProRes multi-face dialogue editing via web Studio, REST batch API, Premiere Pro plugin, DaVinci Resolve plugin, and ComfyUI node.",
+      "summaryZh": "电影级 AI 口型同步与视觉配音平台（Sync-3 / Lipsync-2-Pro），支持 4K ProRes 多人对话与侧脸暗光场景，提供网页 Studio、批量 API、Premiere Pro 插件、达芬奇插件及 ComfyUI 节点。",
+      "categories": [
+        "video-apis",
+        "nle-plugins",
+        "generative-edit"
+      ],
+      "controlSurface": [
+        "api",
+        "plugin",
+        "app"
+      ],
+      "autonomy": "autopilot",
+      "editOps": [
+        "dubbing",
+        "generative-edit",
+        "translate"
+      ],
+      "inputs": [
+        "video",
+        "audio"
+      ],
+      "exports": [
+        "mp4",
+        "premiere",
+        "resolve"
+      ],
+      "hosting": [
+        "cloud",
+        "plugin"
+      ],
+      "pricingModel": [
+        "usage-based",
+        "subscription"
+      ],
+      "freeTier": null,
+      "apiPricing": "Pay per second of video plus optional Hobbyist ($5/mo), Creator ($19/mo), Growth ($49/mo) tiers",
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://sync.so/landing/og/sync.png",
+        "source": "https://sync.so",
+        "license": "Vendor promotional asset (sync.so)"
+      },
+      "evidence": {
+        "controlSurface:api": "Provides usage-based batch API docs for Sync-3 and Lipsync-2-Pro visual dubbing and dialogue editing.",
+        "controlSurface:plugin": "Integrates directly into production pipelines via official Premiere plugin, DaVinci Resolve plugin, and ComfyUI node.",
+        "apiPricing": "Pay per second of video with usage-based pricing and optional subscription tiers starting at $5 per month."
+      },
+      "agent_features_since": "2025-01",
+      "agent_features_source": "https://sync.so",
+      "verified_at": "2026-12-24"
     },
     {
       "slug": "tesseract-mirage",
@@ -8433,6 +11888,123 @@
       "verified_at": "2026-11-04"
     },
     {
+      "slug": "video-shotcraft",
+      "name": "video-shotcraft",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/video-shotcraft",
+      "alternativesUrl": "https://framestack.tools/alternatives/video-shotcraft",
+      "summary": "AI video skill for Claude Code and Codex that captures real product pages, picks from 124+ tuned motion recipe cards, storyboards, and renders beat-synced product promos in Remotion.",
+      "summaryZh": "面向 Claude Code 与 Codex 的 Remotion 产品宣传片 Agent 技能，内置 124+ 动效配方卡，可自动抓取产品真实页面、规划分镜并按节拍渲染可编辑宣传视频。",
+      "categories": [
+        "agent-skills",
+        "code-frameworks"
+      ],
+      "controlSurface": [
+        "skill",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "storyboard",
+        "compose",
+        "templates",
+        "render",
+        "effects"
+      ],
+      "inputs": [
+        "prompt",
+        "url",
+        "code-react"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "Apache-2.0",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/Vincentwei1021/video-shotcraft",
+        "source": "GitHub social preview of https://github.com/Vincentwei1021/video-shotcraft",
+        "license": "GitHub repo preview image; Apache-2.0"
+      },
+      "evidence": {
+        "controlSurface:skill": "AI video skill for Claude Code and Codex that builds cinematic, editable product promos with Remotion and 124 shot recipes.",
+        "autonomy": "The agent captures your real pages, picks shots from motion recipes, storyboards the film, and animates it with Remotion.",
+        "freeTier": "Published as an open-source Apache-2.0 repository with free local Remotion rendering and shot recipe gallery."
+      },
+      "agent_features_since": "2026-07",
+      "agent_features_source": "https://github.com/Vincentwei1021/video-shotcraft",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "videolingo",
+      "name": "VideoLingo",
+      "url": "https://github.com/Huanshere/VideoLingo",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/videolingo",
+      "alternativesUrl": "https://framestack.tools/alternatives/videolingo",
+      "summary": "Apache-2.0 automated video translation, Netflix-grade subtitle segmentation, alignment, and AI dubbing studio (19k+ stars) combining Whisper speech recognition with LLM translation and voice cloning.",
+      "summaryZh": "开源 Apache-2.0 的一站式视频翻译、Netflix 级断句字幕对齐与 AI 配音工具（19k+ Star），结合 Whisper 语音识别与大模型翻译实现全自动多语种成片。",
+      "categories": [
+        "captions-shorts"
+      ],
+      "controlSurface": [
+        "app",
+        "cli"
+      ],
+      "autonomy": "autopilot",
+      "editOps": [
+        "transcription",
+        "captions",
+        "translate",
+        "dubbing",
+        "voiceover"
+      ],
+      "inputs": [
+        "video",
+        "media-url"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss",
+        "byok"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "Apache-2.0",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/Huanshere/VideoLingo",
+        "source": "GitHub social preview of https://github.com/Huanshere/VideoLingo",
+        "license": "GitHub repo preview image; Apache-2.0"
+      },
+      "evidence": {
+        "controlSurface:app": "VideoLingo combines speech recognition, subtitle translation, segmentation, and dubbing in one automated interface.",
+        "autonomy": "One-click fully automated pipeline producing segmented subtitle files and subtitled or dubbed videos.",
+        "freeTier": "Open-source Apache-2.0 project runnable locally with your own LLM and TTS keys."
+      },
+      "agent_features_since": "2024-08",
+      "agent_features_source": "https://github.com/Huanshere/VideoLingo",
+      "verified_at": "2026-12-24"
+    },
+    {
       "slug": "videoventure",
       "name": "VideoVenture",
       "url": "https://www.videoventure.ai/",
@@ -8528,6 +12100,65 @@
       }
     },
     {
+      "slug": "vidu",
+      "name": "Vidu AI",
+      "url": "https://www.vidu.com",
+      "pricingUrl": "https://www.vidu.com/pricing",
+      "framestackUrl": "https://framestack.tools/tools/vidu",
+      "alternativesUrl": "https://framestack.tools/alternatives/vidu",
+      "summary": "Shengshu Technology's flagship multimodal AI video generation studio and open API (Vidu Q3/Q4 & Vidu Agent) specializing in reference-to-video multi-subject consistency and real-time interactive video creation.",
+      "summaryZh": "生数科技自研旗舰多模态 AI 视频生成平台与 API（Vidu Q3/Q4 与 Vidu Agent），主打参考生视频多主体一致性、图生视频、文生视频与实时交互创作。",
+      "categories": [
+        "generative-edit",
+        "prompt-to-video",
+        "video-apis"
+      ],
+      "controlSurface": [
+        "app",
+        "api"
+      ],
+      "autonomy": "autopilot",
+      "editOps": [
+        "generate",
+        "generative-edit",
+        "templates"
+      ],
+      "inputs": [
+        "prompt",
+        "image",
+        "video"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "freemium",
+        "subscription",
+        "credits"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://www.vidu.cn/pwas/maskable-icon-512x512.png",
+        "source": "https://www.vidu.com",
+        "license": "Vendor promotional asset (vidu.com)"
+      },
+      "evidence": {
+        "controlSurface:app": "Vidu AI offers reference-to-video, image-to-video, text-to-video, and Vidu Agent workflows with multi-subject consistency.",
+        "controlSurface:api": "Provides an enterprise Open API platform alongside web and mobile apps for programmatic video generation.",
+        "autonomy": "Turns text prompts and multiple reference images into consistent video shots in a few steps."
+      },
+      "agent_features_since": "2025-01",
+      "agent_features_source": "https://www.vidu.com",
+      "verified_at": "2026-12-24"
+    },
+    {
       "slug": "visla",
       "name": "Visla",
       "url": "https://www.visla.us",
@@ -8579,6 +12210,179 @@
       "agent_features_since": null,
       "agent_features_source": null,
       "verified_at": "2026-11-04"
+    },
+    {
+      "slug": "vox-director",
+      "name": "Vox Director",
+      "url": "https://github.com/Alisa0808/vox-director",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/vox-director",
+      "alternativesUrl": "https://framestack.tools/alternatives/vox-director",
+      "summary": "MIT agent skill for Claude Code and Codex that turns a one-line topic into a Vox-style paper-collage explainer or ad video with automated script, keyframes, motion, voiceover, and FFmpeg assembly.",
+      "summaryZh": "开源 MIT 的 Vox 风格纸艺拼贴解说视频 Agent 技能，支持 Claude Code 与 Codex 一句话触发脚本、拼贴关键帧、动效、旁白、配乐与本地 FFmpeg 成片。",
+      "categories": [
+        "agent-skills",
+        "prompt-to-video"
+      ],
+      "controlSurface": [
+        "skill",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "story",
+        "storyboard",
+        "voiceover",
+        "captions",
+        "compose",
+        "render"
+      ],
+      "inputs": [
+        "prompt"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss",
+        "byok"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/Alisa0808/vox-director",
+        "source": "GitHub social preview of https://github.com/Alisa0808/vox-director",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:skill": "An agent skill usable by any coding agent to turn one topic into a finished Vox-style paper-collage explainer or ad video.",
+        "autonomy": "Automates script writing, collage keyframes, motion, voice-over, music, and captions end to end with local FFmpeg assembly.",
+        "freeTier": "Open-source MIT skill running locally with FFmpeg and bring-your-own API keys."
+      },
+      "agent_features_since": "2026-07",
+      "agent_features_source": "https://github.com/Alisa0808/vox-director",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "wavespeed-ai",
+      "name": "WaveSpeedAI",
+      "url": "https://wavespeed.ai",
+      "pricingUrl": "https://wavespeed.ai/pricing",
+      "framestackUrl": "https://framestack.tools/tools/wavespeed-ai",
+      "alternativesUrl": "https://framestack.tools/alternatives/wavespeed-ai",
+      "summary": "High-speed multimodal inference API, desktop app, CLI, and MCP platform serving accelerated AI video and image models with transparent pay-as-you-go pricing and no credit card required to start.",
+      "summaryZh": "高速多模态视频与图像推理 API 平台，同时提供 MCP 服务器、CLI 与桌面端，让 AI Agent 极速调用主流视频生成与编辑模型，透明按量计费且支持免费开始。",
+      "categories": [
+        "video-apis",
+        "mcp-servers"
+      ],
+      "controlSurface": [
+        "api",
+        "mcp",
+        "cli",
+        "app"
+      ],
+      "autonomy": "programmatic",
+      "editOps": [
+        "generate",
+        "generative-edit",
+        "effects"
+      ],
+      "inputs": [
+        "prompt",
+        "image",
+        "video"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud",
+        "desktop"
+      ],
+      "pricingModel": [
+        "usage-based",
+        "freemium"
+      ],
+      "freeTier": true,
+      "apiPricing": "Pay only for what you use with no hidden fees",
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://static.wavespeed.ai/media/images/20260721112711_knz3nwct.webp",
+        "source": "https://wavespeed.ai",
+        "license": "Vendor promotional asset (wavespeed.ai)"
+      },
+      "evidence": {
+        "controlSurface:mcp": "WaveSpeedAI provides an MCP and CLI interface to connect your AI agent or run any video model from your terminal.",
+        "controlSurface:api": "Simple and transparent pay-only-for-what-you-use cloud API for AI video and image processing workflows.",
+        "freeTier": "Start building for free with no credit card required alongside free browser editing and conversion tools."
+      },
+      "agent_features_since": "2026-01",
+      "agent_features_source": "https://wavespeed.ai/pricing",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "whisperx",
+      "name": "WhisperX",
+      "url": "https://github.com/m-bain/whisperX",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/whisperx",
+      "alternativesUrl": "https://framestack.tools/alternatives/whisperx",
+      "summary": "BSD-2-Clause open-source speech recognition engine (27k+ stars) providing fast batched Whisper transcription with accurate phoneme-level word timestamps and speaker diarization for video editing pipelines.",
+      "summaryZh": "开源 BSD-2-Clause 高精度语音转写引擎（27k+ Star），提供高速批处理 Whisper 转写、音素级逐词时间戳对齐与说话人分离，是各类 AI 视频剪辑与字幕管线的核心组件。",
+      "categories": [
+        "captions-shorts"
+      ],
+      "controlSurface": [
+        "cli",
+        "sdk"
+      ],
+      "autonomy": "programmatic",
+      "editOps": [
+        "transcription",
+        "captions"
+      ],
+      "inputs": [
+        "video",
+        "audio"
+      ],
+      "exports": [
+        "json"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "BSD-2-Clause",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/m-bain/whisperX",
+        "source": "GitHub social preview of https://github.com/m-bain/whisperX",
+        "license": "GitHub repo preview image; BSD-2-Clause"
+      },
+      "evidence": {
+        "controlSurface:cli": "Automatic speech recognition CLI and Python library providing accurate word-level timestamps and speaker diarization.",
+        "autonomy": "Aligns Whisper transcripts with wav2vec2 phoneme models and diarizes speakers automatically for captioning pipelines.",
+        "freeTier": "Free open-source BSD-2-Clause package running locally on CPU or GPU."
+      },
+      "agent_features_since": "2022-12",
+      "agent_features_source": "https://github.com/m-bain/whisperX",
+      "verified_at": "2026-12-24"
     },
     {
       "slug": "wisecut",
@@ -8691,6 +12495,121 @@
       "verified_at": "2026-12-16"
     },
     {
+      "slug": "youtube-clipper-skill",
+      "name": "YouTube Clipper Skill",
+      "url": "https://github.com/op7418/Youtube-clipper-skill",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/youtube-clipper-skill",
+      "alternativesUrl": "https://framestack.tools/alternatives/youtube-clipper-skill",
+      "summary": "MIT Claude Code skill for downloading YouTube videos, running AI semantic chaptering, clipping highlight segments, translating bilingual subtitles, and burning captions into finished clips.",
+      "summaryZh": "开源 MIT 的 Claude Code YouTube 切片技能，自动下载视频、AI 语义分章、截取精华片段、翻译双语字幕并烧录导出。",
+      "categories": [
+        "agent-skills",
+        "captions-shorts"
+      ],
+      "controlSurface": [
+        "skill",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "clipping",
+        "chapters",
+        "captions",
+        "translate",
+        "render"
+      ],
+      "inputs": [
+        "media-url",
+        "video"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/op7418/Youtube-clipper-skill",
+        "source": "GitHub social preview of https://github.com/op7418/Youtube-clipper-skill",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:skill": "AI-powered YouTube video clipper skill for Claude Code that downloads videos, clips segments, and burns bilingual subtitles.",
+        "autonomy": "Automates semantic chapter analysis, segment clipping, bilingual subtitle translation, and burned-in video rendering.",
+        "freeTier": "Open-source MIT skill running locally via Claude Code and FFmpeg."
+      },
+      "agent_features_since": "2026-01",
+      "agent_features_source": "https://github.com/op7418/Youtube-clipper-skill",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "yutu",
+      "name": "yutu (YouTube MCP & CLI)",
+      "url": "https://github.com/eat-pray-ai/yutu",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/yutu",
+      "alternativesUrl": "https://framestack.tools/alternatives/yutu",
+      "summary": "Apache-2.0 CLI, MCP server, and AI agent skill automating YouTube video workflows—uploading, updating metadata, captions, playlists, comments, and channel management.",
+      "summaryZh": "Apache-2.0 开源 YouTube 自动化命令行、MCP 服务器与 Agent 技能，支持通过 AI Agent 自动上传视频、优化元数据、管理字幕、播放列表与频道内容。",
+      "categories": [
+        "mcp-servers",
+        "agent-skills"
+      ],
+      "controlSurface": [
+        "mcp",
+        "cli",
+        "skill"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "captions",
+        "chapters",
+        "summarize"
+      ],
+      "inputs": [
+        "video",
+        "media-url"
+      ],
+      "exports": [
+        "json"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "Apache-2.0",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/eat-pray-ai/yutu",
+        "source": "GitHub social preview of https://github.com/eat-pray-ai/yutu",
+        "license": "GitHub repo preview image; Apache-2.0"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Yutu is a CLI, MCP server, and AI Agent that automates YouTube workflows from uploading videos to managing playlists.",
+        "controlSurface:skill": "Provides an installable skill for AI Agents alongside Homebrew, Winget, and npm CLI packages.",
+        "freeTier": "Open-source Apache-2.0 Go binary and MCP server."
+      },
+      "agent_features_since": "2023-05",
+      "agent_features_source": "https://github.com/eat-pray-ai/yutu",
+      "verified_at": "2026-12-24"
+    },
+    {
       "slug": "24fps",
       "name": "24fps",
       "url": "https://24fps.dev",
@@ -8787,6 +12706,63 @@
       },
       "agent_features_since": "2026-12",
       "agent_features_source": "https://aivideoexpander.net/",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "anything2explainer",
+      "name": "anything2explainer",
+      "url": "https://github.com/Vincentwei1021/anything2explainer",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/anything2explainer",
+      "alternativesUrl": "https://framestack.tools/alternatives/anything2explainer",
+      "summary": "Claude Code and Codex skill that turns any topic into a black-canvas motion-graphics explainer video rendered frame-by-frame in Remotion (React + TypeScript) with TTS voiceover and subtitles.",
+      "summaryZh": "Claude Code / Codex 解说视频技能：输入任意主题即可用 Remotion（React + TypeScript）逐帧绘制黑底动效科普视频，自带中英文 TTS 旁白、字幕与章节进度条。",
+      "categories": [
+        "agent-skills",
+        "prompt-to-video"
+      ],
+      "controlSurface": [
+        "skill",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "story",
+        "voiceover",
+        "captions",
+        "compose",
+        "render"
+      ],
+      "inputs": [
+        "prompt",
+        "code-react"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/Vincentwei1021/anything2explainer",
+        "source": "GitHub social preview of https://github.com/Vincentwei1021/anything2explainer",
+        "license": "GitHub repo preview image; open source"
+      },
+      "evidence": {
+        "controlSurface:skill": "Claude Code and Codex skill that turns any topic into a black-canvas motion-graphics explainer video in Chinese or English.",
+        "autonomy": "Every frame is drawn in code with Remotion alongside automated TTS voiceover, subtitles, and a chapter progress bar."
+      },
+      "agent_features_since": "2026-09",
+      "agent_features_source": "https://github.com/Vincentwei1021/anything2explainer",
       "verified_at": "2026-12-24"
     },
     {
@@ -9148,6 +13124,64 @@
       "agent_features_since": "2025-09",
       "agent_features_source": "https://www.hedra.com",
       "verified_at": "2026-12-09"
+    },
+    {
+      "slug": "herk-edit-kit",
+      "name": "Herk Edit Kit",
+      "url": "https://github.com/nateherkai/herk-edit-kit",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/herk-edit-kit",
+      "alternativesUrl": "https://framestack.tools/alternatives/herk-edit-kit",
+      "summary": "Video-editing skill kit for Codex and Claude Code built on HyperFrames and GSAP: 15 agent skills to cut dead air, review mistakes, plan stories, and build reels and YouTube Shorts.",
+      "summaryZh": "基于 HyperFrames 与 GSAP 的 Codex / Claude Code 视频剪辑技能套件，包含 15 个可组合技能，自动切除静音、筛选废片、梳理故事线并生成竖屏短视频与动效片头。",
+      "categories": [
+        "agent-skills",
+        "captions-shorts"
+      ],
+      "controlSurface": [
+        "skill",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "silence-removal",
+        "bad-takes",
+        "rough-cut",
+        "story",
+        "effects",
+        "render"
+      ],
+      "inputs": [
+        "video",
+        "prompt"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/nateherkai/herk-edit-kit",
+        "source": "GitHub social preview of https://github.com/nateherkai/herk-edit-kit",
+        "license": "GitHub repo preview image; open source"
+      },
+      "evidence": {
+        "controlSurface:skill": "Video-editing kit of 15 skills for Codex and Claude Code to edit videos, reels, and YouTube Shorts on HyperFrames.",
+        "autonomy": "Lets coding agents cut dead air, review mistakes, plan story structure, and build motion graphics with HyperFrames and GSAP."
+      },
+      "agent_features_since": "2026-04",
+      "agent_features_source": "https://github.com/nateherkai/herk-edit-kit",
+      "verified_at": "2026-12-24"
     },
     {
       "slug": "imagivid",
@@ -10083,6 +14117,115 @@
       "verified_at": "2026-12-12"
     },
     {
+      "slug": "hunyuan-video",
+      "name": "Tencent HunyuanVideo",
+      "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/hunyuan-video",
+      "alternativesUrl": "https://framestack.tools/alternatives/hunyuan-video",
+      "summary": "Tencent's open-source large video generation foundation model framework (12.9k+ stars) shipping PyTorch model definitions, pre-trained weights, and local sampling scripts for text-to-video synthesis.",
+      "summaryZh": "腾讯混元开源大参数视频生成基础模型框架（12.9k+ Star），公开 PyTorch 模型定义、预训练权重与推理脚本，支持高质量文生视频本地部署。",
+      "categories": [
+        "generative-edit"
+      ],
+      "controlSurface": [
+        "sdk",
+        "cli"
+      ],
+      "autonomy": "programmatic",
+      "editOps": [
+        "generate"
+      ],
+      "inputs": [
+        "prompt",
+        "image"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/Tencent-Hunyuan/HunyuanVideo",
+        "source": "GitHub social preview of https://github.com/Tencent-Hunyuan/HunyuanVideo",
+        "license": "GitHub repo preview image; open source"
+      },
+      "evidence": {
+        "controlSurface:sdk": "Open-source PyTorch repository containing model definitions, pre-trained weights, and inference sampling code for HunyuanVideo.",
+        "autonomy": "Systematic large-scale text-to-video generation framework runnable on local GPU clusters."
+      },
+      "agent_features_since": "2024-11",
+      "agent_features_source": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "topaz-video",
+      "name": "Topaz Video",
+      "url": "https://www.topazlabs.com/topaz-video",
+      "pricingUrl": "https://www.topazlabs.com/pricing",
+      "framestackUrl": "https://framestack.tools/tools/topaz-video",
+      "alternativesUrl": "https://framestack.tools/alternatives/topaz-video",
+      "summary": "Industry-standard local AI video enhancement desktop app and NLE plugin suite using temporally aware neural models to upscale, deinterlace, denoise, stabilize, and interpolate frame rates.",
+      "summaryZh": "Topaz Labs 旗舰本地 AI 视频画质增强软件与 NLE 插件套件，采用时序感知神经网络模型执行 4K/8K 超分放大、降噪、去交错、防抖与高帧率补帧。",
+      "categories": [
+        "nle-plugins",
+        "generative-edit"
+      ],
+      "controlSurface": [
+        "app",
+        "plugin",
+        "cli"
+      ],
+      "autonomy": "assist",
+      "editOps": [
+        "effects",
+        "generative-edit",
+        "render"
+      ],
+      "inputs": [
+        "video"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "desktop",
+        "local-desktop",
+        "plugin"
+      ],
+      "pricingModel": [
+        "subscription",
+        "one-time"
+      ],
+      "freeTier": null,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://cdn.prod.website-files.com/6005fac27a49a9cd477afb63/68ca910577540672ae401448_opengraph-topaz-video.webp",
+        "source": "https://www.topazlabs.com/topaz-video",
+        "license": "Vendor promotional asset (topazlabs.com)"
+      },
+      "evidence": {
+        "controlSurface:app": "Use and compare temporally aware AI models in Topaz Video trained to upscale, enhance, stabilize, and smooth footage.",
+        "autonomy": "Automated cinema-grade video restoration, upscaling, stabilization, and frame-rate smoothing with local GPU acceleration."
+      },
+      "agent_features_since": "2024-01",
+      "agent_features_source": "https://www.topazlabs.com/topaz-video",
+      "verified_at": "2026-12-24"
+    },
+    {
       "slug": "tweenslopvideo",
       "name": "TweenSlopVideo",
       "url": "https://tweenslopvideo.com/",
@@ -10366,6 +14509,64 @@
       }
     },
     {
+      "slug": "video-talkcraft",
+      "name": "video-talkcraft",
+      "url": "https://github.com/Vincentwei1021/video-talkcraft",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/video-talkcraft",
+      "alternativesUrl": "https://framestack.tools/alternatives/video-talkcraft",
+      "summary": "Voiceover-driven motion-design Agent Skill for Claude Code and Codex featuring word-level audio alignment, 108 motion recipe cards, SHOTBOOK storyboarding, and Remotion rendering.",
+      "summaryZh": "面向口播解说视频的 Claude Code / Codex 动效 Agent 技能，支持本机字级人声时间戳对齐、108 张动效配方卡、SHOTBOOK 分镜与 Remotion 渲染。",
+      "categories": [
+        "agent-skills",
+        "code-frameworks"
+      ],
+      "controlSurface": [
+        "skill",
+        "cli"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "storyboard",
+        "captions",
+        "templates",
+        "compose",
+        "render"
+      ],
+      "inputs": [
+        "script",
+        "audio",
+        "code-react"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/Vincentwei1021/video-talkcraft",
+        "source": "GitHub social preview of https://github.com/Vincentwei1021/video-talkcraft",
+        "license": "GitHub repo preview image; open source"
+      },
+      "evidence": {
+        "controlSurface:skill": "Agent skill that turns Claude Code or Codex into a motion-design studio for voiceover-driven explainer videos.",
+        "autonomy": "Aligns word-level timestamps locally, writes semantic beats into a storyboard, and renders synced motion graphics in Remotion."
+      },
+      "agent_features_since": "2026-08",
+      "agent_features_source": "https://github.com/Vincentwei1021/video-talkcraft",
+      "verified_at": "2026-12-24"
+    },
+    {
       "slug": "vimezzo-studio",
       "name": "Vimezzo Studio",
       "url": "https://vimezzo.com/en-us",
@@ -10526,6 +14727,112 @@
       "agent_features_since": "2026-04",
       "agent_features_source": "GitHub repo created_at (agent-native project) https://github.com/znyupup/ai-video-editing-skill",
       "verified_at": "2026-11-04"
+    },
+    {
+      "slug": "youtube-mcp-server",
+      "name": "YouTube MCP Server",
+      "url": "https://github.com/ZubeidHendricks/youtube-mcp-server",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/youtube-mcp-server",
+      "alternativesUrl": "https://framestack.tools/alternatives/youtube-mcp-server",
+      "summary": "MIT Model Context Protocol server for the YouTube Data API exposing 10 structured MCP tools for video search, metadata inspection, Shorts workflows, and channel analytics.",
+      "summaryZh": "开源 MIT 的 YouTube Data API MCP 服务器，提供 10 个标准化 MCP 工具用于视频管理、Shorts 创作流程、字幕与频道数据分析。",
+      "categories": [
+        "mcp-servers"
+      ],
+      "controlSurface": [
+        "mcp",
+        "api"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "search",
+        "summarize",
+        "transcription"
+      ],
+      "inputs": [
+        "media-url",
+        "prompt"
+      ],
+      "exports": [
+        "json"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/ZubeidHendricks/youtube-mcp-server",
+        "source": "GitHub social preview of https://github.com/ZubeidHendricks/youtube-mcp-server",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:mcp": "A Model Context Protocol server for the YouTube API exposing 10 MCP tools for video management, Shorts, and analytics.",
+        "freeTier": "Open-source MIT MCP server using your own YouTube Data API key."
+      },
+      "agent_features_since": "2024-12",
+      "agent_features_source": "https://github.com/ZubeidHendricks/youtube-mcp-server",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "mcp-server-youtube-transcript",
+      "name": "YouTube Transcript MCP (kimtaeyoon83)",
+      "url": "https://github.com/kimtaeyoon83/mcp-server-youtube-transcript",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/mcp-server-youtube-transcript",
+      "alternativesUrl": "https://framestack.tools/alternatives/mcp-server-youtube-transcript",
+      "summary": "Popular MIT MCP server that downloads captions and transcripts directly from YouTube videos for LLM summarization, clipping research, and script editing.",
+      "summaryZh": "高星开源 MIT 的 YouTube 字幕转写 MCP 服务器，让 Claude 等 LLM 直接抓取视频字幕与文稿，用于内容摘要、切片选题与脚本二次编辑。",
+      "categories": [
+        "mcp-servers"
+      ],
+      "controlSurface": [
+        "mcp"
+      ],
+      "autonomy": "assist",
+      "editOps": [
+        "transcription",
+        "captions",
+        "summarize"
+      ],
+      "inputs": [
+        "media-url"
+      ],
+      "exports": [
+        "json"
+      ],
+      "hosting": [
+        "local-desktop",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://opengraph.githubassets.com/1/kimtaeyoon83/mcp-server-youtube-transcript",
+        "source": "GitHub social preview of https://github.com/kimtaeyoon83/mcp-server-youtube-transcript",
+        "license": "GitHub repo preview image; MIT"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Model Context Protocol server providing direct retrieval of YouTube video transcripts, captions, and subtitles.",
+        "freeTier": "Free open-source MIT package installable locally or via Smithery."
+      },
+      "agent_features_since": "2024-11",
+      "agent_features_source": "https://github.com/kimtaeyoon83/mcp-server-youtube-transcript",
+      "verified_at": "2026-12-24"
     },
     {
       "slug": "firefly-video",
