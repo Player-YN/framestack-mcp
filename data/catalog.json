@@ -3,10 +3,10 @@
   "syncedFrom": "local-framestack-repo",
   "syncedAt": "2026-12-24",
   "stats": {
-    "tools": 143,
+    "tools": 145,
     "hubs": 11,
     "curatedPairs": 25,
-    "comparePairs": 117
+    "comparePairs": 119
   },
   "hubs": [
     {
@@ -15,7 +15,7 @@
       "titleZh": "对话式/文稿式 AI 剪辑",
       "keyword": "edit video with chat",
       "intro": "Editors where you type what you want (\"cut the ums\", \"make it vertical\", \"tighten the intro\") and the AI applies the edit to a real timeline or transcript you can still adjust by hand.",
-      "toolCount": 18,
+      "toolCount": 19,
       "url": "https://framestack.tools/category/chat-editors"
     },
     {
@@ -33,7 +33,7 @@
       "titleZh": "剪辑 MCP 服务器",
       "keyword": "video editing MCP server",
       "intro": "MCP servers that let an AI agent operate Premiere Pro, DaVinci Resolve, CapCut, FFmpeg or a cloud editing API through typed tool calls.",
-      "toolCount": 57,
+      "toolCount": 58,
       "url": "https://framestack.tools/category/mcp-servers"
     },
     {
@@ -87,7 +87,7 @@
       "titleZh": "自动字幕·切片·横转竖",
       "keyword": "AI clip long video into shorts",
       "intro": "Autopilot tools that turn a long video, podcast or stream into captioned, reframed vertical clips — many now with APIs and MCP servers for agents.",
-      "toolCount": 26,
+      "toolCount": 27,
       "url": "https://framestack.tools/category/captions-shorts"
     },
     {
@@ -569,9 +569,9 @@
     },
     {
       "a": "concat",
-      "b": "easyclippers",
-      "slug": "concat-vs-easyclippers",
-      "url": "https://framestack.tools/compare/concat-vs-easyclippers",
+      "b": "pogclip",
+      "slug": "concat-vs-pogclip",
+      "url": "https://framestack.tools/compare/concat-vs-pogclip",
       "curated": false
     },
     {
@@ -593,6 +593,13 @@
       "b": "imgly",
       "slug": "diffio-vs-imgly",
       "url": "https://framestack.tools/compare/diffio-vs-imgly",
+      "curated": false
+    },
+    {
+      "a": "easyclippers",
+      "b": "pogclip",
+      "slug": "easyclippers-vs-pogclip",
+      "url": "https://framestack.tools/compare/easyclippers-vs-pogclip",
       "curated": false
     },
     {
@@ -618,9 +625,9 @@
     },
     {
       "a": "exemplary-ai",
-      "b": "easyclippers",
-      "slug": "exemplary-ai-vs-easyclippers",
-      "url": "https://framestack.tools/compare/exemplary-ai-vs-easyclippers",
+      "b": "pogclip",
+      "slug": "exemplary-ai-vs-pogclip",
+      "url": "https://framestack.tools/compare/exemplary-ai-vs-pogclip",
       "curated": false
     },
     {
@@ -929,6 +936,13 @@
       "b": "auto-editor",
       "slug": "silencecut-caption-vs-auto-editor",
       "url": "https://framestack.tools/compare/silencecut-caption-vs-auto-editor",
+      "curated": false
+    },
+    {
+      "a": "siu",
+      "b": "descript",
+      "slug": "siu-vs-descript",
+      "url": "https://framestack.tools/compare/siu-vs-descript",
       "curated": false
     },
     {
@@ -5508,6 +5522,68 @@
       "verified_at": "2026-11-04"
     },
     {
+      "slug": "pogclip",
+      "name": "Pogclip",
+      "url": "https://pogclip.com/tools/youtube-video-clipper",
+      "pricingUrl": "https://pogclip.com/pricing",
+      "framestackUrl": "https://framestack.tools/tools/pogclip",
+      "alternativesUrl": "https://framestack.tools/alternatives/pogclip",
+      "summary": "Cloud AI video clipper turning YouTube, Twitch, or Kick links and uploads into scored vertical MP4 shorts with animated captions, plus an HTTP JSON API v1 (pogclip.com/api) and remote MCP server (pogclip.com/api/mcp) exposing clip_video, transcribe_video, cut_video, edit_captions, and export_clips.",
+      "categories": [
+        "captions-shorts",
+        "mcp-servers"
+      ],
+      "controlSurface": [
+        "mcp",
+        "api",
+        "app",
+        "chat"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "clipping",
+        "captions",
+        "transcription",
+        "reframe",
+        "filler-removal",
+        "b-roll"
+      ],
+      "inputs": [
+        "url",
+        "video"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "freemium",
+        "credits",
+        "subscription"
+      ],
+      "freeTier": true,
+      "apiPricing": "Video-length billing + AI credits; Starter $8.99/mo (5 hrs), Creator $18.99/mo (15 hrs); see pogclip.com/pricing.",
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://pogclip.com/og-home.jpg",
+        "source": "https://pogclip.com/tools/youtube-video-clipper",
+        "license": "Vendor promotional asset (pogclip.com)"
+      },
+      "evidence": {
+        "controlSurface:mcp": "MCP server docs at pogclip.com/mcp document remote endpoint https://pogclip.com/api/mcp and tools including clip_video, cut_video, edit_captions, and export_clips.",
+        "controlSurface:api": "Public developer API docs published at pogclip.com/api.",
+        "editOps:clipping": "Turns long videos, podcasts, and streams into scored vertical short clips (pogclip.com/tools/youtube-video-clipper).",
+        "freeTier": "Free $0/mo plan includes 60 minutes of video processing/month, 10 AI credits, and 1 watermarked clip download per project (pogclip.com/pricing)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://pogclip.com/mcp",
+      "verified_at": "2026-12-24"
+    },
+    {
       "slug": "rendi",
       "name": "Rendi",
       "url": "https://www.rendi.dev",
@@ -7743,6 +7819,61 @@
           }
         ]
       }
+    },
+    {
+      "slug": "siu",
+      "name": "Siu",
+      "url": "https://siu.siuwork.com/",
+      "pricingUrl": "https://siu.siuwork.com/#plans",
+      "framestackUrl": "https://framestack.tools/tools/siu",
+      "alternativesUrl": "https://framestack.tools/alternatives/siu",
+      "summary": "Apple Silicon Mac desktop rough-cut editor for travel footage. Describe your story to organize chapters, select shots, cut to music beats locally, revise shots or full edits via comment on a mind map or timeline, and export MP4 or Premiere Pro XML.",
+      "categories": [
+        "chat-editors"
+      ],
+      "controlSurface": [
+        "app",
+        "chat"
+      ],
+      "autonomy": "copilot",
+      "editOps": [
+        "rough-cut",
+        "selects",
+        "story",
+        "timeline-edit"
+      ],
+      "inputs": [
+        "video"
+      ],
+      "exports": [
+        "mp4",
+        "xml-premiere"
+      ],
+      "hosting": [
+        "desktop"
+      ],
+      "pricingModel": [
+        "one-time",
+        "freemium"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://siu.siuwork.com/og-cover.png",
+        "source": "https://siu.siuwork.com/",
+        "license": "Vendor promotional asset (siu.siuwork.com)"
+      },
+      "evidence": {
+        "hosting:desktop": "Native macOS app v0.3.88 for Apple silicon Macs running macOS 13+ (~27 MB) listed on siu.siuwork.com.",
+        "exports:xml-premiere": "Exports complete Premiere Pro .xml sequences referencing original clips plus separate video, original audio, and music tracks (siu.siuwork.com).",
+        "editOps:rough-cut": "Plans chapters from user footage, cuts to beat markers locally, and revises individual shots or full edits by comment (siu.siuwork.com)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://siu.siuwork.com/",
+      "verified_at": "2026-12-24"
     },
     {
       "slug": "splicekit",
