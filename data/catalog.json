@@ -1,12 +1,12 @@
 {
   "source": "https://framestack.tools",
   "syncedFrom": "local-framestack-repo",
-  "syncedAt": "2026-12-11",
+  "syncedAt": "2026-12-24",
   "stats": {
-    "tools": 117,
+    "tools": 143,
     "hubs": 11,
-    "curatedPairs": 24,
-    "comparePairs": 91
+    "curatedPairs": 25,
+    "comparePairs": 117
   },
   "hubs": [
     {
@@ -15,7 +15,7 @@
       "titleZh": "对话式/文稿式 AI 剪辑",
       "keyword": "edit video with chat",
       "intro": "Editors where you type what you want (\"cut the ums\", \"make it vertical\", \"tighten the intro\") and the AI applies the edit to a real timeline or transcript you can still adjust by hand.",
-      "toolCount": 13,
+      "toolCount": 18,
       "url": "https://framestack.tools/category/chat-editors"
     },
     {
@@ -24,7 +24,7 @@
       "titleZh": "Agent 原生剪辑器",
       "keyword": "AI video editor for agents",
       "intro": "Editors built so that an AI agent — Claude Code, Codex, Cursor, ChatGPT — can read and change the timeline directly, usually over MCP, with a human-visible editor for review.",
-      "toolCount": 15,
+      "toolCount": 19,
       "url": "https://framestack.tools/category/agent-native-editors"
     },
     {
@@ -33,7 +33,7 @@
       "titleZh": "剪辑 MCP 服务器",
       "keyword": "video editing MCP server",
       "intro": "MCP servers that let an AI agent operate Premiere Pro, DaVinci Resolve, CapCut, FFmpeg or a cloud editing API through typed tool calls.",
-      "toolCount": 39,
+      "toolCount": 57,
       "url": "https://framestack.tools/category/mcp-servers"
     },
     {
@@ -42,7 +42,7 @@
       "titleZh": "编程 Agent 视频技能",
       "keyword": "Claude Code video editing skill",
       "intro": "Installable skills and CLI toolkits that teach a coding agent to transcribe, cut, caption and render footage on your machine.",
-      "toolCount": 15,
+      "toolCount": 19,
       "url": "https://framestack.tools/category/agent-skills"
     },
     {
@@ -60,7 +60,7 @@
       "titleZh": "视频编辑 API 与 SDK",
       "keyword": "video editing API",
       "intro": "Cloud render APIs, embeddable editor SDKs and video-understanding APIs that a backend or agent can call to build edits at scale.",
-      "toolCount": 28,
+      "toolCount": 32,
       "url": "https://framestack.tools/category/video-apis"
     },
     {
@@ -87,7 +87,7 @@
       "titleZh": "自动字幕·切片·横转竖",
       "keyword": "AI clip long video into shorts",
       "intro": "Autopilot tools that turn a long video, podcast or stream into captioned, reframed vertical clips — many now with APIs and MCP servers for agents.",
-      "toolCount": 19,
+      "toolCount": 26,
       "url": "https://framestack.tools/category/captions-shorts"
     },
     {
@@ -96,7 +96,7 @@
       "titleZh": "提示词成片 Agent",
       "keyword": "AI video agent from script",
       "intro": "Agents that take a prompt, script, URL or slides and assemble a full edit — scenes, B-roll, voice-over and captions — that you then refine.",
-      "toolCount": 11,
+      "toolCount": 16,
       "url": "https://framestack.tools/category/prompt-to-video"
     },
     {
@@ -105,7 +105,7 @@
       "titleZh": "生成式视频编辑",
       "keyword": "edit video with AI prompt",
       "intro": "Models and apps that change what is inside a shot — remove objects, relight, new angle, extend a clip — from a text prompt, without masks or keyframes.",
-      "toolCount": 12,
+      "toolCount": 15,
       "url": "https://framestack.tools/category/generative-edit"
     }
   ],
@@ -255,6 +255,13 @@
       "b": "heygen",
       "slug": "synthesia-vs-heygen",
       "url": "https://framestack.tools/compare/synthesia-vs-heygen",
+      "curated": true
+    },
+    {
+      "a": "akool",
+      "b": "heygen",
+      "slug": "akool-vs-heygen",
+      "url": "https://framestack.tools/compare/akool-vs-heygen",
       "curated": true
     },
     {
@@ -428,6 +435,13 @@
       "curated": true
     },
     {
+      "a": "akool",
+      "b": "heygen",
+      "slug": "akool-vs-heygen",
+      "url": "https://framestack.tools/compare/akool-vs-heygen",
+      "curated": true
+    },
+    {
       "a": "fal-ai",
       "b": "shotstack",
       "slug": "fal-ai-vs-shotstack",
@@ -450,9 +464,9 @@
     },
     {
       "a": "24fps",
-      "b": "videodb",
-      "slug": "24fps-vs-videodb",
-      "url": "https://framestack.tools/compare/24fps-vs-videodb",
+      "b": "kunavo-claude-plugin",
+      "slug": "24fps-vs-kunavo-claude-plugin",
+      "url": "https://framestack.tools/compare/24fps-vs-kunavo-claude-plugin",
       "curated": false
     },
     {
@@ -463,10 +477,31 @@
       "curated": false
     },
     {
+      "a": "agentreel",
+      "b": "clueso",
+      "slug": "agentreel-vs-clueso",
+      "url": "https://framestack.tools/compare/agentreel-vs-clueso",
+      "curated": false
+    },
+    {
+      "a": "animgen",
+      "b": "runway-aleph",
+      "slug": "animgen-vs-runway-aleph",
+      "url": "https://framestack.tools/compare/animgen-vs-runway-aleph",
+      "curated": false
+    },
+    {
       "a": "autopod",
       "b": "simonsays",
       "slug": "autopod-vs-simonsays",
       "url": "https://framestack.tools/compare/autopod-vs-simonsays",
+      "curated": false
+    },
+    {
+      "a": "ave-online",
+      "b": "descript",
+      "slug": "ave-online-vs-descript",
+      "url": "https://framestack.tools/compare/ave-online-vs-descript",
       "curated": false
     },
     {
@@ -533,24 +568,17 @@
       "curated": false
     },
     {
-      "a": "clueso",
-      "b": "openchatcut",
-      "slug": "clueso-vs-openchatcut",
-      "url": "https://framestack.tools/compare/clueso-vs-openchatcut",
-      "curated": false
-    },
-    {
       "a": "concat",
-      "b": "fablecut",
-      "slug": "concat-vs-fablecut",
-      "url": "https://framestack.tools/compare/concat-vs-fablecut",
+      "b": "easyclippers",
+      "slug": "concat-vs-easyclippers",
+      "url": "https://framestack.tools/compare/concat-vs-easyclippers",
       "curated": false
     },
     {
       "a": "cutback",
-      "b": "eddie",
-      "slug": "cutback-vs-eddie",
-      "url": "https://framestack.tools/compare/cutback-vs-eddie",
+      "b": "diffusion-studio",
+      "slug": "cutback-vs-diffusion-studio",
+      "url": "https://framestack.tools/compare/cutback-vs-diffusion-studio",
       "curated": false
     },
     {
@@ -561,10 +589,10 @@
       "curated": false
     },
     {
-      "a": "diffusion-studio",
-      "b": "weftcut",
-      "slug": "diffusion-studio-vs-weftcut",
-      "url": "https://framestack.tools/compare/diffusion-studio-vs-weftcut",
+      "a": "diffio",
+      "b": "imgly",
+      "slug": "diffio-vs-imgly",
+      "url": "https://framestack.tools/compare/diffio-vs-imgly",
       "curated": false
     },
     {
@@ -579,6 +607,27 @@
       "b": "hyperframes",
       "slug": "editly-vs-hyperframes",
       "url": "https://framestack.tools/compare/editly-vs-hyperframes",
+      "curated": false
+    },
+    {
+      "a": "eggapi",
+      "b": "json2video",
+      "slug": "eggapi-vs-json2video",
+      "url": "https://framestack.tools/compare/eggapi-vs-json2video",
+      "curated": false
+    },
+    {
+      "a": "exemplary-ai",
+      "b": "easyclippers",
+      "slug": "exemplary-ai-vs-easyclippers",
+      "url": "https://framestack.tools/compare/exemplary-ai-vs-easyclippers",
+      "curated": false
+    },
+    {
+      "a": "fablecut",
+      "b": "concat",
+      "slug": "fablecut-vs-concat",
+      "url": "https://framestack.tools/compare/fablecut-vs-concat",
       "curated": false
     },
     {
@@ -604,9 +653,23 @@
     },
     {
       "a": "firefly-video",
-      "b": "ltx-studio",
-      "slug": "firefly-video-vs-ltx-studio",
-      "url": "https://framestack.tools/compare/firefly-video-vs-ltx-studio",
+      "b": "akool",
+      "slug": "firefly-video-vs-akool",
+      "url": "https://framestack.tools/compare/firefly-video-vs-akool",
+      "curated": false
+    },
+    {
+      "a": "firstcut-studio",
+      "b": "descript",
+      "slug": "firstcut-studio-vs-descript",
+      "url": "https://framestack.tools/compare/firstcut-studio-vs-descript",
+      "curated": false
+    },
+    {
+      "a": "framecompose",
+      "b": "diffusion-studio",
+      "slug": "framecompose-vs-diffusion-studio",
+      "url": "https://framestack.tools/compare/framecompose-vs-diffusion-studio",
       "curated": false
     },
     {
@@ -652,10 +715,31 @@
       "curated": false
     },
     {
+      "a": "kopi-video",
+      "b": "akool",
+      "slug": "kopi-video-vs-akool",
+      "url": "https://framestack.tools/compare/kopi-video-vs-akool",
+      "curated": false
+    },
+    {
+      "a": "ltx-studio",
+      "b": "akool",
+      "slug": "ltx-studio-vs-akool",
+      "url": "https://framestack.tools/compare/ltx-studio-vs-akool",
+      "curated": false
+    },
+    {
       "a": "luma-ray",
       "b": "runway-aleph",
       "slug": "luma-ray-vs-runway-aleph",
       "url": "https://framestack.tools/compare/luma-ray-vs-runway-aleph",
+      "curated": false
+    },
+    {
+      "a": "lyricfast",
+      "b": "opus-clip",
+      "slug": "lyricfast-vs-opus-clip",
+      "url": "https://framestack.tools/compare/lyricfast-vs-opus-clip",
       "curated": false
     },
     {
@@ -694,6 +778,27 @@
       "curated": false
     },
     {
+      "a": "nitro-clips",
+      "b": "exemplary-ai",
+      "slug": "nitro-clips-vs-exemplary-ai",
+      "url": "https://framestack.tools/compare/nitro-clips-vs-exemplary-ai",
+      "curated": false
+    },
+    {
+      "a": "openchatcut",
+      "b": "framecompose",
+      "slug": "openchatcut-vs-framecompose",
+      "url": "https://framestack.tools/compare/openchatcut-vs-framecompose",
+      "curated": false
+    },
+    {
+      "a": "openvfx",
+      "b": "videodb",
+      "slug": "openvfx-vs-videodb",
+      "url": "https://framestack.tools/compare/openvfx-vs-videodb",
+      "curated": false
+    },
+    {
       "a": "palmier",
       "b": "diffusion-studio",
       "slug": "palmier-vs-diffusion-studio",
@@ -702,16 +807,16 @@
     },
     {
       "a": "pictory",
-      "b": "heygen",
-      "slug": "pictory-vs-heygen",
-      "url": "https://framestack.tools/compare/pictory-vs-heygen",
+      "b": "akool",
+      "slug": "pictory-vs-akool",
+      "url": "https://framestack.tools/compare/pictory-vs-akool",
       "curated": false
     },
     {
       "a": "pika",
-      "b": "runway-aleph",
-      "slug": "pika-vs-runway-aleph",
-      "url": "https://framestack.tools/compare/pika-vs-runway-aleph",
+      "b": "akool",
+      "slug": "pika-vs-akool",
+      "url": "https://framestack.tools/compare/pika-vs-akool",
       "curated": false
     },
     {
@@ -758,9 +863,9 @@
     },
     {
       "a": "reelpeat",
-      "b": "showtime",
-      "slug": "reelpeat-vs-showtime",
-      "url": "https://framestack.tools/compare/reelpeat-vs-showtime",
+      "b": "akool",
+      "slug": "reelpeat-vs-akool",
+      "url": "https://framestack.tools/compare/reelpeat-vs-akool",
       "curated": false
     },
     {
@@ -813,6 +918,13 @@
       "curated": false
     },
     {
+      "a": "shuffle",
+      "b": "exemplary-ai",
+      "slug": "shuffle-vs-exemplary-ai",
+      "url": "https://framestack.tools/compare/shuffle-vs-exemplary-ai",
+      "curated": false
+    },
+    {
       "a": "silencecut-caption",
       "b": "auto-editor",
       "slug": "silencecut-caption-vs-auto-editor",
@@ -827,10 +939,31 @@
       "curated": false
     },
     {
+      "a": "sum-video-to-text",
+      "b": "exemplary-ai",
+      "slug": "sum-video-to-text-vs-exemplary-ai",
+      "url": "https://framestack.tools/compare/sum-video-to-text-vs-exemplary-ai",
+      "curated": false
+    },
+    {
       "a": "swiftia",
       "b": "wayinvideo",
       "slug": "swiftia-vs-wayinvideo",
       "url": "https://framestack.tools/compare/swiftia-vs-wayinvideo",
+      "curated": false
+    },
+    {
+      "a": "tago-movie",
+      "b": "akool",
+      "slug": "tago-movie-vs-akool",
+      "url": "https://framestack.tools/compare/tago-movie-vs-akool",
+      "curated": false
+    },
+    {
+      "a": "talkpix",
+      "b": "akool",
+      "slug": "talkpix-vs-akool",
+      "url": "https://framestack.tools/compare/talkpix-vs-akool",
       "curated": false
     },
     {
@@ -845,6 +978,13 @@
       "b": "imgly",
       "slug": "transloadit-vs-imgly",
       "url": "https://framestack.tools/compare/transloadit-vs-imgly",
+      "curated": false
+    },
+    {
+      "a": "tuoyuan-ai-plugin",
+      "b": "kunavo-claude-plugin",
+      "slug": "tuoyuan-ai-plugin-vs-kunavo-claude-plugin",
+      "url": "https://framestack.tools/compare/tuoyuan-ai-plugin-vs-kunavo-claude-plugin",
       "curated": false
     },
     {
@@ -883,10 +1023,31 @@
       "curated": false
     },
     {
+      "a": "video-delivery-brief",
+      "b": "orkas",
+      "slug": "video-delivery-brief-vs-orkas",
+      "url": "https://framestack.tools/compare/video-delivery-brief-vs-orkas",
+      "curated": false
+    },
+    {
       "a": "video-jungle",
       "b": "diffusion-studio",
       "slug": "video-jungle-vs-diffusion-studio",
       "url": "https://framestack.tools/compare/video-jungle-vs-diffusion-studio",
+      "curated": false
+    },
+    {
+      "a": "videoventure",
+      "b": "framecompose",
+      "slug": "videoventure-vs-framecompose",
+      "url": "https://framestack.tools/compare/videoventure-vs-framecompose",
+      "curated": false
+    },
+    {
+      "a": "vimezzo-studio",
+      "b": "opus-clip",
+      "slug": "vimezzo-studio-vs-opus-clip",
+      "url": "https://framestack.tools/compare/vimezzo-studio-vs-opus-clip",
       "curated": false
     },
     {
@@ -904,6 +1065,13 @@
       "curated": false
     },
     {
+      "a": "weftcut",
+      "b": "diffusion-studio",
+      "slug": "weftcut-vs-diffusion-studio",
+      "url": "https://framestack.tools/compare/weftcut-vs-diffusion-studio",
+      "curated": false
+    },
+    {
       "a": "wisecut",
       "b": "opus-clip",
       "slug": "wisecut-vs-opus-clip",
@@ -911,10 +1079,31 @@
       "curated": false
     },
     {
+      "a": "wm-ai-editor",
+      "b": "descript",
+      "slug": "wm-ai-editor-vs-descript",
+      "url": "https://framestack.tools/compare/wm-ai-editor-vs-descript",
+      "curated": false
+    },
+    {
+      "a": "wordcut",
+      "b": "eddie",
+      "slug": "wordcut-vs-eddie",
+      "url": "https://framestack.tools/compare/wordcut-vs-eddie",
+      "curated": false
+    },
+    {
       "a": "zapcap",
       "b": "wayinvideo",
       "slug": "zapcap-vs-wayinvideo",
       "url": "https://framestack.tools/compare/zapcap-vs-wayinvideo",
+      "curated": false
+    },
+    {
+      "a": "zsky-ai",
+      "b": "akool",
+      "slug": "zsky-ai-vs-akool",
+      "url": "https://framestack.tools/compare/zsky-ai-vs-akool",
       "curated": false
     }
   ],
@@ -1196,6 +1385,138 @@
       "agent_features_since": null,
       "agent_features_source": null,
       "verified_at": "2026-11-04"
+    },
+    {
+      "slug": "akool",
+      "name": "Akool",
+      "url": "https://akool.com/",
+      "pricingUrl": "https://akool.com/pricing",
+      "framestackUrl": "https://framestack.tools/tools/akool",
+      "alternativesUrl": "https://framestack.tools/alternatives/akool",
+      "summary": "AI video, avatar, voiceover, translation, and face-swap platform with a hosted Streamable HTTP MCP server (openapi.akool.com/mcp/v1), OpenAPI, and official Claude Code / Codex plugin (github.com/AKOOL-Official/skills, MIT). Agents can inspect credits, quote and run multi-model video/image jobs (Seedance, Kling, Veo, Wan, GPT Image, Seedream, Nano Banana), generate talking avatars and TTS voiceovers, and swap faces asynchronously.",
+      "summaryZh": "Akool 是一站式 AI 视频、数字人、配音翻译与换脸平台，提供官方托管的远程 Streamable HTTP MCP 服务器（https://openapi.akool.com/mcp/v1）、OpenAPI 以及开源 MIT 的 Claude Code / Codex 插件（github.com/AKOOL-Official/skills）。Agent 可直接查询积分、询价并异步调用 Seedance、Kling、Veo、Wan、GPT Image、Seedream、Nano Banana 等多模型生成视频与图像，还可制作口播数字人、语音旁白与换脸内容。",
+      "categories": [
+        "mcp-servers",
+        "prompt-to-video",
+        "generative-edit"
+      ],
+      "controlSurface": [
+        "mcp",
+        "api",
+        "app",
+        "skill",
+        "chat",
+        "plugin"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "generate",
+        "generative-edit",
+        "avatar",
+        "voiceover",
+        "translate",
+        "dubbing",
+        "compose"
+      ],
+      "inputs": [
+        "prompt",
+        "image",
+        "video",
+        "script",
+        "audio",
+        "media-url"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "freemium",
+        "credits",
+        "subscription",
+        "enterprise"
+      ],
+      "freeTier": true,
+      "apiPricing": "Credits-based plans and API pricing available (Starter lists 200 credits/mo at $12/seat/mo, $0.060/credit billed yearly); see akool.com/pricing.",
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://static.website-files.org/assets/Homepage2.0_compressed/video/home_page_landing_hero_v2_frame_0s_1120x630.webp",
+        "source": "https://akool.com/",
+        "license": "Vendor promotional asset (akool.com)"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Official mcp.json configures streamable-http endpoint https://openapi.akool.com/mcp/v1 with OAuth Bearer metadata (github.com/AKOOL-Official/skills).",
+        "controlSurface:plugin": "Official Akool plugin v1.2.0 ships for Claude Code, claude.ai, and OpenAI plugin directory via AKOOL-Official/skills (MIT).",
+        "controlSurface:api": "OpenAPI access and API Pricing section listed on akool.com and akool.com/pricing.",
+        "controlSurface:skill": "Includes SKILL.md and marketplace installer under plugins/akool/skills/akool/ in github.com/AKOOL-Official/skills.",
+        "editOps:generate": "Plugin generates AI videos and images with Seedance, Kling, Veo, Wan, GPT Image, Seedream, and Nano Banana via generate_models, generate_quote, generate_create, and generate_result.",
+        "editOps:avatar": "Akool plugin and pricing page list talking avatars, talking photos, and Ultra Avatar support.",
+        "editOps:voiceover": "Plugin exposes voice_list, audio_tts, and voice_result for text-to-speech voiceovers.",
+        "editOps:translate": "Pricing page lists video translation with proofread access and real-time translation.",
+        "freeTier": "Free $0 plan listed on akool.com/pricing with limited access and watermarked output."
+      },
+      "agent_features_since": "2026-10",
+      "agent_features_source": "https://github.com/AKOOL-Official/skills",
+      "verified_at": "2026-12-24",
+      "officialResources": {
+        "noticeTitle": "Remote Streamable HTTP MCP & Claude Code / Codex plugin",
+        "noticeTitleZh": "官方远程 Streamable HTTP MCP 与 Claude Code / Codex 插件",
+        "regionalNotice": "Connect via hosted OAuth MCP endpoint https://openapi.akool.com/mcp/v1, or install the MIT-licensed plugin wrapper from AKOOL-Official/skills. Jobs run asynchronously with temporary result links—download assets you want to keep.",
+        "regionalNoticeZh": "可通过官方 OAuth 远程 MCP 端点 https://openapi.akool.com/mcp/v1 直接接入，或通过 AKOOL-Official/skills 安装 MIT 许可插件。生成任务异步执行且结果链接为临时链接，请及时下载保存。",
+        "globalEndpoint": "https://openapi.akool.com/mcp/v1",
+        "links": [
+          {
+            "label": "Install Akool plugin in Claude Code",
+            "labelZh": "在 Claude Code 安装 Akool 插件",
+            "url": "https://github.com/AKOOL-Official/skills",
+            "region": "global",
+            "kind": "plugin",
+            "badgeLabel": "Claude Code Plugin",
+            "badgeLabelZh": "Claude Code 插件",
+            "detail": "Add the official marketplace, install akool@akool, then run /mcp -> akool -> Authenticate in a new session.",
+            "detailZh": "添加官方插件市场并安装 akool@akool；开启新会话后运行 /mcp 选择 akool 完成 OAuth 登录授权。",
+            "command": "claude plugin marketplace add AKOOL-Official/skills\nclaude plugin install akool@akool"
+          },
+          {
+            "label": "Hosted MCP Endpoint (OAuth Streamable HTTP)",
+            "labelZh": "远程 MCP 端点（OAuth Streamable HTTP）",
+            "url": "https://openapi.akool.com/mcp/v1",
+            "region": "global",
+            "kind": "package",
+            "badgeLabel": "MCP v1 Endpoint",
+            "badgeLabelZh": "MCP v1 端点",
+            "detail": "Direct streamable-http server URL used by plugins/akool/mcp.json (supports account_credit, generate_*, voice_*, faceswap_*).",
+            "detailZh": "plugins/akool/mcp.json 使用的 Streamable HTTP 服务地址（支持积分查询、多模型生成、TTS 配音与换脸）。",
+            "command": "https://openapi.akool.com/mcp/v1"
+          },
+          {
+            "label": "Akool Pricing & API Credits",
+            "labelZh": "Akool 价格与 API 积分方案",
+            "url": "https://akool.com/pricing",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Pricing",
+            "badgeLabelZh": "定价页",
+            "detail": "Compare Free ($0), Pro, Pro Max, Business, Enterprise, and API credit plans.",
+            "detailZh": "查看 Free ($0)、Pro、Pro Max、Business、Enterprise 及 API 积分定价。"
+          },
+          {
+            "label": "Akool Help Center",
+            "labelZh": "Akool 官方帮助中心",
+            "url": "https://help.akool.com",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Docs & Help",
+            "badgeLabelZh": "帮助文档",
+            "detail": "Official setup, billing, and troubleshooting docs for Akool accounts and plugins.",
+            "detailZh": "Akool 账号、计费与插件使用官方文档。"
+          }
+        ]
+      }
     },
     {
       "slug": "davinci-resolve-mcp",
@@ -2217,6 +2538,99 @@
       "verified_at": "2026-11-04"
     },
     {
+      "slug": "kunavo-claude-plugin",
+      "name": "Kunavo for Claude Code",
+      "url": "https://github.com/cooldk/kunavo-claude-plugin",
+      "pricingUrl": "https://kunavo.com/pricing",
+      "framestackUrl": "https://framestack.tools/tools/kunavo-claude-plugin",
+      "alternativesUrl": "https://framestack.tools/alternatives/kunavo-claude-plugin",
+      "summary": "Open-source MIT Claude Code plugin combining the `kunavo` skill and `kunavo-mcp` server to call Kunavo's video generation APIs (Veo 3.1, Seedance, Wan 2.7), state prices upfront, and poll async render jobs.",
+      "summaryZh": "Kunavo for Claude Code 是基于 MIT 协议开源的 Claude Code 插件，整合 `kunavo` 技能与 `kunavo-mcp` 服务器，支持先查询价格再调用 Veo 3.1、Seedance、Wan 2.7 等异步视频生成 API 并轮询任务状态，采用按量预付计费。",
+      "categories": [
+        "agent-skills",
+        "mcp-servers",
+        "video-apis"
+      ],
+      "controlSurface": [
+        "skill",
+        "mcp",
+        "api"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "generate",
+        "render"
+      ],
+      "inputs": [
+        "prompt",
+        "image"
+      ],
+      "exports": [],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "usage-based",
+        "credits"
+      ],
+      "freeTier": false,
+      "apiPricing": "usage-based",
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://kunavo.com/en/pricing/opengraph-image-ptzax/share?91b692cd9c641e90",
+        "source": "https://kunavo.com/pricing",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:skill": "Ships the `kunavo` skill reading catalog prices, stating listed video cost before rendering, and polling saved job IDs (cooldk/kunavo-claude-plugin SKILL.md).",
+        "controlSurface:mcp": "Includes `kunavo-mcp` (`npx -y kunavo-mcp`) exposing `list_models`, `generate_video`, `get_task`, and `get_balance` (cooldk/kunavo-claude-plugin README.md).",
+        "controlSurface:api": "OpenAI-compatible gateway at `https://api.kunavo.com/v1` with `POST /v1/videos` + `GET /v1/videos/{id}` async video endpoints (kunavo.com/docs/video).",
+        "autonomy": "Skill reads live catalog prices, submits a job once, polls task progress by ID, and stops when balance is low (cooldk/kunavo-claude-plugin SKILL.md).",
+        "openSource": "Published on GitHub under the MIT license in `cooldk/kunavo-claude-plugin` (`license: MIT` in SKILL.md).",
+        "freeTier": "Pay-as-you-go pre-paid wallet starting from a $10 Starter deposit with no subscription (kunavo.com/pricing)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://github.com/cooldk/kunavo-claude-plugin",
+      "verified_at": "2026-12-12",
+      "officialResources": {
+        "regionalNotice": "Open-source MIT Claude Code plugin paired with Kunavo's paid prepaid API gateway.",
+        "regionalNoticeZh": "MIT 开源 Claude Code 插件，需配置 Kunavo 预付 API 密钥调用云端模型网关。",
+        "links": [
+          {
+            "label": "Claude Code plugin & kunavo skill",
+            "labelZh": "Claude Code 插件与 kunavo 技能源码",
+            "url": "https://github.com/cooldk/kunavo-claude-plugin/tree/main/skills/kunavo",
+            "region": "global",
+            "kind": "plugin",
+            "detail": "MIT plugin adding the `kunavo` skill and sensitive API-key configuration.",
+            "detailZh": "MIT 开源插件，提供 kunavo 技能与密钥安全配置。",
+            "command": "/plugin marketplace add cooldk/kunavo-claude-plugin && /plugin install kunavo@kunavo"
+          },
+          {
+            "label": "kunavo-mcp npm package",
+            "labelZh": "kunavo-mcp 官方 npm 包",
+            "url": "https://www.npmjs.com/package/kunavo-mcp",
+            "region": "global",
+            "kind": "package",
+            "detail": "MCP server package for model lookup, video jobs, and balance queries.",
+            "detailZh": "用于查询模型报价、提交视频任务与查看余额的 MCP 服务包。",
+            "command": "npx -y kunavo-mcp"
+          },
+          {
+            "label": "Kunavo video generation API docs",
+            "labelZh": "Kunavo 视频生成 API 文档",
+            "url": "https://kunavo.com/docs/video",
+            "region": "global",
+            "kind": "guide",
+            "detail": "Sync `POST /v1/video/generations` and async `POST /v1/videos` endpoint guide.",
+            "detailZh": "同步与异步视频生成 API 接口及轮询开发文档。"
+          }
+        ]
+      }
+    },
+    {
       "slug": "premiere-mcp",
       "name": "Premiere Pro MCP (adb-mcp)",
       "url": "https://github.com/mikechambers/adb-mcp",
@@ -2446,6 +2860,281 @@
       "agent_features_since": "2026-09",
       "agent_features_source": "GitHub repo created_at (agent-native project) https://github.com/FavioVazquez/showtime",
       "verified_at": "2026-11-04"
+    },
+    {
+      "slug": "talkpix",
+      "name": "TalkPix",
+      "url": "https://www.talkpix.ai/claude",
+      "pricingUrl": "https://www.talkpix.ai/pricing",
+      "framestackUrl": "https://framestack.tools/tools/talkpix",
+      "alternativesUrl": "https://framestack.tools/alternatives/talkpix",
+      "summary": "Cloud AI video and talking-photo studio with a hosted Claude/ChatGPT MCP connector (`https://www.talkpix.ai/api/mcp`) that drafts product ads and talking-presenter MP4s inside chat with prepaid credit packs.",
+      "summaryZh": "TalkPix 是云端 AI 口播与商品广告视频工具，提供托管 MCP 接口（`https://www.talkpix.ai/api/mcp`），可在 Claude/ChatGPT 对话中根据商品图自动写脚本、报积分预估并生成 720p/1080p MP4 成片，采用无订阅按积分预付制。",
+      "categories": [
+        "mcp-servers",
+        "prompt-to-video"
+      ],
+      "controlSurface": [
+        "mcp",
+        "chat",
+        "app"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "avatar",
+        "voiceover",
+        "generate",
+        "render"
+      ],
+      "inputs": [
+        "image",
+        "prompt",
+        "audio"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "credits"
+      ],
+      "freeTier": false,
+      "apiPricing": "credits",
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://www.talkpix.ai/assets/og/home.jpg",
+        "source": "https://www.talkpix.ai/",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Add the custom connector in Claude with URL: https://www.talkpix.ai/api/mcp (talkpix.ai/claude).",
+        "controlSurface:chat": "Make videos without leaving Claude: attach a product photo and ask for an ad; the video plays right in the chat (talkpix.ai/claude).",
+        "controlSurface:app": "Prepare your draft before paying across Talking Photo, Product Ad, and AI Video studios (talkpix.ai).",
+        "exports:mp4": "Get an MP4 you can download and share; ~10 Product ad videos 10s each at 720p HD MP4 (talkpix.ai, talkpix.ai/pricing).",
+        "autonomy": "Claude writes the script, states the credit cost for approval, and enforces per-video and daily spending caps (talkpix.ai/claude).",
+        "freeTier": "Packs from $5 · no free trial; no subscription required, credits never expire (talkpix.ai/pricing)."
+      },
+      "agent_features_since": "2026-11",
+      "agent_features_source": "https://www.talkpix.ai/claude",
+      "verified_at": "2026-12-12",
+      "officialResources": {
+        "regionalNotice": "Global hosted MCP connector for Claude and ChatGPT using prepaid TalkPix credits.",
+        "regionalNoticeZh": "面向全球的托管 MCP 连接器，支持 Claude 与 ChatGPT 使用 TalkPix 预付积分生成视频。",
+        "globalEndpoint": "https://www.talkpix.ai/api/mcp",
+        "links": [
+          {
+            "label": "TalkPix in Claude MCP setup guide",
+            "labelZh": "TalkPix Claude MCP 配置指南",
+            "url": "https://www.talkpix.ai/claude",
+            "region": "global",
+            "kind": "guide",
+            "detail": "Step-by-step connector URL, OAuth sign-in, and spend-cap controls.",
+            "detailZh": "包含 MCP 连接器地址、OAuth 登录及单条/每日积分上限设置说明。"
+          },
+          {
+            "label": "TalkPix credit packs & pricing",
+            "labelZh": "TalkPix 积分包与定价页",
+            "url": "https://www.talkpix.ai/pricing",
+            "region": "global",
+            "kind": "guide",
+            "detail": "One-time credit packs from $5 USD; failed renders auto-refund.",
+            "detailZh": "5 美元起一次性积分包，无订阅，失败渲染自动退回积分。"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "wordcut",
+      "name": "WordCut",
+      "url": "https://zzgtylor.github.io/WordCut/",
+      "pricingUrl": "https://github.com/zzgtylor/WordCut/blob/main/LICENSE",
+      "framestackUrl": "https://framestack.tools/tools/wordcut",
+      "alternativesUrl": "https://framestack.tools/alternatives/wordcut",
+      "summary": "MIT open-source, local-first transcript video and audio editor with on-device Whisper, local stdio MCP server (wordcut-mcp), CLI, and JavaScript/TypeScript SDK for planning cuts and exporting MP4, SRT, WebVTT, Premiere XML, or FCPXML.",
+      "summaryZh": "WordCut 是一款基于 MIT 开源协议、完全本地运行的逐字稿音视频剪辑工具，内置端侧 Whisper 识别，并提供本地 stdio MCP 服务器（wordcut-mcp）、CLI 与 JS/TS SDK，支持输出 MP4、SRT、WebVTT、Premiere XML 与 FCPXML。",
+      "categories": [
+        "chat-editors",
+        "mcp-servers"
+      ],
+      "controlSurface": [
+        "mcp",
+        "cli",
+        "sdk",
+        "app"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "transcription",
+        "rough-cut",
+        "silence-removal",
+        "captions",
+        "render"
+      ],
+      "inputs": [
+        "video",
+        "audio",
+        "transcript",
+        "json"
+      ],
+      "exports": [
+        "mp4",
+        "fcpxml",
+        "xml-premiere",
+        "xml",
+        "json"
+      ],
+      "hosting": [
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://zzgtylor.github.io/WordCut/wordcut-social.png",
+        "source": "https://zzgtylor.github.io/WordCut/",
+        "license": "MIT"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Local stdio MCP server (`node build/wordcut/mcp.js` or `wordcut-mcp`) exposing `wordcut_plan`, `wordcut_suggest`, and `wordcut_export` over JSON (github.com/zzgtylor/WordCut/blob/main/docs/developers.md).",
+        "controlSurface:cli": "Reproducible CLI workflow (`wordcut validate`, `wordcut plan`, `wordcut export`) using local ffprobe and FFmpeg (docs/developers.md).",
+        "controlSurface:sdk": "JavaScript/TypeScript SDK (`plan`, `exportEdit`, `render`) documented with job-v1 and edl-v5 JSON schemas (docs/developers.md).",
+        "controlSurface:app": "Browser transcript editor running on-device Whisper locally with no media upload required (zzgtylor.github.io/WordCut).",
+        "exports:fcpxml": "Exports MP4 media alongside SRT, WebVTT, Premiere XML, and FCPXML timeline files from edited transcript selections (docs/developers.md).",
+        "autonomy": "Coding agents drive transcript cut planning, filler/repetition suggestions, and caption export via stdio MCP JSON tools before local CLI/browser rendering (docs/developers.md)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://github.com/zzgtylor/WordCut/blob/main/docs/developers.md",
+      "verified_at": "2026-12-16",
+      "officialResources": {
+        "noticeTitle": "Local stdio MCP server, CLI & SDK (MIT Open Source)",
+        "noticeTitleZh": "本地 stdio MCP 服务、CLI 与 SDK（MIT 开源免上传）",
+        "regionalNotice": "WordCut's MCP server (`wordcut-mcp`) operates over stdio on supplied JSON schemas (`wordcut_plan`, `wordcut_suggest`, `wordcut_export`) without opening network ports or reading local media; use the browser editor or FFmpeg CLI to render final MP4 files.",
+        "regionalNoticeZh": "WordCut 的 stdio MCP 服务（`wordcut-mcp`）仅基于传入的 JSON 结构规划剪辑与导出字幕，不开启网络端口或上传本地素材；实际 MP4 渲染由本地浏览器编辑器或 FFmpeg CLI 完成。",
+        "links": [
+          {
+            "label": "WordCut Developer Docs (MCP / CLI / SDK)",
+            "labelZh": "WordCut 开发者文档（MCP / CLI / SDK）",
+            "url": "https://github.com/zzgtylor/WordCut/blob/main/docs/developers.md",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "GitHub Docs",
+            "badgeLabelZh": "GitHub Docs",
+            "detail": "MIT-licensed CLI commands, JS/TS SDK usage, job schemas, and stdio MCP configuration (`node build/wordcut/mcp.js`).",
+            "detailZh": "涵盖 MIT 开源协议下的 CLI 命令、JS/TS SDK、JSON Schema 与 stdio MCP 配置示例。",
+            "command": "node build/wordcut/mcp.js"
+          },
+          {
+            "label": "WordCut Examples & Browser Editor",
+            "labelZh": "WordCut 在线示例与编辑器",
+            "url": "https://zzgtylor.github.io/WordCut/examples/",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "WordCut Demo",
+            "badgeLabelZh": "WordCut Demo",
+            "detail": "Live transcript editing examples and sample multi-take join exports running locally on-device.",
+            "detailZh": "展示端侧 Whisper 逐字稿删词剪辑、多段拼接与本地导出的实操示例。"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "zsky-ai",
+      "name": "ZSky AI",
+      "url": "https://zsky.ai/mcp-setup",
+      "pricingUrl": "https://zsky.ai/pricing",
+      "framestackUrl": "https://framestack.tools/tools/zsky-ai",
+      "alternativesUrl": "https://framestack.tools/alternatives/zsky-ai",
+      "summary": "Hosted cloud MCP server (https://zsky.ai/mcp) and ChatGPT/Claude app for generating images and HD video clips with synchronized audio in chat. Free tier includes unlimited queued generation (one 5-second Fast HD video clip at a time); Pro ($19/mo) and Max ($99/mo) plans unlock longer 5–10s clips and instant queue priority.",
+      "summaryZh": "ZSky AI 提供托管远程 MCP 服务器（https://zsky.ai/mcp）与 ChatGPT/Claude 对话应用，支持在对话内生成图片与带音轨高清视频。免费档支持不限次排队生成（每次限排 1 条 5 秒 Fast HD 视频片段）；Pro（$19/月）与 Max（$99/月）套餐解锁 5–10 秒视频与免排队优先加速。",
+      "categories": [
+        "mcp-servers",
+        "prompt-to-video"
+      ],
+      "controlSurface": [
+        "mcp",
+        "chat",
+        "api",
+        "app"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "generate",
+        "render"
+      ],
+      "inputs": [
+        "prompt",
+        "image"
+      ],
+      "exports": [],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "freemium",
+        "subscription"
+      ],
+      "freeTier": true,
+      "apiPricing": "usage-based",
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://zsky.ai/images/og/pricing.png",
+        "source": "https://zsky.ai/pricing",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Add custom connector with URL https://zsky.ai/mcp; supports ChatGPT, Claude, Codex, Claude Code, Grok, and Gemini CLI (zsky.ai/mcp-setup).",
+        "controlSurface:chat": "Type @ZSky in ChatGPT or enable ZSky connector in Claude to generate images and animate clips directly in chat (zsky.ai/mcp-setup).",
+        "controlSurface:api": "Developer API link and separate API billing documented alongside MCP setup (zsky.ai/mcp-setup).",
+        "controlSurface:app": "Web studio offering gallery storage, 1080p audio-synced video, and instant queue priority on Pro/Max plans (zsky.ai/pricing).",
+        "autonomy": "Connect ZSky via MCP to Claude, Codex, Claude Code, or ChatGPT to generate a still and animate that image inside one agent workflow (zsky.ai/mcp-setup).",
+        "freeTier": "Unlimited free images and 5-second Fast HD video clips (one at a time, queued, watermarked, public by default) with no credit card; Pro $19/mo, Max $99/mo (zsky.ai/pricing, zsky.ai/blog/free-ai-video-and-images-in-chatgpt)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://zsky.ai/blog/free-ai-video-and-images-in-chatgpt",
+      "verified_at": "2026-12-13",
+      "officialResources": {
+        "noticeTitle": "Single hosted MCP connector & free-tier queue rules",
+        "noticeTitleZh": "单一托管 MCP 端点与免费档排队规则",
+        "regionalNotice": "Single hosted MCP connector at https://zsky.ai/mcp across ChatGPT, Claude, Codex, Claude Code, Grok, and Gemini CLI. Free tier includes unlimited queued images and one queued 5-second Fast HD video clip at a time; Pro ($19/mo) and Max ($99/mo) remove queues and watermarks.",
+        "regionalNoticeZh": "通过单一托管端点 https://zsky.ai/mcp 接入 ChatGPT、Claude、Codex、Claude Code、Grok 与 Gemini CLI。免费档支持不限次排队生图与每次 1 条 5 秒 Fast HD 排队视频；Pro（$19/月）与 Max（$99/月）套餐移除排队限制与水印。",
+        "globalEndpoint": "https://zsky.ai/mcp",
+        "links": [
+          {
+            "label": "ZSky MCP Setup Guide",
+            "labelZh": "ZSky MCP 多客户端配置指南",
+            "url": "https://zsky.ai/mcp-setup",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "ZSky (zsky.ai)",
+            "badgeLabelZh": "ZSky (zsky.ai)",
+            "detail": "Official single hosted OAuth MCP connector (https://zsky.ai/mcp) setup for Claude, ChatGPT, Codex, Claude Code, Grok, and Gemini CLI.",
+            "detailZh": "单一官方远程 OAuth MCP 端点（https://zsky.ai/mcp）在 Claude、ChatGPT、Codex、Claude Code、Grok 与 Gemini CLI 中的配置指南。",
+            "command": "https://zsky.ai/mcp"
+          },
+          {
+            "label": "ZSky AI Pricing & Free Tier",
+            "labelZh": "ZSky AI 定价与免费档说明",
+            "url": "https://zsky.ai/pricing",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "ZSky (zsky.ai)",
+            "badgeLabelZh": "ZSky (zsky.ai)",
+            "detail": "Free tier includes unlimited queued images and one queued 5-second Fast HD video clip at a time; Pro ($19/mo) and Max ($99/mo) unlock 5–10s clips and instant priority.",
+            "detailZh": "免费档含不限次排队生图及每次 1 条 5 秒 Fast HD 排队视频；Pro（$19/月）与 Max（$99/月）解锁 5–10 秒视频与优先加速。"
+          }
+        ]
+      }
     },
     {
       "slug": "adobe-premiere",
@@ -2743,6 +3432,211 @@
       "verified_at": "2026-12-09"
     },
     {
+      "slug": "diffio",
+      "name": "Diffio",
+      "url": "https://diffio.ai/api-overview/",
+      "pricingUrl": "https://diffio.ai/api-pricing/",
+      "framestackUrl": "https://framestack.tools/tools/diffio",
+      "alternativesUrl": "https://framestack.tools/alternatives/diffio",
+      "summary": "Speech restoration REST API and official Python & Node.js SDKs built to clean dialogue in MP4, MOV, and WebM video footage—returning a synced restored MP4 or isolated speech MP3 billed per second from $5.00/hour with a $5 starter credit.",
+      "summaryZh": "Diffio 提供面向视频人声净化的 REST API 与官方 Python / Node.js SDK，可直接输入 MP4、MOV 或 WebM 视频去除背景噪音与混响，输出原画质同步 MP4 或人声 MP3；按秒计费（Flash $5.00/小时、Pro $10.00/小时），注册即赠 $5 免卡起步额度。",
+      "categories": [
+        "video-apis"
+      ],
+      "controlSurface": [
+        "api",
+        "sdk",
+        "app"
+      ],
+      "autonomy": "programmatic",
+      "editOps": [
+        "audio-cleanup",
+        "render"
+      ],
+      "inputs": [
+        "video",
+        "audio"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "usage-based"
+      ],
+      "freeTier": false,
+      "apiPricing": "per-minute",
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://diffio.ai/og/pages/docs-overview-capabilities-video-support.png?v=32b4e96657",
+        "source": "https://diffio.ai/docs/overview/capabilities/video-support/",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:api": "Metered speech restoration REST API documented alongside `DIFFIO_API_KEY` authentication (diffio.ai/api-overview).",
+        "controlSurface:sdk": "Official Python (`pip install diffio==1.0.0`) and Node.js (`npm install diffio@1.0.0`) SDKs with single-call `restore_audio` / `restoreAudio` methods (diffio.ai/api-overview).",
+        "controlSurface:app": "Web dashboard offering free restoration previews with paid full-file MP4/MP3 downloads (diffio.ai/api-pricing).",
+        "apiPricing": "Billed per second of source media (60s minimum): Diffio 4.7 Flash at $5.00/hr ($0.001389/sec) and Pro at $10.00/hr ($0.002778/sec), plus $5 starter credit with no card required (diffio.ai/api-pricing).",
+        "exports:mp4": "Supports MP4, MOV, and WebM video inputs while keeping picture and dialogue in sync and outputting restored MP4 or voice-only MP3 (diffio.ai/docs/overview/capabilities/video-support)."
+      },
+      "agent_features_since": "2026-11",
+      "agent_features_source": "https://diffio.ai/docs/overview/capabilities/video-support/",
+      "verified_at": "2026-12-16",
+      "officialResources": {
+        "noticeTitle": "Python / Node.js SDKs & MP4/MOV/WebM audio restoration",
+        "noticeTitleZh": "Python / Node.js SDK 与视频人声修复接口",
+        "regionalNotice": "Upload MP4, MOV, or WebM files via `diffio==1.0.0` (Python) or `diffio@1.0.0` (Node.js) to remove background noise/echo and keep video frames in sync. Starts with a one-time $5 credit (no card required); Flash costs $5.00/hour and Pro costs $10.00/hour.",
+        "regionalNoticeZh": "通过官方 Python（`diffio==1.0.0`）或 Node.js（`diffio@1.0.0`）SDK 上传 MP4/MOV/WebM 视频，即可同步画面输出降噪后 MP4 或纯人声 MP3；免信用卡赠送 $5 起步额度，Flash $5.00/小时、Pro $10.00/小时。",
+        "links": [
+          {
+            "label": "Diffio API Overview & SDK Quickstart",
+            "labelZh": "Diffio API 与 Python/Node SDK 快速入门",
+            "url": "https://diffio.ai/api-overview/",
+            "region": "global",
+            "kind": "package",
+            "badgeLabel": "Diffio API & SDKs",
+            "badgeLabelZh": "Diffio API & SDKs",
+            "detail": "Quickstart code snippets for Python (`pip install diffio==1.0.0`) and Node.js (`npm install diffio@1.0.0`).",
+            "detailZh": "官方 Python 与 Node.js SDK 安装命令及人声修复调用示例。",
+            "command": "pip install diffio==1.0.0"
+          },
+          {
+            "label": "Diffio Video Support (MP4 / MOV / WebM)",
+            "labelZh": "Diffio 视频人声修复文档",
+            "url": "https://diffio.ai/docs/overview/capabilities/video-support/",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Video Support Docs",
+            "badgeLabelZh": "Video Support Docs",
+            "detail": "Frame-synced dialogue restoration workflow with agent-ready Markdown docs and Node.js SDK.",
+            "detailZh": "MP4/MOV/WebM 画音同步降噪文档与输出示例（提供面向 Agent 的 Markdown 文档）。",
+            "command": "npm install diffio@1.0.0"
+          },
+          {
+            "label": "Diffio API Per-Second Pricing",
+            "labelZh": "Diffio API 按秒计费表",
+            "url": "https://diffio.ai/api-pricing/",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Diffio Pricing",
+            "badgeLabelZh": "Diffio Pricing",
+            "detail": "Diffio 4.7 Flash ($5.00/hr) and Pro ($10.00/hr) rates with $5 one-time starter credit.",
+            "detailZh": "Diffio 4.7 Flash（$5.00/小时）与 Pro（$10.00/小时）费率详情与 $5 起步额度。"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "exemplary-ai",
+      "name": "Exemplary AI",
+      "url": "https://exemplary.ai/",
+      "pricingUrl": "https://exemplary.ai/pricing",
+      "framestackUrl": "https://framestack.tools/tools/exemplary-ai",
+      "alternativesUrl": "https://framestack.tools/alternatives/exemplary-ai",
+      "summary": "AI video repurposing studio and remote MCP server (https://exemplary.ai/mcp) that turns long recordings into captioned, reframed MP4 shorts, transcripts in 100+ languages, and written posts inside Claude, ChatGPT, Cursor, or VS Code.",
+      "summaryZh": "Exemplary AI 是面向长视频二次剪辑的 AI 工作室，并提供远程 MCP 服务器（https://exemplary.ai/mcp），支持在浏览器或 Claude、ChatGPT、Cursor、VS Code 内一键剪出带动态字幕与重构画幅的 MP4 短片，并生成 100+ 语言字幕与文案。",
+      "categories": [
+        "captions-shorts",
+        "mcp-servers"
+      ],
+      "controlSurface": [
+        "mcp",
+        "app",
+        "chat"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "clipping",
+        "captions",
+        "reframe",
+        "transcription",
+        "translate",
+        "summarize"
+      ],
+      "inputs": [
+        "video",
+        "audio",
+        "url"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "freemium",
+        "subscription"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://exemplary.ai/img/cover/root-og.png",
+        "source": "https://exemplary.ai/",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Remote video MCP server at https://exemplary.ai/mcp works with Claude, ChatGPT, Cursor, and VS Code on paid plans to clip, transcribe, translate, and publish (exemplary.ai/mcp).",
+        "controlSurface:chat": "Built-in Dollop chat assistant creates edits, animated captions, and zooms from recordings (exemplary.ai/pricing).",
+        "controlSurface:app": "Web studio turning long recordings up to 30 min (free) into captioned, reframed short MP4 clips with virality scores (exemplary.ai/ai-clips).",
+        "freeTier": "$0 forever Free plan includes 200 one-time credits (approx. 20 min transcription or 10 min of 720p watermarked shorts) with no card required; remote MCP server unlocks on paid plans (exemplary.ai/pricing, exemplary.ai/mcp.md).",
+        "autonomy": "Agents connect over MCP to go from raw recording to captioned MP4 shorts, translations, and social posts inside one conversation (exemplary.ai/mcp.md)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://exemplary.ai/mcp.md",
+      "verified_at": "2026-12-16",
+      "officialResources": {
+        "noticeTitle": "Remote MCP connector & AI Clips studio",
+        "noticeTitleZh": "远程 MCP 服务器与 AI 短片剪辑工作台",
+        "regionalNotice": "Connect Claude, ChatGPT, Cursor, or VS Code to Exemplary AI over MCP (available on every paid plan); the Free $0 plan provides 200 one-time trial credits with 720p watermarked web exports.",
+        "regionalNoticeZh": "所有付费套餐均开放远程 MCP 接入（支持 Claude、ChatGPT、Cursor 与 VS Code）；免费 $0 套餐含 200 一次性试用积分（720p 带水印网页导出）。",
+        "globalEndpoint": "https://exemplary.ai/mcp",
+        "links": [
+          {
+            "label": "Exemplary AI MCP Server",
+            "labelZh": "Exemplary AI 远程 MCP 文档",
+            "url": "https://exemplary.ai/mcp",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Exemplary AI (exemplary.ai)",
+            "badgeLabelZh": "Exemplary AI (exemplary.ai)",
+            "detail": "Video MCP endpoint and setup overview for Claude, ChatGPT, Cursor, and VS Code (https://exemplary.ai/mcp).",
+            "detailZh": "面向 Claude、ChatGPT、Cursor 与 VS Code 的视频 MCP 接入指南。",
+            "command": "https://exemplary.ai/mcp"
+          },
+          {
+            "label": "AI Clips Feature Overview",
+            "labelZh": "AI 长转短剪辑功能页",
+            "url": "https://exemplary.ai/ai-clips",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Exemplary AI (exemplary.ai)",
+            "badgeLabelZh": "Exemplary AI (exemplary.ai)",
+            "detail": "Long-to-short video clipping with virality scoring, animated captions, reframing, and MP4 export.",
+            "detailZh": "长视频自动切分短片、爆款评分、动态字幕与画幅重构导出。"
+          },
+          {
+            "label": "Exemplary AI Pricing",
+            "labelZh": "Exemplary AI 定价方案",
+            "url": "https://exemplary.ai/pricing",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Exemplary AI (exemplary.ai)",
+            "badgeLabelZh": "Exemplary AI (exemplary.ai)",
+            "detail": "Free $0 forever plan (200 one-time credits) and paid plans unlocking remote MCP access and unwatermarked exports.",
+            "detailZh": "永久免费体验档（200 一次性积分）及解锁无水印导出与 MCP 权限的付费方案。"
+          }
+        ]
+      }
+    },
+    {
       "slug": "firecut",
       "name": "FireCut",
       "url": "https://firecut.ai",
@@ -2802,6 +3696,103 @@
       "agent_features_since": null,
       "agent_features_source": null,
       "verified_at": "2026-12-09"
+    },
+    {
+      "slug": "framecompose",
+      "name": "FrameCompose",
+      "url": "https://www.framecompose.com/",
+      "pricingUrl": "https://www.framecompose.com/pricing",
+      "framestackUrl": "https://framestack.tools/tools/framecompose",
+      "alternativesUrl": "https://framestack.tools/alternatives/framecompose",
+      "summary": "Agent-native browser timeline editor paired with an npm CLI (npm install -g framecompose) and one-command MCP integration for Claude Code and Codex, enabling JSON recipe multi-track edits, silence removal, captions, and free MP4 exports.",
+      "summaryZh": "FrameCompose 是面向终端与 AI Agent 的多轨视频编辑器，提供免费 npm CLI（npm install -g framecompose）与一键式 Claude Code / Codex MCP 接入；可用 JSON 配方组装音视频与字幕，并同步在浏览器时间线手动精修与免费导出 MP4。",
+      "categories": [
+        "agent-native-editors",
+        "mcp-servers"
+      ],
+      "controlSurface": [
+        "mcp",
+        "cli",
+        "app",
+        "chat"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "timeline-edit",
+        "compose",
+        "captions",
+        "silence-removal",
+        "voiceover",
+        "render"
+      ],
+      "inputs": [
+        "video",
+        "audio",
+        "json",
+        "prompt"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "freemium",
+        "subscription",
+        "credits"
+      ],
+      "freeTier": true,
+      "apiPricing": "credits",
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://www.framecompose.com/landing/showcase/editor-timeline.png",
+        "source": "https://www.framecompose.com/cli",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:cli": "Free npm CLI (`npm install -g framecompose`, Node 20+) with `--json` output, dry runs, silence removal, highlight finding, and beat-synced montage tools (framecompose.com/cli).",
+        "controlSurface:mcp": "Connects Claude Code or Codex directly as an MCP server in one command alongside a free API key on every plan (framecompose.com/cli).",
+        "controlSurface:app": "Every CLI/agent build opens as a live multi-track timeline in the browser editor for manual adjustments and free MP4 rendering (framecompose.com/cli, framecompose.com/pricing).",
+        "freeTier": "Editing, exporting, dry runs, analysis tools, and an API key stay free on every plan; Pro ($25/mo), Studio ($50/mo), Max ($100/mo), and non-expiring credit packs ($5.99+) cover AI generation scenes (framecompose.com/pricing).",
+        "autonomy": "Agents assemble local clips and JSON recipes via MCP/CLI in ~1s per scene change, then open the same timeline live in the browser for review (framecompose.com/cli)."
+      },
+      "agent_features_since": "2026-11",
+      "agent_features_source": "https://www.framecompose.com/cli",
+      "verified_at": "2026-12-16",
+      "officialResources": {
+        "noticeTitle": "Terminal CLI, one-command MCP & browser timeline",
+        "noticeTitleZh": "终端 CLI、一键 MCP 接入与浏览器多轨时间线",
+        "regionalNotice": "Install `npm install -g framecompose` on macOS, Windows, or Linux (Node 20+), create a free API key, and connect Claude Code or Codex via MCP; CLI edits, dry runs, and exports are free while AI scene generation uses optional credits/plans.",
+        "regionalNoticeZh": "运行 `npm install -g framecompose`（需 Node 20+）并创建免费 API Key 即可一键接入 Claude Code / Codex MCP；命令行剪辑、预演和导出均免费，AI 生成画面按需使用订阅或积分包。",
+        "links": [
+          {
+            "label": "FrameCompose CLI & MCP Guide",
+            "labelZh": "FrameCompose CLI 与 MCP 接入指南",
+            "url": "https://www.framecompose.com/cli",
+            "region": "global",
+            "kind": "package",
+            "badgeLabel": "FrameCompose CLI & MCP",
+            "badgeLabelZh": "FrameCompose CLI & MCP",
+            "detail": "Free npm CLI (`framecompose`), JSON recipe editing, silence removal, `--json` agent output, and MCP setup for Claude Code and Codex.",
+            "detailZh": "免费 npm CLI 安装、JSON 多轨编排、静音切除、`--json` 输出及 Claude Code / Codex MCP 连接说明。",
+            "command": "npm install -g framecompose"
+          },
+          {
+            "label": "FrameCompose Pricing & Credit Packs",
+            "labelZh": "FrameCompose 定价与积分包",
+            "url": "https://www.framecompose.com/pricing",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "FrameCompose Pricing",
+            "badgeLabelZh": "FrameCompose Pricing",
+            "detail": "Free manual editing and exporting; Pro ($25/mo), Studio ($50/mo), Max ($100/mo), and one-time credit packs from $5.99.",
+            "detailZh": "剪辑与导出永久免费；Pro（$25/月）、Studio（$50/月）、Max（$100/月）及 $5.99 起永久有效积分包。"
+          }
+        ]
+      }
     },
     {
       "slug": "gling",
@@ -3022,15 +4013,15 @@
         "license": "vendor-owned; use as linked preview/fair-use attribution, do not rehost without permission"
       },
       "evidence": {
-        "controlSurface:mcp": "The plugin supplies https://kling.ai/mcp/plugin in its bundled MCP config and Cursor handles OAuth; China accounts connect to https://klingai.com/mcp/plugin.",
+        "controlSurface:mcp": "Official Global remote MCP endpoint: https://kling.ai/mcp/plugin (Streamable HTTP + OAuth 2.1 DCR + PKCE; guide at kling.ai/app/mcp/guide); China accounts connect to https://klingai.com/mcp/plugin.",
         "controlSurface:cli": "Official npm packages @klingai/cli-global and @klingai/cli-cn ship the Kling AI CLI for image/video generation, reusable Elements, and motion control as a thin MCP client.",
-        "controlSurface:skill": "Official Claude and Cursor plugins bundle the /kling-ai core Skill plus dedicated image, video, and audio generation Skills with live model discovery and credit checks.",
+        "controlSurface:skill": "Official Claude, Cursor, ChatGPT/Codex, Antigravity, OpenClaw, WorkBuddy, and Pi plugins plus Agent Skills CLI (npx skills add klingai-tech/skills).",
         "controlSurface:app": "Create and edit images, generate videos, reuse Elements, and check Kling tasks and credits via the Kling AI studio on kling.ai (Global) or klingai.com (China).",
         "autonomy": "Creative requests first discover complete tool declarations and the remote workflow catalog, check credit balance before submission, and track generation tasks via MCP."
       },
       "agent_features_since": "2025-12",
       "agent_features_source": "https://kling.ai/release-note/release-notes/vaxrndo66h",
-      "verified_at": "2026-12-09",
+      "verified_at": "2026-12-13",
       "officialResources": {
         "regionalNotice": "Kling AI Global (kling.ai) and China (klingai.com) operate as separate account regions with distinct OAuth endpoints, credits, Elements, and task histories. Install the region-matched plugin or CLI package for your account.",
         "regionalNoticeZh": "可灵 AI 国际区（kling.ai）与中国区（klingai.com）为相互独立的账号区域，OAuth 端点、灵感值/积分、主体（Elements）与任务记录互不互通。请根据账号所属区域选择对应的指南、插件与 CLI 包。",
@@ -3043,17 +4034,28 @@
             "url": "https://kling.ai/app/mcp/guide",
             "region": "global",
             "kind": "guide",
-            "detail": "Official Global region documentation for remote OAuth MCP setup, CLI usage, and supported agent clients on kling.ai.",
-            "detailZh": "面向 kling.ai 国际区账号的官方远程 OAuth MCP 接入文档、CLI 用法与 Agent 客户端配置说明。"
+            "detail": "Official Global setup guide for the remote OAuth MCP endpoint (https://kling.ai/mcp/plugin), CLI usage, and multi-client plugins.",
+            "detailZh": "面向 kling.ai 国际区账号的官方远程 OAuth MCP 接入指南（端点：https://kling.ai/mcp/plugin）、CLI 用法与多端插件说明。",
+            "command": "https://kling.ai/mcp/plugin"
           },
           {
-            "label": "China MCP & CLI Setup Guide",
-            "labelZh": "中国区 MCP & CLI 官方指南",
-            "url": "https://klingai.com/app/mcp/guide",
-            "region": "china",
-            "kind": "guide",
-            "detail": "Official China region documentation for remote OAuth MCP setup, CLI usage, and supported clients on klingai.com.",
-            "detailZh": "面向 klingai.com 中国区账号的官方远程 OAuth MCP 接入文档、CLI 用法与客户端配置说明。"
+            "label": "Agent Skills & CLI (klingai-tech/skills)",
+            "labelZh": "官方 Agent Skills & CLI（klingai-tech/skills）",
+            "url": "https://github.com/klingai-tech/skills",
+            "region": "global",
+            "kind": "package",
+            "detail": "Official Global Agent Skills & kling-cli installer for coding agents.",
+            "detailZh": "面向编程 Agent 的可灵国际区官方 Agent Skills 与 kling-cli 安装包。",
+            "command": "npx skills add klingai-tech/skills"
+          },
+          {
+            "label": "Antigravity Plugin (Global)",
+            "labelZh": "Antigravity 插件（国际区）",
+            "url": "https://github.com/klingai-dev/antigravity-plugin",
+            "region": "global",
+            "kind": "plugin",
+            "detail": "Official Global Kling AI plugin for Google Antigravity IDE / agents using Global OAuth.",
+            "detailZh": "官方可灵国际区 Antigravity 插件，支持 OAuth 免静态密钥直连。"
           },
           {
             "label": "Claude Plugin (Global)",
@@ -3061,19 +4063,18 @@
             "url": "https://github.com/klingai-tech/claude-plugin",
             "region": "global",
             "kind": "plugin",
-            "detail": "Official Global Claude web/desktop & Claude Code marketplace plugin (also supports Qwen Code, Copilot CLI/VS Code, Antigravity CLI, and Kiro) using Global OAuth.",
-            "detailZh": "官方国际区 Claude 网页/桌面端与 Claude Code 市场插件（兼支持 Qwen Code、Copilot CLI/VS Code、Antigravity CLI 与 Kiro），走国际区 OAuth。",
+            "detail": "Official Global Claude web/desktop & Claude Code marketplace plugin using Global OAuth.",
+            "detailZh": "官方国际区 Claude 网页/桌面端与 Claude Code 市场插件，走国际区 OAuth。",
             "command": "claude plugin marketplace add klingai-tech/claude-plugin"
           },
           {
-            "label": "Claude Plugin (China)",
-            "labelZh": "Claude 插件（中国区）",
-            "url": "https://github.com/klingai-tech/claude-plugin-cn",
-            "region": "china",
+            "label": "ChatGPT & Codex Plugin (Global)",
+            "labelZh": "ChatGPT & Codex 插件（国际区）",
+            "url": "https://github.com/klingai-dev/chatgpt-plugin",
+            "region": "global",
             "kind": "plugin",
-            "detail": "Official China Claude web/desktop & Claude Code marketplace plugin (also supports Qwen Code and Gemini CLI) connecting to https://klingai.com/mcp/plugin.",
-            "detailZh": "官方中国区 Claude 网页/桌面端与 Claude Code 市场插件（兼支持 Qwen Code 与 Gemini CLI），连接 https://klingai.com/mcp/plugin。",
-            "command": "claude plugin marketplace add klingai-tech/claude-plugin-cn"
+            "detail": "Official Global ChatGPT App & Codex plugin for image, video, and audio workflows.",
+            "detailZh": "官方国际区 ChatGPT 与 Codex 插件，支持图片/视频/音频生成流程。"
           },
           {
             "label": "Cursor Plugin (Global & China)",
@@ -3081,9 +4082,37 @@
             "url": "https://github.com/klingai-tech/cursor-plugin",
             "region": "both",
             "kind": "plugin",
-            "detail": "Official MIT-licensed Cursor plugin with /kling-ai core, image, video, and audio Skills. Use the main branch for Global (kling.ai) or the cn branch for China (klingai.com).",
-            "detailZh": "官方 MIT 许可 Cursor 插件，内置 /kling-ai 核心及图片/视频/音频 Skills。国际区使用 main 分支，中国区使用 cn 分支。",
+            "detail": "Official MIT-licensed Cursor plugin (main branch = Global kling.ai; cn branch = China klingai.com).",
+            "detailZh": "官方 MIT 许可 Cursor 插件（main 分支对应国际区 kling.ai；cn 分支对应中国区 klingai.com）。",
             "command": "git clone --branch main --single-branch https://github.com/klingai-tech/cursor-plugin.git"
+          },
+          {
+            "label": "OpenClaw, WorkBuddy & Pi Plugins (Global)",
+            "labelZh": "OpenClaw / WorkBuddy / Pi 插件（国际区）",
+            "url": "https://github.com/klingai-dev/openclaw-plugin/tree/global",
+            "region": "global",
+            "kind": "plugin",
+            "detail": "Additional Global client plugins for OpenClaw, WorkBuddy (klingai-tech/workbuddy-plugin), and Pi (klingai-dev/pi-plugin).",
+            "detailZh": "覆盖 OpenClaw、WorkBuddy（klingai-tech/workbuddy-plugin）与 Pi（klingai-dev/pi-plugin）的可灵国际区官方插件。"
+          },
+          {
+            "label": "Claude Plugin (China)",
+            "labelZh": "Claude 插件（中国区）",
+            "url": "https://github.com/klingai-tech/claude-plugin-cn",
+            "region": "china",
+            "kind": "plugin",
+            "detail": "Official China Claude plugin connecting to https://klingai.com/mcp/plugin.",
+            "detailZh": "官方中国区 Claude 市场插件，连接 https://klingai.com/mcp/plugin。",
+            "command": "claude plugin marketplace add klingai-tech/claude-plugin-cn"
+          },
+          {
+            "label": "China MCP & CLI Setup Guide",
+            "labelZh": "中国区 MCP & CLI 官方指南",
+            "url": "https://klingai.com/app/mcp/guide",
+            "region": "china",
+            "kind": "guide",
+            "detail": "Official China region documentation for remote OAuth MCP setup and CLI usage on klingai.com.",
+            "detailZh": "面向 klingai.com 中国区账号的官方远程 OAuth MCP 与 CLI 配置指南。"
           },
           {
             "label": "Official npm Org (@klingai)",
@@ -3091,8 +4120,8 @@
             "url": "https://www.npmjs.com/org/klingai",
             "region": "both",
             "kind": "package",
-            "detail": "Official CLI and plugin packages: @klingai/cli-global, @klingai/cli-cn (thin MCP client CLIs), @klingai/plugin-global, and @klingai/plugin-cn.",
-            "detailZh": "官方 CLI 与插件包：@klingai/cli-global、@klingai/cli-cn（薄 MCP 客户端 CLI）、@klingai/plugin-global 与 @klingai/plugin-cn。",
+            "detail": "Official CLI and plugin packages: @klingai/cli-global, @klingai/cli-cn, @klingai/plugin-global, and @klingai/plugin-cn.",
+            "detailZh": "官方 CLI 与插件包：@klingai/cli-global、@klingai/cli-cn、@klingai/plugin-global 与 @klingai/plugin-cn。",
             "command": "npm i -g @klingai/cli-global"
           }
         ]
@@ -3822,6 +4851,129 @@
       "verified_at": "2026-11-04"
     },
     {
+      "slug": "cutback",
+      "name": "Cutback Selects",
+      "url": "https://tryselects.com/",
+      "pricingUrl": "https://tryselects.com/pricing/",
+      "framestackUrl": "https://framestack.tools/tools/cutback",
+      "alternativesUrl": "https://framestack.tools/alternatives/cutback",
+      "summary": "Selects by Cutback is an AI video editor with chat editing, multi-track timeline, Selects MCP (https://tryselects.com/mcp/) for Claude and Codex, and an official agent plugin (CutbackVideo/selects-agent-plugin), plus timeline handoff to Adobe Premiere Pro, Final Cut Pro, DaVinci Resolve, and Avid—distinct from Cutback's separate Premiere Assistant plugin.",
+      "summaryZh": "Cutback Selects（tryselects.com）是 Cutback 推出的独立 AI 多轨与对话式视频编辑器，提供 Selects MCP（https://tryselects.com/mcp/，支持 Claude、Codex、OpenClaw）与开源 Agent 插件，支持将剪辑工程交接至 Premiere Pro、Final Cut Pro、DaVinci Resolve 与 Avid（与独立的 Premiere Assistant 插件区分）。",
+      "categories": [
+        "agent-native-editors",
+        "mcp-servers",
+        "nle-plugins"
+      ],
+      "controlSurface": [
+        "mcp",
+        "app",
+        "skill",
+        "chat"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "rough-cut",
+        "selects",
+        "silence-removal",
+        "filler-removal",
+        "captions",
+        "reframe",
+        "multicam",
+        "timeline-edit",
+        "render"
+      ],
+      "inputs": [
+        "video"
+      ],
+      "exports": [
+        "premiere",
+        "resolve",
+        "fcp",
+        "avid",
+        "fcpxml",
+        "mp4"
+      ],
+      "hosting": [
+        "cloud",
+        "desktop"
+      ],
+      "pricingModel": [
+        "freemium",
+        "subscription"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://tryselects.com/og/default.jpg",
+        "source": "https://tryselects.com/",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Selects MCP server connects Claude Desktop, Claude Code, Codex, and OpenClaw directly to the Selects video editor (tryselects.com/mcp/).",
+        "controlSurface:skill": "Public Claude Code and Codex plugin repository published at github.com/CutbackVideo/selects-agent-plugin.",
+        "exports:premiere": "Supports timeline handoff to Adobe Premiere Pro (tryselects.com/integrations/premiere-pro/), Final Cut Pro, DaVinci Resolve, and Avid Media Composer.",
+        "freeTier": "Free $0 plan includes a multi-track timeline editor, captions, templates, and chat editing with ChatGPT or Claude; Starter is $20/mo ($16/mo billed yearly) (tryselects.com/pricing/)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://tryselects.com/mcp/",
+      "verified_at": "2026-12-19",
+      "officialResources": {
+        "noticeTitle": "Selects MCP, Claude/Codex plugin & NLE handoff (distinct from Premiere Assistant)",
+        "noticeTitleZh": "Selects MCP、Agent 插件与 NLE 工程交接（区分独立 Premiere Assistant 插件）",
+        "regionalNotice": "Selects (tryselects.com) is Cutback's standalone AI video editor driven via Selects MCP or CutbackVideo/selects-agent-plugin, with NLE handoff to Adobe Premiere Pro, Final Cut Pro, DaVinci Resolve, and Avid; Cutback Premiere Assistant is a separate Premiere Pro plugin.",
+        "regionalNoticeZh": "Selects（tryselects.com）为 Cutback 独立 AI 视频编辑器，支持 Selects MCP 与 GitHub Agent 插件驱动，并可交接工程给 Premiere Pro、Final Cut Pro、DaVinci Resolve 与 Avid；Premiere Assistant 为其独立的 Premiere 插件。",
+        "links": [
+          {
+            "label": "Selects MCP Guide (Claude & Codex)",
+            "labelZh": "Selects MCP 接入指南（Claude / Codex）",
+            "url": "https://tryselects.com/mcp/",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Selects MCP",
+            "badgeLabelZh": "Selects MCP",
+            "detail": "Connect Claude Desktop, Claude Code, Codex, or OpenClaw to the Selects editor over MCP.",
+            "detailZh": "通过 Selects MCP 连接 Claude Desktop、Claude Code、Codex 与 OpenClaw。"
+          },
+          {
+            "label": "Selects Agent Plugin (Claude Code & Codex)",
+            "labelZh": "Selects Agent 官方插件仓库",
+            "url": "https://github.com/CutbackVideo/selects-agent-plugin",
+            "region": "global",
+            "kind": "plugin",
+            "badgeLabel": "GitHub Plugin",
+            "badgeLabelZh": "GitHub Plugin",
+            "detail": "Public plugin repo for driving Selects video editing workflows from Claude Code and Codex.",
+            "detailZh": "公开 Claude Code 与 Codex 插件仓库，用于在对话中编辑 Selects 工程。"
+          },
+          {
+            "label": "Premiere Pro Timeline Handoff",
+            "labelZh": "Premiere Pro 工程交接文档",
+            "url": "https://tryselects.com/integrations/premiere-pro/",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Premiere Pro Handoff",
+            "badgeLabelZh": "Premiere Pro Handoff",
+            "detail": "Export and continue Selects AI cuts inside Adobe Premiere Pro (distinct from Premiere Assistant).",
+            "detailZh": "将 Selects AI 初剪工程无缝交接至 Adobe Premiere Pro 精修。"
+          },
+          {
+            "label": "Selects Pricing & Free Plan",
+            "labelZh": "Selects 定价与免费档",
+            "url": "https://tryselects.com/pricing/",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Selects Pricing",
+            "badgeLabelZh": "Selects Pricing",
+            "detail": "Free $0 full editor with multi-track timeline and agent chat editing; Starter $20/mo ($16/mo annual).",
+            "detailZh": "免费 $0 完整多轨编辑器及对话剪辑；Starter $20/月（年付 $16/月）。"
+          }
+        ]
+      }
+    },
+    {
       "slug": "editframe",
       "name": "Editframe",
       "url": "https://www.editframe.com",
@@ -3926,6 +5078,95 @@
       "agent_features_since": null,
       "agent_features_source": null,
       "verified_at": "2026-11-04"
+    },
+    {
+      "slug": "eggapi",
+      "name": "EggAPI",
+      "url": "https://eggapi.ai/",
+      "pricingUrl": "https://eggapi.ai/pricing",
+      "framestackUrl": "https://framestack.tools/tools/eggapi",
+      "alternativesUrl": "https://framestack.tools/alternatives/eggapi",
+      "summary": "Unified pay-as-you-go REST API and remote Streamable HTTP MCP server (https://api.eggapi.ai/mcp) providing multi-model image and video generation (Seedance, Wan, Kling, MAGI, PixVerse) under a single prepaid balance with no subscription.",
+      "summaryZh": "EggAPI 提供按量预付费统一 REST API 与远程 Streamable HTTP MCP 服务（https://api.eggapi.ai/mcp），单密钥与单余额即可调用 Seedance、Wan、Kling、MAGI、PixVerse 等主流视频与图像模型，无月费订阅且失败任务全额退款。",
+      "categories": [
+        "video-apis",
+        "mcp-servers"
+      ],
+      "controlSurface": [
+        "mcp",
+        "api"
+      ],
+      "autonomy": "programmatic",
+      "editOps": [
+        "generate",
+        "render"
+      ],
+      "inputs": [
+        "prompt",
+        "image",
+        "video"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "usage-based",
+        "credits"
+      ],
+      "freeTier": false,
+      "apiPricing": "usage-based",
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://eggapi.ai/brand/eggapi-og-v3.png",
+        "source": "https://eggapi.ai/",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Live Streamable HTTP JSON-RPC MCP endpoint verified at https://api.eggapi.ai/mcp alongside agent workflow skills in docs (eggapi.ai/docs).",
+        "controlSurface:api": "Single API key unified REST endpoint (https://api.eggapi.ai/v1/generate) plus compatible OpenAI/fal/Replicate schemas (eggapi.ai, eggapi.ai/docs).",
+        "apiPricing": "Prepaid pay-as-you-go credit balance starting at $10 with no monthly fee; video billed per second and failed tasks refunded in full (eggapi.ai/pricing).",
+        "autonomy": "Coding agents invoke remote MCP tools to query published model pricing, submit async video jobs, and retrieve rendered outputs (eggapi.ai/docs)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://eggapi.ai/docs",
+      "verified_at": "2026-12-16",
+      "officialResources": {
+        "noticeTitle": "Unified REST API & Streamable HTTP MCP gateway",
+        "noticeTitleZh": "统一视频 REST API 与 Streamable HTTP MCP 网关",
+        "regionalNotice": "One API key and prepaid balance ($10+ pay-as-you-go, no monthly subscription) cover both the REST API and https://api.eggapi.ai/mcp for coding agents; failed tasks are refunded automatically.",
+        "regionalNoticeZh": "单密钥与预付余额（$10 起按量计费、无月租）同时通用于 REST API 与远程 MCP 端点 https://api.eggapi.ai/mcp；任务失败全额退回余额。",
+        "globalEndpoint": "https://api.eggapi.ai/mcp",
+        "links": [
+          {
+            "label": "EggAPI Documentation & MCP Setup",
+            "labelZh": "EggAPI 接口与 MCP 接入文档",
+            "url": "https://eggapi.ai/docs",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "EggAPI (eggapi.ai)",
+            "badgeLabelZh": "EggAPI (eggapi.ai)",
+            "detail": "Quickstart for REST API, compatible SDK adapters, agent skills, and remote MCP (https://api.eggapi.ai/mcp).",
+            "detailZh": "涵盖 REST API 快速入门、多平台兼容适配器、Agent Skills 与远程 MCP 接入方式。",
+            "command": "https://api.eggapi.ai/mcp"
+          },
+          {
+            "label": "EggAPI Pay-As-You-Go Pricing",
+            "labelZh": "EggAPI 按量预付费定价表",
+            "url": "https://eggapi.ai/pricing",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "EggAPI (eggapi.ai)",
+            "badgeLabelZh": "EggAPI (eggapi.ai)",
+            "detail": "Prepaid credit packs from $10 with published per-second video and per-image rates across all models.",
+            "detailZh": "$10 起充预付余额，透明公示每个视频与图像模型的按秒/按张计费单价。"
+          }
+        ]
+      }
     },
     {
       "slug": "ffmpeg-mcp",
@@ -4656,6 +5897,204 @@
       "verified_at": "2026-11-04"
     },
     {
+      "slug": "agentreel",
+      "name": "AgentReel",
+      "url": "https://agentreel.ai/",
+      "pricingUrl": "https://agentreel.ai/pricing",
+      "framestackUrl": "https://framestack.tools/tools/agentreel",
+      "alternativesUrl": "https://framestack.tools/alternatives/agentreel",
+      "summary": "AI B-roll video editor and conversational editing agent that screens hours of raw clips, matches footage to scripts, cuts captioned videos with voiceover, and exports MP4 plus editable timelines for Premiere Pro, DaVinci Resolve, and Final Cut Pro.",
+      "summaryZh": "AgentReel 是 AI B-roll 智能混剪与对话式剪辑工具：上传脚本与海量原始素材后自动筛选画面、匹配台词、配音加字幕并生成 MP4，同时支持导出 Premiere Pro、DaVinci Resolve 与 Final Cut Pro 可编辑时间线（提供免费试用及 $19.99 永久积分包）。",
+      "categories": [
+        "agent-native-editors",
+        "chat-editors",
+        "prompt-to-video"
+      ],
+      "controlSurface": [
+        "app",
+        "chat"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "b-roll",
+        "rough-cut",
+        "captions",
+        "voiceover",
+        "clipping",
+        "translate",
+        "reframe",
+        "render"
+      ],
+      "inputs": [
+        "video",
+        "script",
+        "prompt"
+      ],
+      "exports": [
+        "mp4",
+        "premiere",
+        "resolve",
+        "fcp"
+      ],
+      "hosting": [
+        "cloud",
+        "desktop"
+      ],
+      "pricingModel": [
+        "freemium",
+        "credits",
+        "subscription"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://agentreel.ai/og.png",
+        "source": "https://agentreel.ai/",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:chat": "Chat-driven editing agent pairs raw footage libraries with scripts/recordings up to 2 hours and builds captioned rough cuts (agentreel.ai, agentreel.ai/pricing).",
+        "exports:premiere": "Supports exporting editable timelines to Adobe Premiere Pro, DaVinci Resolve, and Final Cut Pro alongside rendered MP4s (agentreel.ai/pricing).",
+        "freeTier": "Free to try on docs/studio workflows, with non-expiring 100-credit packs starting at $19.99 one-time (agentreel.ai/docs, agentreel.ai/pricing)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://agentreel.ai/pricing",
+      "verified_at": "2026-12-21",
+      "officialResources": {
+        "noticeTitle": "AI B-roll editor & NLE timeline export",
+        "noticeTitleZh": "AI B-roll 混剪文档与 NLE 时间线导出",
+        "regionalNotice": "Screen raw clips against scripts or recordings up to 2 hours and export MP4 or editable timelines to Premiere Pro, DaVinci Resolve, and Final Cut Pro.",
+        "regionalNoticeZh": "自动将长达 2 小时的素材匹配至脚本，导出成品 MP4 或 Premiere Pro / DaVinci Resolve / Final Cut Pro 可编辑工程。",
+        "links": [
+          {
+            "label": "AgentReel Tool Guides & Docs",
+            "labelZh": "AgentReel 使用指南与文档",
+            "url": "https://agentreel.ai/docs",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "AgentReel Docs",
+            "badgeLabelZh": "AgentReel Docs",
+            "detail": "Guides covering AI B-roll cut, voiceover matching, talking-head cuts, and translation workflows.",
+            "detailZh": "涵盖 B-roll 混剪、配音对轨、口播精剪与多语种翻译的操作文档。"
+          },
+          {
+            "label": "AgentReel Pricing & Credit Packs",
+            "labelZh": "AgentReel 定价与不限时积分包",
+            "url": "https://agentreel.ai/pricing",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "AgentReel Pricing",
+            "badgeLabelZh": "AgentReel Pricing",
+            "detail": "Non-expiring 100-credit pack ($19.99 one-time), subscriptions, and NLE export support.",
+            "detailZh": "永不过期积分包（$19.99 一次性 / 100 积分）、订阅方案及 NLE 工程导出支持。"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "animgen",
+      "name": "AnimGen",
+      "url": "https://animgen.com/developers",
+      "pricingUrl": "https://animgen.com/pricing",
+      "framestackUrl": "https://framestack.tools/tools/animgen",
+      "alternativesUrl": "https://framestack.tools/alternatives/animgen",
+      "summary": "Developer animation API (OpenAPI 3.1) and OAuth remote MCP server enabling AI agents to turn character images and motion prompts into loopable animation clips, sprite sheets, and frame-rate-tuned MP4, WebM, or GIF exports.",
+      "summaryZh": "AnimGen 提供面向开发者的动画生成公开测试版 REST API（OpenAPI 3.1）与 OAuth 远程 MCP 服务，支持 AI Agent 根据角色图与动作提示词生成可循环片段、调整帧率切分与导出精灵图（Sprite Sheet）及 MP4 / WebM / GIF。",
+      "categories": [
+        "mcp-servers",
+        "video-apis"
+      ],
+      "controlSurface": [
+        "mcp",
+        "api",
+        "app",
+        "chat"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "generate",
+        "render"
+      ],
+      "inputs": [
+        "image",
+        "prompt"
+      ],
+      "exports": [
+        "mp4",
+        "webm",
+        "gif"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "credits",
+        "subscription"
+      ],
+      "freeTier": false,
+      "apiPricing": "credits",
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://animgen.com/og/animgen-og.png",
+        "source": "https://animgen.com/developers",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Official OAuth remote MCP (public beta) lets Claude, Codex, and Perplexity discover models, upload character images, quote credits, preview animations, and select loops (animgen.com/developers, animgen.com/docs/en/mcp/standard-workflow).",
+        "controlSurface:api": "Public Beta v1 asynchronous REST API with downloadable OpenAPI 3.1 specification (animgen.com/developers).",
+        "apiPricing": "Free $0 welcome pack includes 90 credits (valid 7 days) for generation/preview only; sprite sheets, video exports, and commercial use require Basic ($9.99/mo, 1,100 credits), Expert ($29.99/mo), or Ultra ($99.99/mo) (animgen.com/pricing)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://animgen.com/developers",
+      "verified_at": "2026-12-21",
+      "officialResources": {
+        "noticeTitle": "OAuth remote MCP & OpenAPI 3.1 character animation API",
+        "noticeTitleZh": "OAuth 远程 MCP 与 OpenAPI 3.1 角色动画接口",
+        "regionalNotice": "Free welcome credits cover generation and preview inside Studio; exporting sprite sheets, MP4/WebM/GIF loops, and commercial licensing require a paid subscription (Basic $9.99/mo+) or credit pack.",
+        "regionalNoticeZh": "注册赠送 90 积分可用于生成与预览；导出精灵图、MP4/WebM/GIF 及商用授权需订阅 Basic（$9.99/月起）或购买积分包。",
+        "links": [
+          {
+            "label": "AnimGen MCP Standard Workflow",
+            "labelZh": "AnimGen MCP 标准工作流文档",
+            "url": "https://animgen.com/docs/en/mcp/standard-workflow",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "AnimGen MCP Workflow",
+            "badgeLabelZh": "AnimGen MCP Workflow",
+            "detail": "Generate character clips, preview motion, select clean loops, and export sprite sheets at chosen FPS.",
+            "detailZh": "角色动画生成、循环帧筛选与自定义帧率导出完整流程。"
+          },
+          {
+            "label": "AnimGen Developer Center & OpenAPI 3.1",
+            "labelZh": "AnimGen 开发者中心与 OpenAPI 3.1",
+            "url": "https://animgen.com/developers",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Public API v1 (OpenAPI 3.1)",
+            "badgeLabelZh": "Public API v1 (OpenAPI 3.1)",
+            "detail": "Public beta asynchronous REST API v1 and OAuth MCP setup.",
+            "detailZh": "公开测试版异步 REST API v1 快速入门与 OAuth MCP 配置。"
+          },
+          {
+            "label": "AnimGen Pricing & Credits",
+            "labelZh": "AnimGen 定价与积分套餐",
+            "url": "https://animgen.com/pricing",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "AnimGen Pricing",
+            "badgeLabelZh": "AnimGen Pricing",
+            "detail": "90-credit preview pack (no export) and Basic ($9.99/mo), Expert ($29.99/mo), Ultra ($99.99/mo) export plans.",
+            "detailZh": "90 预览积分体验规则与 Basic（$9.99/月）等带导出授权套餐。"
+          }
+        ]
+      }
+    },
+    {
       "slug": "autopod",
       "name": "Autopod",
       "url": "https://www.autopod.fm",
@@ -4705,6 +6144,67 @@
       "agent_features_since": null,
       "agent_features_source": null,
       "verified_at": "2026-11-04"
+    },
+    {
+      "slug": "ave-online",
+      "name": "AVE Online",
+      "url": "https://www.aivideoeditor.app/online-video-editor/",
+      "pricingUrl": "https://www.aivideoeditor.app/pro/",
+      "framestackUrl": "https://framestack.tools/tools/ave-online",
+      "alternativesUrl": "https://framestack.tools/alternatives/ave-online",
+      "summary": "Browser-based AI video editor and Mac companion where you describe edits or delete words in a transcript to cut pauses, add captions, reframe, and adjust clips on a timeline—with free no-account 1080p MP4 manual exports and credit-based AI edits (no MCP or CLI).",
+      "summaryZh": "AVE Online 是一款浏览器端与 Mac 端同步的 AI 视频剪辑器，支持通过文字指令或删除逐字稿文本来剪切停顿、添加字幕与重定画幅，并在时间线上精细调整；支持免注册无水印免费手动剪辑导出 1080p MP4，AI 剪辑按积分收费（暂不提供网页 MCP 或 CLI）。",
+      "categories": [
+        "chat-editors"
+      ],
+      "controlSurface": [
+        "app",
+        "chat"
+      ],
+      "autonomy": "copilot",
+      "editOps": [
+        "rough-cut",
+        "silence-removal",
+        "captions",
+        "reframe",
+        "timeline-edit",
+        "render"
+      ],
+      "inputs": [
+        "video",
+        "prompt",
+        "transcript"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud",
+        "desktop"
+      ],
+      "pricingModel": [
+        "freemium",
+        "subscription",
+        "one-time"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://www.aivideoeditor.app/visuals/share/online-v2.jpg",
+        "source": "https://www.aivideoeditor.app/online-video-editor/",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:app": "Timeline editor in browser (and Apple Silicon Mac app) supporting manual editing and watermark-free 1080p MP4 export without creating an account (aivideoeditor.app/online-video-editor).",
+        "controlSurface:chat": "Written edit instructions and transcript word deletion generate an editable first cut on the timeline; browser chat editing only with no public web MCP or CLI (aivideoeditor.app/online-video-editor).",
+        "freeTier": "Free manual timeline editing and 1080p MP4 export with no account or watermark, plus 7-day Mac trial with 2,000 credits; AVE Pro $9.99/mo (20k credits), Pro Plus $29/mo (60k credits), Lifetime $99 one-time (aivideoeditor.app/pro)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://www.aivideoeditor.app/online-video-editor/",
+      "verified_at": "2026-12-16"
     },
     {
       "slug": "capcut",
@@ -4980,6 +6480,98 @@
       "agent_features_since": "2026-04",
       "agent_features_source": "GitHub repo created_at (agent-native project) https://github.com/xuliang2024/cutcli-cookbook",
       "verified_at": "2026-11-04"
+    },
+    {
+      "slug": "easyclippers",
+      "name": "EasyClippers",
+      "url": "https://easyclippers.com/",
+      "pricingUrl": "https://easyclippers.com/pricing",
+      "framestackUrl": "https://framestack.tools/tools/easyclippers",
+      "alternativesUrl": "https://framestack.tools/alternatives/easyclippers",
+      "summary": "Live-stream AI clipping platform and hosted Streamable HTTP MCP server (https://easyclippers.com/mcp) letting Claude, Claude Code, and ChatGPT monitor Twitch, Kick, or YouTube streams, clip vertical captioned MP4 Shorts in real time, and post after approval.",
+      "summaryZh": "EasyClippers 是实时直播 AI 切片与短视频剪辑平台，提供远程 Streamable HTTP MCP 服务器（https://easyclippers.com/mcp），让 Claude、Claude Code 与 ChatGPT 直接录制直播流、截取高光瞬间、生成带字幕竖屏 MP4 并在确认后分发（免费档每周 30 分钟）。",
+      "categories": [
+        "mcp-servers",
+        "captions-shorts"
+      ],
+      "controlSurface": [
+        "mcp",
+        "api",
+        "app",
+        "chat"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "clipping",
+        "captions",
+        "reframe",
+        "chapters",
+        "render"
+      ],
+      "inputs": [
+        "url",
+        "video"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "freemium",
+        "subscription"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://easyclippers.com/static/assets/og-home.jpg?v=13.23.15",
+        "source": "https://easyclippers.com/",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Streamable HTTP JSON-RPC MCP server verified at https://easyclippers.com/mcp (OAuth or token auth) with public Claude, Claude Code, and ChatGPT docs (easyclippers.com/guides/connect-claude-and-chatgpt).",
+        "controlSurface:app": "Monitors Twitch, Kick, YouTube, TikTok, Facebook, and X live streams to generate captioned vertical Shorts while still on air (easyclippers.com).",
+        "freeTier": "Free plan includes 30 minutes of live-stream clipping every week with no credit card required (easyclippers.com)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://easyclippers.com/guides/connect-claude-and-chatgpt",
+      "verified_at": "2026-12-21",
+      "officialResources": {
+        "noticeTitle": "Hosted live-stream clipping MCP & REST docs",
+        "noticeTitleZh": "实时直播切片 MCP 与 REST 接口文档",
+        "regionalNotice": "Connect Claude, Claude Code, or ChatGPT via OAuth or token to https://easyclippers.com/mcp to record live stream links, clip moments on demand, and post approved vertical Shorts; Free tier covers 30 min/week.",
+        "regionalNoticeZh": "支持通过 OAuth 或 Token 将 Claude、Claude Code 或 ChatGPT 接入 https://easyclippers.com/mcp，实现直播流监控与一句话切高光短片；免费档每周含 30 分钟额度。",
+        "globalEndpoint": "https://easyclippers.com/mcp",
+        "links": [
+          {
+            "label": "EasyClippers MCP & Claude/ChatGPT Guide",
+            "labelZh": "EasyClippers MCP 与多端接入指南",
+            "url": "https://easyclippers.com/guides/connect-claude-and-chatgpt",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "EasyClippers MCP & REST",
+            "badgeLabelZh": "EasyClippers MCP & REST",
+            "detail": "Official setup steps for Claude, Claude Code, ChatGPT, and REST endpoints (`https://easyclippers.com/mcp`).",
+            "detailZh": "Claude、Claude Code 与 ChatGPT 连接 https://easyclippers.com/mcp 及 REST 接口说明。",
+            "command": "https://easyclippers.com/mcp"
+          },
+          {
+            "label": "EasyClippers Stream-Hour Pricing",
+            "labelZh": "EasyClippers 按直播时长定价",
+            "url": "https://easyclippers.com/pricing",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "EasyClippers Pricing",
+            "badgeLabelZh": "EasyClippers Pricing",
+            "detail": "30-minute/week free plan and stream-hour paid plans.",
+            "detailZh": "每周 30 分钟免费档及按直播小时计费方案。"
+          }
+        ]
+      }
     },
     {
       "slug": "elevenlabs",
@@ -5280,6 +6872,108 @@
       "verified_at": "2026-12-09"
     },
     {
+      "slug": "kopi-video",
+      "name": "Kopi Video",
+      "url": "https://kopi.video/",
+      "pricingUrl": "https://kopi.video/pricing",
+      "framestackUrl": "https://framestack.tools/tools/kopi-video",
+      "alternativesUrl": "https://framestack.tools/alternatives/kopi-video",
+      "summary": "AI UGC ad remake and character-replacement studio paired with a 0-credit, no-key Read-Only Streamable HTTP MCP server (https://kopi.video/mcp) for planning e-commerce ad formats, quoting credits, checking compliance, and staging human-approved briefs.",
+      "summaryZh": "Kopi Video 是 AI 电商 UGC 广告重制与人物/商品替换工作室，提供免密钥零积分消耗的只读 Streamable HTTP MCP 服务（https://kopi.video/mcp），帮助 Agent 查询结构化广告模板、实时估算积分、校验合规并在人类批准后交由 Studio 渲染 MP4。",
+      "categories": [
+        "generative-edit",
+        "mcp-servers"
+      ],
+      "controlSurface": [
+        "mcp",
+        "app"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "generative-edit",
+        "avatar",
+        "storyboard",
+        "render"
+      ],
+      "inputs": [
+        "video",
+        "url",
+        "image",
+        "prompt"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "freemium",
+        "credits"
+      ],
+      "freeTier": true,
+      "apiPricing": "credits",
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://kopi.video/brand/og-default.png",
+        "source": "https://kopi.video/",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Live zero-credit, no-API-key Read-Only Streamable HTTP JSON-RPC 2.0 MCP at https://kopi.video/mcp for planning ad formats, live credit quotes, compliance checks, and staging approval briefs (kopi.video/mcp).",
+        "controlSurface:app": "Browser Studio performs authorized Structure Remakes, 1:1 Remakes, and presenter swaps with upfront credit quotes before rendering (kopi.video/docs/character-swap).",
+        "freeTier": "New accounts receive 150 free credits (no card, watermarked); paid credits are priced from $1.00 per 100 credits with Structure Remakes from 50 credits (kopi.video/pricing)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://kopi.video/mcp",
+      "verified_at": "2026-12-21",
+      "officialResources": {
+        "noticeTitle": "Zero-credit Read-Only MCP planner & character-swap Studio",
+        "noticeTitleZh": "零积分只读规划 MCP 与人物替换渲染工作室",
+        "regionalNotice": "Connect Claude Code, Cursor, Codex, or Windsurf to https://kopi.video/mcp with zero API key and zero autonomous credit spend; rendered Studio videos require human approval and use account credits (150 free to start).",
+        "regionalNoticeZh": "无需 API Key 即可将 Claude Code、Cursor 或 Codex 接入只读端点 https://kopi.video/mcp 规划分镜与报价，零自主扣费；最终渲染在 Studio 确认后扣减积分（新账号赠 150 积分）。",
+        "globalEndpoint": "https://kopi.video/mcp",
+        "links": [
+          {
+            "label": "Kopi Read-Only MCP Server",
+            "labelZh": "Kopi 只读规划 MCP 接入指南",
+            "url": "https://kopi.video/mcp",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Kopi Read-Only MCP",
+            "badgeLabelZh": "Kopi Read-Only MCP",
+            "detail": "Public Streamable HTTP JSON-RPC 2.0 planning endpoint with no API key required.",
+            "detailZh": "免密钥公开 Streamable HTTP JSON-RPC 2.0 广告规划端点。",
+            "command": "claude mcp add --transport http kopi-video https://kopi.video/mcp"
+          },
+          {
+            "label": "Character Swap Documentation",
+            "labelZh": "视频人物/商品替换文档",
+            "url": "https://kopi.video/docs/character-swap",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Character Swap Docs",
+            "badgeLabelZh": "Character Swap Docs",
+            "detail": "Guidelines and credit estimation for replacing speakers or products inside authorized clips.",
+            "detailZh": "授权片段内替换出镜人与手持商品的规范及积分预估说明。"
+          },
+          {
+            "label": "Kopi Video Pricing",
+            "labelZh": "Kopi Video 积分定价",
+            "url": "https://kopi.video/pricing",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Kopi Pricing",
+            "badgeLabelZh": "Kopi Pricing",
+            "detail": "150 free starter credits and per-second / per-remake credit pricing ($1.00 = 100 credits).",
+            "detailZh": "150 免费试用积分规则与按秒/按模版透明报价（$1 = 100 积分）。"
+          }
+        ]
+      }
+    },
+    {
       "slug": "moviepy",
       "name": "MoviePy",
       "url": "https://zulko.github.io/moviepy/",
@@ -5387,6 +7081,214 @@
       "agent_features_since": "2025-05",
       "agent_features_source": "https://www.mux.com",
       "verified_at": "2026-12-09"
+    },
+    {
+      "slug": "nitro-clips",
+      "name": "Nitro Clips",
+      "url": "https://nitroclips.io/",
+      "pricingUrl": "https://nitroclips.io/pricing/",
+      "framestackUrl": "https://framestack.tools/tools/nitro-clips",
+      "alternativesUrl": "https://framestack.tools/alternatives/nitro-clips",
+      "summary": "AI long-to-short clipping studio and hosted OAuth MCP server (https://mcp.nitroclips.io/mcp) enabling Claude, Codex, ChatGPT, Cursor, and VS Code to create captioned vertical MP4s, dub, remove backgrounds or silences, and generate Veo/Kling shots.",
+      "summaryZh": "Nitro Clips 是长视频转竖屏爆款剪辑平台，所有套餐均内置托管 OAuth MCP 服务（https://mcp.nitroclips.io/mcp），支持在 Claude、Codex、ChatGPT、Cursor 与 VS Code 中切分高光、加字幕、重定画幅、配音及导出 MP4。",
+      "categories": [
+        "captions-shorts",
+        "mcp-servers"
+      ],
+      "controlSurface": [
+        "mcp",
+        "app"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "clipping",
+        "captions",
+        "reframe",
+        "silence-removal",
+        "dubbing",
+        "generate",
+        "render"
+      ],
+      "inputs": [
+        "video",
+        "url",
+        "prompt"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "freemium",
+        "credits",
+        "subscription"
+      ],
+      "freeTier": true,
+      "apiPricing": "credits",
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://nitroclips.io/og-mcp.png",
+        "source": "https://nitroclips.io/mcp/",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Hosted OAuth MCP connector at https://mcp.nitroclips.io/mcp included on every plan with client configs at github.com/nitroclips/nitroclips-mcp (nitroclips.io/mcp/).",
+        "controlSurface:app": "Browser editor with interactive sample mode allowing manual adjustment of cuts, framing, captions, and MP4 exports (nitroclips.io/).",
+        "freeTier": "Starts free (~1 hour of video in the first month); non-expiring pay-as-you-go packs from $5, Pro $29/mo ($19/mo yearly), Creator $59/mo ($39/mo yearly) (nitroclips.io/pricing/)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://nitroclips.io/mcp/",
+      "verified_at": "2026-12-19",
+      "officialResources": {
+        "noticeTitle": "Hosted OAuth MCP connector & client configs",
+        "noticeTitleZh": "托管 OAuth MCP 服务与客户端配置",
+        "regionalNotice": "Hosted OAuth MCP (`https://mcp.nitroclips.io/mcp`) is included on every plan (free tier, $5+ credit packs, or monthly subscriptions) for Claude, Codex, ChatGPT, Cursor, and VS Code.",
+        "regionalNoticeZh": "全部套餐（含免费试用与 $5 起永久有效积分包）均包含托管 OAuth MCP 服务（`https://mcp.nitroclips.io/mcp`），支持 Claude、Codex、ChatGPT、Cursor 与 VS Code。",
+        "globalEndpoint": "https://mcp.nitroclips.io/mcp",
+        "links": [
+          {
+            "label": "Nitro Clips MCP Server",
+            "labelZh": "Nitro Clips MCP 文档",
+            "url": "https://nitroclips.io/mcp/",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Nitro Clips MCP",
+            "badgeLabelZh": "Nitro Clips MCP",
+            "detail": "One-click MCP setup for Claude, ChatGPT, Codex, Cursor, and VS Code (`https://mcp.nitroclips.io/mcp`).",
+            "detailZh": "面向 Claude、ChatGPT、Codex、Cursor 与 VS Code 的托管 MCP 配置说明。",
+            "command": "https://mcp.nitroclips.io/mcp"
+          },
+          {
+            "label": "Nitro Clips GitHub MCP Configs",
+            "labelZh": "Nitro Clips GitHub 配置仓库",
+            "url": "https://github.com/nitroclips/nitroclips-mcp",
+            "region": "global",
+            "kind": "plugin",
+            "badgeLabel": "GitHub MCP Docs",
+            "badgeLabelZh": "GitHub MCP Docs",
+            "detail": "Client configs and plain Markdown MCP specification repository.",
+            "detailZh": "客户端 MCP 配置文件与纯文本 Markdown 规范仓库。"
+          },
+          {
+            "label": "Nitro Clips Pricing & Credit Packs",
+            "labelZh": "Nitro Clips 定价与积分包",
+            "url": "https://nitroclips.io/pricing/",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Nitro Clips Pricing",
+            "badgeLabelZh": "Nitro Clips Pricing",
+            "detail": "Free starter allowance, non-expiring credit packs from $5, Pro ($29/mo), and Creator ($59/mo).",
+            "detailZh": "首月免费额度、$5 起永久有效按量积分包，以及 Pro（$29/月）/ Creator（$59/月）套餐。"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "openvfx",
+      "name": "OpenVFX",
+      "url": "https://openvfx.ai/",
+      "pricingUrl": "https://github.com/open-era/OpenVFX",
+      "framestackUrl": "https://framestack.tools/tools/openvfx",
+      "alternativesUrl": "https://framestack.tools/alternatives/openvfx",
+      "summary": "Zlib open-source library of 6,623+ seekable 2D and 3D visual effects for WebGL2, Canvas 2D, Three.js, Phaser, and PixiJS with a Streamable HTTP MCP server (https://openvfx.ai/mcp), search API, and standalone JS registry module.",
+      "summaryZh": "OpenVFX 是基于 Zlib 开源协议的 6,623+ 可逐帧定位 2D/3D 视觉特效库，适配 WebGL2、Canvas 2D、Three.js、Phaser 与 PixiJS；支持通过 Streamable HTTP MCP（https://openvfx.ai/mcp）、自然语言检索 API 与独立 JS 模块直接让编码 Agent 调用特效代码。",
+      "categories": [
+        "agent-skills",
+        "mcp-servers"
+      ],
+      "controlSurface": [
+        "mcp",
+        "api",
+        "cli",
+        "sdk",
+        "skill"
+      ],
+      "autonomy": "programmatic",
+      "editOps": [
+        "effects",
+        "generate",
+        "compose"
+      ],
+      "inputs": [
+        "prompt",
+        "code-ts"
+      ],
+      "exports": [
+        "json"
+      ],
+      "hosting": [
+        "open-source-self-host",
+        "cloud"
+      ],
+      "pricingModel": [
+        "free-oss"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": true,
+      "license": "Zlib",
+      "demo": {
+        "type": "og-image",
+        "url": "https://openvfx.ai/media/social.jpg",
+        "source": "https://openvfx.ai/",
+        "license": "Zlib"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Streamable HTTP MCP server verified at https://openvfx.ai/mcp alongside natural-language search API at https://openvfx.ai/api/search (openvfx.ai).",
+        "controlSurface:sdk": "Ready-made seekable TypeScript effects for WebGL2, Canvas 2D, Three.js, Phaser, and PixiJS distributed under Zlib license via github.com/open-era/OpenVFX and openvfx.ai/registry/vfx.mjs.",
+        "freeTier": "Free and Zlib open-source (github.com/open-era/OpenVFX)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://openvfx.ai/",
+      "verified_at": "2026-12-21",
+      "officialResources": {
+        "noticeTitle": "Streamable HTTP MCP & Zlib open-source 2D/3D VFX registry",
+        "noticeTitleZh": "Streamable HTTP MCP 与 Zlib 开源 2D/3D 特效代码库",
+        "regionalNotice": "Describe any explosion, magic, weather, or UI visual effect in natural language via https://openvfx.ai/mcp or https://openvfx.ai/api/search to fetch seekable TypeScript effect code (Zlib license).",
+        "regionalNoticeZh": "通过 https://openvfx.ai/mcp 或 https://openvfx.ai/api/search 用自然语言描述所需特效，即可返回可逐帧控制时间的 TypeScript/WebGL 特效代码（Zlib 开源）。",
+        "globalEndpoint": "https://openvfx.ai/mcp",
+        "links": [
+          {
+            "label": "OpenVFX MCP Endpoint & Docs",
+            "labelZh": "OpenVFX MCP 端点与文档",
+            "url": "https://openvfx.ai/mcp",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "OpenVFX MCP",
+            "badgeLabelZh": "OpenVFX MCP",
+            "detail": "Streamable HTTP MCP endpoint returning seekable 2D/3D effect code from plain-language prompts.",
+            "detailZh": "Streamable HTTP MCP 服务端点，支持自然语言检索特效片段。",
+            "command": "https://openvfx.ai/mcp"
+          },
+          {
+            "label": "OpenVFX GitHub Repository (Zlib)",
+            "labelZh": "OpenVFX GitHub 开源仓库（Zlib）",
+            "url": "https://github.com/open-era/OpenVFX",
+            "region": "global",
+            "kind": "package",
+            "badgeLabel": "GitHub (Zlib)",
+            "badgeLabelZh": "GitHub (Zlib)",
+            "detail": "Open-source TypeScript VFX catalog for WebGL2, Canvas 2D, Three.js, Phaser, and PixiJS.",
+            "detailZh": "面向 WebGL2、Canvas 2D、Three.js、Phaser 与 PixiJS 的开源特效代码仓库。",
+            "command": "curl -fsSLO https://openvfx.ai/registry/vfx.mjs"
+          },
+          {
+            "label": "OpenVFX Interactive Library",
+            "labelZh": "OpenVFX 在线特效预览库",
+            "url": "https://openvfx.ai/",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "OpenVFX Library",
+            "badgeLabelZh": "OpenVFX Library",
+            "detail": "Browse 6,623+ open-source effects and interactive playground.",
+            "detailZh": "在线试看 6,623+ 开源 2D/3D 特效。"
+          }
+        ]
+      }
     },
     {
       "slug": "palmier",
@@ -5750,6 +7652,99 @@
       "verified_at": "2026-11-04"
     },
     {
+      "slug": "shuffle",
+      "name": "Shuffle",
+      "url": "https://www.textshuffle.com/",
+      "pricingUrl": "https://www.textshuffle.com/#plans",
+      "framestackUrl": "https://framestack.tools/tools/shuffle",
+      "alternativesUrl": "https://framestack.tools/alternatives/shuffle",
+      "summary": "Agent-driven social video clipping and content studio with a hosted remote MCP server (https://app.addshuffle.com/api/v1/mcp) exposing shuffle_make_clips and shuffle_make_content for Claude, ChatGPT, Cursor, and Codex.",
+      "summaryZh": "Shuffle 提供基于托管远程 MCP（https://app.addshuffle.com/api/v1/mcp）的视频高光切分与社媒内容工作流，向 Claude、ChatGPT、Cursor 与 Codex 开放 shuffle_make_clips 与 shuffle_make_content 工具以剪出带字幕竖屏短片并协同排期发布。",
+      "categories": [
+        "mcp-servers",
+        "captions-shorts"
+      ],
+      "controlSurface": [
+        "mcp",
+        "app",
+        "chat"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "clipping",
+        "captions",
+        "reframe",
+        "generate",
+        "render"
+      ],
+      "inputs": [
+        "video",
+        "image",
+        "prompt",
+        "url"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "credits",
+        "subscription"
+      ],
+      "freeTier": false,
+      "apiPricing": "credits",
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://www.textshuffle.com/api/shuffle/share-image?v=6&kind=mcp",
+        "source": "https://www.textshuffle.com/mcp",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Hosted remote MCP server at https://app.addshuffle.com/api/v1/mcp documented with `shuffle_make_clips` and `shuffle_make_content` for Claude, ChatGPT, Cursor, and Codex (textshuffle.com/mcp).",
+        "controlSurface:app": "Web companion studio for transforming reference videos/posts into captioned clips and approving scheduled posts (textshuffle.com).",
+        "pricingModel:credits": "Credit-based video generation and $99/mo managed social plan published at textshuffle.com/#plans."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://www.textshuffle.com/mcp",
+      "verified_at": "2026-12-19",
+      "officialResources": {
+        "noticeTitle": "Remote MCP connector (shuffle_make_clips & shuffle_make_content)",
+        "noticeTitleZh": "远程 MCP 服务器（shuffle_make_clips / shuffle_make_content）",
+        "regionalNotice": "Paste https://app.addshuffle.com/api/v1/mcp into Claude, ChatGPT, Cursor, or Codex and authorize your Shuffle account to clip long videos and draft posts with permission.",
+        "regionalNoticeZh": "在 Claude、ChatGPT、Cursor 或 Codex 中添加远程 MCP 端点 https://app.addshuffle.com/api/v1/mcp 并授权账户，即可切分长视频并草拟社媒内容。",
+        "globalEndpoint": "https://app.addshuffle.com/api/v1/mcp",
+        "links": [
+          {
+            "label": "Shuffle MCP Connector Guide",
+            "labelZh": "Shuffle MCP 接入指南",
+            "url": "https://www.textshuffle.com/mcp",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Shuffle MCP",
+            "badgeLabelZh": "Shuffle MCP",
+            "detail": "Setup instructions for Claude, ChatGPT, Cursor, and Codex (`https://app.addshuffle.com/api/v1/mcp`).",
+            "detailZh": "Claude、ChatGPT、Cursor 与 Codex 接入远程 MCP 端点步骤。",
+            "command": "https://app.addshuffle.com/api/v1/mcp"
+          },
+          {
+            "label": "Shuffle Plans & Credits",
+            "labelZh": "Shuffle 套餐与积分说明",
+            "url": "https://www.textshuffle.com/#plans",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Shuffle Plans",
+            "badgeLabelZh": "Shuffle Plans",
+            "detail": "Credit usage and $99/mo managed plan overview.",
+            "detailZh": "视频生成积分规则及 $99/月托管方案。"
+          }
+        ]
+      }
+    },
+    {
       "slug": "splicekit",
       "name": "SpliceKit",
       "url": "https://github.com/elliotttate/SpliceKit",
@@ -5806,6 +7801,92 @@
       "agent_features_since": "2026-03",
       "agent_features_source": "GitHub repo created_at (agent-native project) https://github.com/elliotttate/SpliceKit",
       "verified_at": "2026-11-04"
+    },
+    {
+      "slug": "sum-video-to-text",
+      "name": "Sum Video to Text Converter",
+      "url": "https://sumtranscribe.com/video-to-text",
+      "pricingUrl": "https://sumtranscribe.com/pricing",
+      "framestackUrl": "https://framestack.tools/tools/sum-video-to-text",
+      "alternativesUrl": "https://framestack.tools/alternatives/sum-video-to-text",
+      "summary": "Cloud video transcription and subtitle editor accepting MP4, MOV, or WebM directly with timestamped playback review, SRT/VTT caption export, MCP server integration (https://sumtranscribe.com/mcp), and a $0 no-account daily free tier (1 file/day up to 30 min).",
+      "summaryZh": "Sum Video to Text Converter 支持直接上传 MP4、MOV 或 WebM 视频提取可编辑逐字稿与时间戳回听校对，导出 SRT / VTT 字幕及摘要，并配备 MCP 服务器接入；免注册每天免费转写 1 个最高 30 分钟文件。",
+      "categories": [
+        "captions-shorts",
+        "mcp-servers"
+      ],
+      "controlSurface": [
+        "app",
+        "mcp"
+      ],
+      "autonomy": "assist",
+      "editOps": [
+        "transcription",
+        "captions",
+        "summarize"
+      ],
+      "inputs": [
+        "video",
+        "audio"
+      ],
+      "exports": [
+        "json"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "freemium",
+        "subscription"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://sumtranscribe.com/opengraph-image",
+        "source": "https://sumtranscribe.com/video-to-text",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:app": "Direct MP4, MOV, and WebM upload without separate audio extraction, producing editable transcripts and timed SRT/VTT captions (sumtranscribe.com/video-to-text).",
+        "controlSurface:mcp": "Official Sum MCP Server documentation published at https://sumtranscribe.com/mcp.",
+        "freeTier": "Free $0 no-account plan covers 1 file per day up to 30 minutes per file (sumtranscribe.com/pricing)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://sumtranscribe.com/mcp",
+      "verified_at": "2026-12-21",
+      "officialResources": {
+        "noticeTitle": "Video transcript editor & Sum MCP server",
+        "noticeTitleZh": "视频逐字稿字幕导出与 Sum MCP 服务",
+        "regionalNotice": "Transcribe MP4, MOV, or WebM videos (1 file/day up to 30 min free without an account), export SRT/VTT captions, or connect agents via https://sumtranscribe.com/mcp.",
+        "regionalNoticeZh": "免注册每日可免费转写 1 个最高 30 分钟的 MP4/MOV/WebM 视频并导出 SRT/VTT 字幕，也可通过 https://sumtranscribe.com/mcp 接入 Agent。",
+        "links": [
+          {
+            "label": "Sum MCP Server",
+            "labelZh": "Sum MCP 服务说明",
+            "url": "https://sumtranscribe.com/mcp",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Sum MCP Server",
+            "badgeLabelZh": "Sum MCP Server",
+            "detail": "Connect AI assistants to Sum transcription and subtitle workflows.",
+            "detailZh": "将 AI 助手接入 Sum 音视频转写与摘要工作流。"
+          },
+          {
+            "label": "Sum Free Tier & Pricing",
+            "labelZh": "Sum 免费额度与定价",
+            "url": "https://sumtranscribe.com/pricing",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Sum Pricing",
+            "badgeLabelZh": "Sum Pricing",
+            "detail": "Free $0 tier (1 file/day up to 30 min, no account needed) and hour-based paid plans.",
+            "detailZh": "免账号每日 1 个（最高 30 分钟）免费档与按小时订阅方案。"
+          }
+        ]
+      }
     },
     {
       "slug": "swiftia",
@@ -5961,6 +8042,97 @@
       "verified_at": "2026-11-04"
     },
     {
+      "slug": "tuoyuan-ai-plugin",
+      "name": "Tuoyuan AI Plugin",
+      "url": "https://tuoyuanai.com/guides/agent-plugin",
+      "pricingUrl": "https://github.com/tuoyuan-ai/tuoyuanai-skill/blob/main/LICENSE",
+      "framestackUrl": "https://framestack.tools/tools/tuoyuan-ai-plugin",
+      "alternativesUrl": "https://framestack.tools/alternatives/tuoyuan-ai-plugin",
+      "summary": "MIT-licensed Codex, Claude Code, and Agent Skills plugin connecting to Tuoyuan AI's remote HTTP MCP server (https://tuoyuanai.com/mcp) to plan scenes, build storyboards, submit authorized image/video jobs, and package HTML treatments.",
+      "summaryZh": "拓元 AI Plugin 是基于 MIT 开源协议发布的 Codex、Claude Code 与 Agent Skills 插件，通过远程 HTTP MCP（https://tuoyuanai.com/mcp）与浏览器授权连接拓元 AI 创作平台，支持分镜故事板规划、素材上传、视频生成任务及打包 HTML 导演提案。",
+      "categories": [
+        "agent-skills",
+        "mcp-servers"
+      ],
+      "controlSurface": [
+        "mcp",
+        "skill",
+        "chat"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "storyboard",
+        "story",
+        "generate",
+        "compose"
+      ],
+      "inputs": [
+        "prompt",
+        "script",
+        "image"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "free-oss",
+        "usage-based"
+      ],
+      "freeTier": null,
+      "apiPricing": "usage-based",
+      "openSource": true,
+      "license": "MIT",
+      "demo": {
+        "type": "og-image",
+        "url": "https://tuoyuanai.com/og-image.png",
+        "source": "https://tuoyuanai.com/guides/agent-plugin",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Remote HTTP MCP endpoint documented at https://tuoyuanai.com/mcp with browser OAuth authorization (github.com/tuoyuan-ai/tuoyuanai-skill).",
+        "controlSurface:skill": "MIT-licensed plugin and skill installable via `claude plugin marketplace add tuoyuan-ai/tuoyuanai-skill`, `codex plugin marketplace add`, or `npx skills add https://github.com/tuoyuan-ai/tuoyuanai-skill --skill tuoyuanai`.",
+        "autonomy": "Agents plan scenes, manage storyboards, submit authorized video/image generation jobs, and export packaged HTML treatment ZIPs (tuoyuanai.com/guides/agent-plugin)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://github.com/tuoyuan-ai/tuoyuanai-skill",
+      "verified_at": "2026-12-19",
+      "officialResources": {
+        "noticeTitle": "MIT-licensed Codex / Claude Code plugin & remote HTTP MCP",
+        "noticeTitleZh": "MIT 开源 Codex / Claude Code 插件与远程 HTTP MCP",
+        "regionalNotice": "Plugin and skill code is MIT-licensed (`github.com/tuoyuan-ai/tuoyuanai-skill`). Connecting to `https://tuoyuanai.com/mcp` requires browser authorization with a Tuoyuan AI account, and hosted media generation may incur usage charges.",
+        "regionalNoticeZh": "插件与 Skill 代码采用 MIT 开源协议；接入 `https://tuoyuanai.com/mcp` 需完成拓元 AI 账号浏览器授权，平台侧云端音视频生成按实际用量计费。",
+        "globalEndpoint": "https://tuoyuanai.com/mcp",
+        "links": [
+          {
+            "label": "Tuoyuan AI Plugin & Skill Repo (MIT)",
+            "labelZh": "拓元 AI Plugin 开源仓库（MIT）",
+            "url": "https://github.com/tuoyuan-ai/tuoyuanai-skill",
+            "region": "global",
+            "kind": "plugin",
+            "badgeLabel": "GitHub Plugin (MIT)",
+            "badgeLabelZh": "GitHub Plugin (MIT)",
+            "detail": "Official Codex, Claude Code, and Skills CLI installation instructions.",
+            "detailZh": "支持 Codex、Claude Code 与 `npx skills add` 的安装命令与工作流说明。",
+            "command": "npx skills add https://github.com/tuoyuan-ai/tuoyuanai-skill --skill tuoyuanai"
+          },
+          {
+            "label": "Tuoyuan Plugin Usage Guide",
+            "labelZh": "拓元 Plugin 官方中文使用教程",
+            "url": "https://tuoyuanai.com/guides/agent-plugin",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Tuoyuan Guide",
+            "badgeLabelZh": "Tuoyuan Guide",
+            "detail": "Step-by-step walkthrough for connecting agents, authorizing your account, and managing video storyboards.",
+            "detailZh": "包含客户端选型、浏览器授权及视频分镜任务提交流程详解。"
+          }
+        ]
+      }
+    },
+    {
       "slug": "unofficial-davinci-mcp",
       "name": "unofficial-davinci-mcp",
       "url": "https://github.com/wassermanproductions/unofficial-davinci-mcp",
@@ -6074,6 +8246,101 @@
       "verified_at": "2026-11-04"
     },
     {
+      "slug": "videoventure",
+      "name": "VideoVenture",
+      "url": "https://www.videoventure.ai/",
+      "pricingUrl": "https://www.videoventure.ai/pricing",
+      "framestackUrl": "https://framestack.tools/tools/videoventure",
+      "alternativesUrl": "https://framestack.tools/alternatives/videoventure",
+      "summary": "Collaborative AI filmmaking studio and Streamable HTTP OAuth MCP server (https://mcp.videoventure.ai/mcp) where Codex, Claude, or Cursor agents find footage, assemble timeline drafts, preview frames, and export watermark-free 720p MP4s for free.",
+      "summaryZh": "VideoVenture 是协作式 AI 视频剪辑工作室，并提供 Streamable HTTP OAuth 远程 MCP 服务器（https://mcp.videoventure.ai/mcp），支持 Codex、Claude 与 Cursor 检索素材、组装时间线初剪并免费无水印导出 720p MP4。",
+      "categories": [
+        "mcp-servers",
+        "agent-native-editors"
+      ],
+      "controlSurface": [
+        "mcp",
+        "app",
+        "chat"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "search",
+        "rough-cut",
+        "timeline-edit",
+        "compose",
+        "generate",
+        "render"
+      ],
+      "inputs": [
+        "video",
+        "image",
+        "audio",
+        "prompt"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "freemium",
+        "credits",
+        "subscription"
+      ],
+      "freeTier": true,
+      "apiPricing": "credits",
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://www.videoventure.ai/brand/v2/og-image.jpg",
+        "source": "https://www.videoventure.ai/",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Streamable HTTP OAuth MCP server at https://mcp.videoventure.ai/mcp connects Codex, Claude, and Cursor to find footage, assemble drafts, preview frames, and render MP4s (videoventure.ai/mcp).",
+        "controlSurface:app": "Timeline builds created over MCP open in AI Studio for manual team review and revisions (videoventure.ai).",
+        "freeTier": "Free $0 forever plan includes 100 one-time credits ($1 value), zero-credit limit option for working with existing media, and watermark-free 720p Timeline & MCP exports; Creator starts at $29/mo (videoventure.ai/pricing)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://www.videoventure.ai/mcp",
+      "verified_at": "2026-12-19",
+      "officialResources": {
+        "noticeTitle": "Streamable HTTP OAuth MCP & collaborative Timeline Studio",
+        "noticeTitleZh": "Streamable HTTP OAuth MCP 与协作时间线工作室",
+        "regionalNotice": "Connect Codex, Claude, or Cursor to https://mcp.videoventure.ai/mcp (with optional zero-credit limit for existing media); Timeline and MCP MP4 exports up to 720p stay free without a watermark.",
+        "regionalNoticeZh": "将 Codex、Claude 或 Cursor 接入 https://mcp.videoventure.ai/mcp（支持零积分上限处理自有素材），最高 720p 时间线与 MCP MP4 导出免费无水印。",
+        "globalEndpoint": "https://mcp.videoventure.ai/mcp",
+        "links": [
+          {
+            "label": "VideoVenture MCP Guide & Examples",
+            "labelZh": "VideoVenture MCP 接入指南与示例",
+            "url": "https://www.videoventure.ai/mcp",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "VideoVenture (videoventure.ai)",
+            "badgeLabelZh": "VideoVenture (videoventure.ai)",
+            "detail": "Streamable HTTP OAuth setup for Codex, Claude, and Cursor (`https://mcp.videoventure.ai/mcp`).",
+            "detailZh": "Codex、Claude 与 Cursor 接入远程 Streamable HTTP MCP 指南。",
+            "command": "https://mcp.videoventure.ai/mcp"
+          },
+          {
+            "label": "VideoVenture Free Tier & Pricing",
+            "labelZh": "VideoVenture 免费档与定价",
+            "url": "https://www.videoventure.ai/pricing",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "VideoVenture (videoventure.ai)",
+            "badgeLabelZh": "VideoVenture (videoventure.ai)",
+            "detail": "$0 forever Free plan (watermark-free 720p Timeline & MCP exports + 100 credits) and Creator ($29/mo).",
+            "detailZh": "永久免费档（720p 无水印导出 + 100 初始积分）及 Creator $29/月套餐。"
+          }
+        ]
+      }
+    },
+    {
       "slug": "visla",
       "name": "Visla",
       "url": "https://www.visla.us",
@@ -6176,6 +8443,65 @@
       "agent_features_since": null,
       "agent_features_source": null,
       "verified_at": "2026-11-04"
+    },
+    {
+      "slug": "wm-ai-editor",
+      "name": "WM AI Editor",
+      "url": "https://wemaide.com/products/wm-ai-editor",
+      "pricingUrl": "https://wemaide.com/products/wm-ai-editor",
+      "framestackUrl": "https://framestack.tools/tools/wm-ai-editor",
+      "alternativesUrl": "https://framestack.tools/alternatives/wm-ai-editor",
+      "summary": "Local-first Windows and macOS desktop video editor that turns a folder of raw clips and a plain-language brief into a transcript-linked timeline draft with subtitles, framing controls, and local 9:16 or 16:9 MP4 export for a $50 one-time price.",
+      "summaryZh": "WM AI Editor 是一款本地优先运行的 Windows / macOS 桌面 AI 视频编辑器：导入多段原始素材并用自然语言描述需求，即可自动生成可编辑的逐字稿时间线初剪、字幕与构图，支持本地导出 9:16 或 16:9 MP4，采用 $50 一次性买断制（无订阅）。",
+      "categories": [
+        "chat-editors"
+      ],
+      "controlSurface": [
+        "app",
+        "chat"
+      ],
+      "autonomy": "copilot",
+      "editOps": [
+        "transcription",
+        "rough-cut",
+        "captions",
+        "reframe",
+        "timeline-edit",
+        "render"
+      ],
+      "inputs": [
+        "video",
+        "audio",
+        "prompt"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "desktop"
+      ],
+      "pricingModel": [
+        "one-time"
+      ],
+      "freeTier": false,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://wemaide.com/cases/ai-video-editor/wm-ai-editor-cover-en.webp",
+        "source": "https://wemaide.com/products/wm-ai-editor",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:chat": "Turns raw clips and a plain-language creative brief into an editable transcript-based first cut in the workspace (wemaide.com/products/wm-ai-editor).",
+        "controlSurface:app": "Local-first Windows and macOS timeline UI for refining scenes, timecodes, subtitles, framing (9:16 / 16:9), and exporting local MP4 files (wemaide.com/products/wm-ai-editor).",
+        "pricingModel:one-time": "Listed at $50 one-time purchase for Windows and macOS with no recurring subscription (wemaide.com/products/wm-ai-editor)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://wemaide.com/products/wm-ai-editor",
+      "verified_at": "2026-12-16"
     },
     {
       "slug": "24fps",
@@ -6379,6 +8705,61 @@
       "agent_features_since": "2025-05",
       "agent_features_source": "https://fal.ai",
       "verified_at": "2026-12-09"
+    },
+    {
+      "slug": "firstcut-studio",
+      "name": "FirstCut Studio",
+      "url": "https://firstcutstudio.xyz/",
+      "pricingUrl": "https://firstcutstudio.xyz/pricing",
+      "framestackUrl": "https://framestack.tools/tools/firstcut-studio",
+      "alternativesUrl": "https://framestack.tools/alternatives/firstcut-studio",
+      "summary": "Conversational cloud video editor where creators upload their own footage, search indexed moments, describe cuts and storyboard revisions in plain text, and render downloadable MP4s—starting with 1,000 free no-card credits and €19.90 / 2,000-credit packs.",
+      "summaryZh": "FirstCut Studio 是一款对话式云端视频编辑器：上传个人长素材后自动索引画面与台词，可用自然语言搜索片段、修改分镜故事板并导出高清 MP4；新账号免费赠 1,000 积分（免绑卡），后续按需购买 €19.90 / 2,000 积分包。",
+      "categories": [
+        "chat-editors"
+      ],
+      "controlSurface": [
+        "app",
+        "chat"
+      ],
+      "autonomy": "copilot",
+      "editOps": [
+        "search",
+        "rough-cut",
+        "storyboard",
+        "render"
+      ],
+      "inputs": [
+        "video",
+        "prompt"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "freemium",
+        "credits"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://firstcutstudio.xyz/og.png",
+        "source": "https://firstcutstudio.xyz/",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:chat": "Search indexed moments in raw footage, describe a cut, revise the proposed storyboard, and render MP4s or shareable links via chat (firstcutstudio.xyz).",
+        "freeTier": "1,000 free starting credits with no credit card required; pay-as-you-go 2,000-credit packs at €19.90 with transparent per-step credit quotes before rendering (firstcutstudio.xyz/pricing)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://firstcutstudio.xyz/pricing",
+      "verified_at": "2026-12-19"
     },
     {
       "slug": "google-veo",
@@ -6691,6 +9072,61 @@
       "agent_features_since": "2025-01",
       "agent_features_source": "https://lumalabs.ai",
       "verified_at": "2026-12-09"
+    },
+    {
+      "slug": "lyricfast",
+      "name": "LyricFast",
+      "url": "https://lyricfast.com/",
+      "pricingUrl": "https://lyricfast.com/pricing",
+      "framestackUrl": "https://framestack.tools/tools/lyricfast",
+      "alternativesUrl": "https://framestack.tools/alternatives/lyricfast",
+      "summary": "Dedicated web lyric-video editor that aligns uploaded recordings word-for-word to lyrics with free full-song browser previews, 11 typography motion styles, SRT/VTT/LRC/TXT caption export, and credit-based 1080p MP4 rendering in 16:9, 9:16, or 1:1.",
+      "summaryZh": "LyricFast 是一款专用的网页端 AI 歌词视频编辑器，支持上传歌曲自动逐字对轨或粘贴歌词、在浏览器免费完整预览全部动画样式，并导出 SRT/VTT/LRC/TXT 字幕及 1080p 横竖屏/方形 MP4（预览免费，导出视频按积分或月付套餐计费）。",
+      "categories": [
+        "captions-shorts"
+      ],
+      "controlSurface": [
+        "app"
+      ],
+      "autonomy": "assist",
+      "editOps": [
+        "transcription",
+        "captions",
+        "templates",
+        "render"
+      ],
+      "inputs": [
+        "audio",
+        "transcript"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "freemium",
+        "credits",
+        "subscription"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://lyricfast.com/demo-poster.jpg",
+        "source": "https://lyricfast.com/",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:app": "Dedicated web lyric-video editor aligning words to vocals with 11 lyric motion styles, hook clips, and SRT/VTT/LRC/TXT + 1080p MP4 (16:9, 9:16, 1:1) export (lyricfast.com, lyricfast.com/pricing).",
+        "freeTier": "Free $0 plan supports full-song browser preview, word-level lyric timing edits, and style testing with no payment required; Starter ($12/mo, 250 credits) and Creator ($29/mo, 800 credits) unlock MP4 exports and brand presets (lyricfast.com/pricing)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://lyricfast.com/pricing",
+      "verified_at": "2026-12-16"
     },
     {
       "slug": "manim-mcp",
@@ -7160,6 +9596,54 @@
       "verified_at": "2026-12-09"
     },
     {
+      "slug": "tago-movie",
+      "name": "Tago Movie",
+      "url": "https://tago.movie/",
+      "pricingUrl": null,
+      "framestackUrl": "https://framestack.tools/tools/tago-movie",
+      "alternativesUrl": "https://framestack.tools/alternatives/tago-movie",
+      "summary": "Agent-assisted web studio for AI short dramas and scripted sequences with reusable character/voice/scene assets, a 6-step storyboard pipeline, canvas shot refinement, subtitles, and upscaling.",
+      "summaryZh": "Tago Movie 是面向 AI 短剧与叙事短片的网页工作室，提供故事大纲、分集剧本、角色/音色/场景资产跨集复用、六步 Agent 引导流程、画布单镜头精修以及字幕与高清处理。免费注册提示赠送 300 积分，暂无公开独立定价页与导出格式说明。",
+      "categories": [
+        "generative-edit",
+        "prompt-to-video"
+      ],
+      "controlSurface": [
+        "app"
+      ],
+      "autonomy": "copilot",
+      "editOps": [
+        "story",
+        "storyboard",
+        "generate",
+        "generative-edit",
+        "captions"
+      ],
+      "inputs": [
+        "prompt",
+        "script"
+      ],
+      "exports": [],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "credits"
+      ],
+      "freeTier": null,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": null,
+      "evidence": {
+        "controlSurface:app": "Browser-based creative canvas supporting free and paid accounts with shot script, framing, and duration edits (tago.movie).",
+        "autonomy": "You bring the idea or script and the Agent guides six structured stages while users review and refine individual shots (tago.movie)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://tago.movie/",
+      "verified_at": "2026-12-12"
+    },
+    {
       "slug": "twelvelabs",
       "name": "Twelve Labs",
       "url": "https://www.twelvelabs.io",
@@ -7265,6 +9749,139 @@
       "agent_features_since": null,
       "agent_features_source": null,
       "verified_at": "2026-12-09"
+    },
+    {
+      "slug": "video-delivery-brief",
+      "name": "Video Delivery Brief",
+      "url": "https://github.com/Joshua-Stapleton/video-delivery-brief",
+      "pricingUrl": "https://github.com/Joshua-Stapleton/video-delivery-brief/blob/main/LICENSE",
+      "framestackUrl": "https://framestack.tools/tools/video-delivery-brief",
+      "alternativesUrl": "https://framestack.tools/alternatives/video-delivery-brief",
+      "summary": "Free offline Agent Skill (Codex & Claude Code) and standalone Python CLI for video delivery QA—comparing an approved cut list against exported filenames and SRT/VTT sidecars to flag missing or unexpected deliverables as CSV/JSON without uploading footage.",
+      "summaryZh": "Video Delivery Brief 是一款免费离线运行的视频交付质检 Agent Skill（支持 Codex / Claude Code）与独立 Python CLI：在无需上传或解码视频文件的前提下，自动比对剪辑清单、成品文件名及 SRT/VTT 字幕文件，输出 CSV 与 JSON 差异报告。",
+      "categories": [
+        "agent-skills"
+      ],
+      "controlSurface": [
+        "skill",
+        "cli"
+      ],
+      "autonomy": "programmatic",
+      "editOps": [
+        "selects",
+        "captions"
+      ],
+      "inputs": [
+        "json",
+        "script"
+      ],
+      "exports": [
+        "json"
+      ],
+      "hosting": [
+        "local-desktop"
+      ],
+      "pricingModel": [
+        "source-available-license"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": false,
+      "license": "Source-available",
+      "demo": null,
+      "evidence": {
+        "controlSurface:skill": "Documented Agent Skill (`skills/video-delivery-brief/SKILL.md`) and standalone Python CLI operating completely offline with zero network calls or paid product requirement (github.com/Joshua-Stapleton/video-delivery-brief).",
+        "controlSurface:cli": "Turns an approved cut list into expected-deliverables CSV and JSON QA output, flagging missing exports and SRT/VTT subtitle sidecars in synthetic handoff examples (examples/handoff/README.md)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://github.com/Joshua-Stapleton/video-delivery-brief",
+      "verified_at": "2026-12-19",
+      "officialResources": {
+        "noticeTitle": "Offline Agent Skill & Python CLI (source-available, zero uploads)",
+        "noticeTitleZh": "离线 Agent Skill 与 Python CLI（源码可见，零素材上传）",
+        "regionalNotice": "Free filename and SRT/VTT delivery checker for Codex, Claude Code, and Python. Source-available (not OSI open-source); no footage upload, account, or paid desktop app required.",
+        "regionalNoticeZh": "面向 Codex、Claude Code 与 Python 的免费交付清单与 SRT/VTT 字幕核对工具；采用源码可见许可（非开源），无需上传素材、注册账号或付费软件。",
+        "links": [
+          {
+            "label": "Video Delivery Brief GitHub Repo",
+            "labelZh": "GitHub 仓库与 Skill 文档",
+            "url": "https://github.com/Joshua-Stapleton/video-delivery-brief",
+            "region": "global",
+            "kind": "plugin",
+            "badgeLabel": "GitHub Skill & CLI",
+            "badgeLabelZh": "GitHub Skill & CLI",
+            "detail": "Offline Agent Skill (`skills/video-delivery-brief/SKILL.md`) and Python CLI documentation.",
+            "detailZh": "离线 Agent Skill 与 Python 命令行质检使用说明。"
+          },
+          {
+            "label": "Reproducible Handoff Example",
+            "labelZh": "合成交付测试示例",
+            "url": "https://github.com/Joshua-Stapleton/video-delivery-brief/tree/main/examples/handoff",
+            "region": "global",
+            "kind": "guide",
+            "badgeLabel": "Handoff Example",
+            "badgeLabelZh": "Handoff Example",
+            "detail": "Synthetic delivery test flagging missing exports, renamed clips, and missing SRT/VTT sidecars.",
+            "detailZh": "演示缺失导出文件、重命名副本及缺少 SRT/VTT 字幕文件的完整示例。"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "vimezzo-studio",
+      "name": "Vimezzo Studio",
+      "url": "https://vimezzo.com/en-us",
+      "pricingUrl": "https://vimezzo.com/en-us/pricing",
+      "framestackUrl": "https://framestack.tools/tools/vimezzo-studio",
+      "alternativesUrl": "https://framestack.tools/alternatives/vimezzo-studio",
+      "summary": "Local Mac (Apple Silicon) and Windows desktop editor that matches podcast or stream outlines to transcripts, suggests vertical clips, lets you trim and tune caption timing locally, and exports MP4s with a 3-day trial and $9.90 Founder lifetime license (regular $19).",
+      "summaryZh": "Vimezzo Studio 是一款运行于 Mac（Apple Silicon）与 Windows 本地的播客/直播切片软件：将大纲匹配至逐字稿后智能推荐片段，支持本地微调起止点与字幕时间轴并导出竖屏 MP4；提供 3 天免费试用（最多 10 次导出），Founder 买断版限时 $9.90（原价 $19）。",
+      "categories": [
+        "captions-shorts"
+      ],
+      "controlSurface": [
+        "app"
+      ],
+      "autonomy": "assist",
+      "editOps": [
+        "clipping",
+        "transcription",
+        "captions",
+        "reframe",
+        "render"
+      ],
+      "inputs": [
+        "video",
+        "audio",
+        "transcript"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "local-desktop",
+        "desktop"
+      ],
+      "pricingModel": [
+        "one-time"
+      ],
+      "freeTier": false,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://vimezzo.com/og/en-us/home-92a2b421dbbc539d.jpg",
+        "source": "https://vimezzo.com/en-us",
+        "license": "vendor-og-image"
+      },
+      "evidence": {
+        "controlSurface:app": "Native Mac (Apple Silicon) and Windows 10/11 desktop app matching outlines to transcripts, trimming suggested clips, adjusting caption timing, and exporting vertical MP4s locally (vimezzo.com/en-us).",
+        "pricingModel:one-time": "3-day free beta trial (up to 10 exports, no credit card); Founder Edition one-time lifetime license $9.90 (regularly $19) (vimezzo.com/en-us/pricing)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://vimezzo.com/en-us/pricing",
+      "verified_at": "2026-12-19"
     },
     {
       "slug": "vlog-auto-edit-skill",
@@ -7422,52 +10039,6 @@
       "agent_features_since": "2025-06",
       "agent_features_source": "https://seed.bytedance.com/en/seedance",
       "verified_at": "2026-12-09"
-    },
-    {
-      "slug": "cutback",
-      "name": "Cutback Selects",
-      "url": "https://cutback.video",
-      "pricingUrl": "https://cutback.video/pricing",
-      "framestackUrl": "https://framestack.tools/tools/cutback",
-      "alternativesUrl": "https://framestack.tools/alternatives/cutback",
-      "summary": "Headstart video edits with Selects and Premiere Assistant by Cutback. Boost productivity by 300% with automated video editing workflows. Auto-edit raw footage and multi-cam, transcribe and translate, remove silences.",
-      "categories": [
-        "nle-plugins"
-      ],
-      "controlSurface": [],
-      "autonomy": "copilot",
-      "editOps": [
-        "rough-cut",
-        "selects",
-        "silence-removal",
-        "captions"
-      ],
-      "inputs": [
-        "video"
-      ],
-      "exports": [],
-      "hosting": [
-        "desktop"
-      ],
-      "pricingModel": [
-        "subscription"
-      ],
-      "freeTier": true,
-      "apiPricing": null,
-      "openSource": false,
-      "license": null,
-      "demo": {
-        "type": "og-image",
-        "url": "https://framerusercontent.com/images/qJJy7uT9sXBRLgWerWitLFlEdc.png",
-        "source": "og:image of https://cutback.video",
-        "license": "vendor-owned; use as linked preview/fair-use attribution, do not rehost without permission"
-      },
-      "evidence": {
-        "freeTier": "Monthly Yearly (Up to 14% off) Starter $0 Start free Transcribe video max 3 /mo Edit captions Remove."
-      },
-      "agent_features_since": null,
-      "agent_features_source": null,
-      "verified_at": "2026-11-04"
     },
     {
       "slug": "mosaic",
