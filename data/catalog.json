@@ -3,10 +3,10 @@
   "syncedFrom": "local-framestack-repo",
   "syncedAt": "2026-12-24",
   "stats": {
-    "tools": 145,
+    "tools": 153,
     "hubs": 11,
     "curatedPairs": 25,
-    "comparePairs": 119
+    "comparePairs": 127
   },
   "hubs": [
     {
@@ -87,7 +87,7 @@
       "titleZh": "自动字幕·切片·横转竖",
       "keyword": "AI clip long video into shorts",
       "intro": "Autopilot tools that turn a long video, podcast or stream into captioned, reframed vertical clips — many now with APIs and MCP servers for agents.",
-      "toolCount": 27,
+      "toolCount": 28,
       "url": "https://framestack.tools/category/captions-shorts"
     },
     {
@@ -96,7 +96,7 @@
       "titleZh": "提示词成片 Agent",
       "keyword": "AI video agent from script",
       "intro": "Agents that take a prompt, script, URL or slides and assemble a full edit — scenes, B-roll, voice-over and captions — that you then refine.",
-      "toolCount": 16,
+      "toolCount": 20,
       "url": "https://framestack.tools/category/prompt-to-video"
     },
     {
@@ -105,7 +105,7 @@
       "titleZh": "生成式视频编辑",
       "keyword": "edit video with AI prompt",
       "intro": "Models and apps that change what is inside a shot — remove objects, relight, new angle, extend a clip — from a text prompt, without masks or keyframes.",
-      "toolCount": 15,
+      "toolCount": 18,
       "url": "https://framestack.tools/category/generative-edit"
     }
   ],
@@ -484,6 +484,13 @@
       "curated": false
     },
     {
+      "a": "ai-video-expander",
+      "b": "akool",
+      "slug": "ai-video-expander-vs-akool",
+      "url": "https://framestack.tools/compare/ai-video-expander-vs-akool",
+      "curated": false
+    },
+    {
       "a": "animgen",
       "b": "runway-aleph",
       "slug": "animgen-vs-runway-aleph",
@@ -680,10 +687,24 @@
       "curated": false
     },
     {
+      "a": "happywan-model",
+      "b": "akool",
+      "slug": "happywan-model-vs-akool",
+      "url": "https://framestack.tools/compare/happywan-model-vs-akool",
+      "curated": false
+    },
+    {
       "a": "hedra",
       "b": "runway-aleph",
       "slug": "hedra-vs-runway-aleph",
       "url": "https://framestack.tools/compare/hedra-vs-runway-aleph",
+      "curated": false
+    },
+    {
+      "a": "imagivid",
+      "b": "akool",
+      "slug": "imagivid-vs-akool",
+      "url": "https://framestack.tools/compare/imagivid-vs-akool",
       "curated": false
     },
     {
@@ -911,6 +932,13 @@
       "curated": false
     },
     {
+      "a": "scenemixer",
+      "b": "akool",
+      "slug": "scenemixer-vs-akool",
+      "url": "https://framestack.tools/compare/scenemixer-vs-akool",
+      "curated": false
+    },
+    {
       "a": "seedance",
       "b": "runway-aleph",
       "slug": "seedance-vs-runway-aleph",
@@ -943,6 +971,13 @@
       "b": "descript",
       "slug": "siu-vs-descript",
       "url": "https://framestack.tools/compare/siu-vs-descript",
+      "curated": false
+    },
+    {
+      "a": "social-charm",
+      "b": "opus-clip",
+      "slug": "social-charm-vs-opus-clip",
+      "url": "https://framestack.tools/compare/social-charm-vs-opus-clip",
       "curated": false
     },
     {
@@ -1002,6 +1037,13 @@
       "curated": false
     },
     {
+      "a": "tweenslopvideo",
+      "b": "akool",
+      "slug": "tweenslopvideo-vs-akool",
+      "url": "https://framestack.tools/compare/tweenslopvideo-vs-akool",
+      "curated": false
+    },
+    {
       "a": "twelvelabs",
       "b": "imgly",
       "slug": "twelvelabs-vs-imgly",
@@ -1013,6 +1055,13 @@
       "b": "eddie",
       "slug": "unofficial-davinci-mcp-vs-eddie",
       "url": "https://framestack.tools/compare/unofficial-davinci-mcp-vs-eddie",
+      "curated": false
+    },
+    {
+      "a": "uselipsync",
+      "b": "akool",
+      "slug": "uselipsync-vs-akool",
+      "url": "https://framestack.tools/compare/uselipsync-vs-akool",
       "curated": false
     },
     {
@@ -1062,6 +1111,13 @@
       "b": "opus-clip",
       "slug": "vimezzo-studio-vs-opus-clip",
       "url": "https://framestack.tools/compare/vimezzo-studio-vs-opus-clip",
+      "curated": false
+    },
+    {
+      "a": "vinano-ai",
+      "b": "akool",
+      "slug": "vinano-ai-vs-akool",
+      "url": "https://framestack.tools/compare/vinano-ai-vs-akool",
       "curated": false
     },
     {
@@ -8684,6 +8740,56 @@
       "verified_at": "2026-12-09"
     },
     {
+      "slug": "ai-video-expander",
+      "name": "AI Video Expander",
+      "url": "https://aivideoexpander.net/",
+      "pricingUrl": "https://aivideoexpander.net/pricing",
+      "framestackUrl": "https://framestack.tools/tools/ai-video-expander",
+      "alternativesUrl": "https://framestack.tools/alternatives/ai-video-expander",
+      "summary": "Browser-based video outpainting and reframing tool to turn vertical clips into widescreen or fit YouTube, Reels, and square layouts without cropping. Compare framing previews and check credit cost before rendering MP4s.",
+      "categories": [
+        "prompt-to-video"
+      ],
+      "controlSurface": [
+        "app",
+        "chat"
+      ],
+      "autonomy": "assist",
+      "editOps": [
+        "reframe",
+        "generative-edit"
+      ],
+      "inputs": [
+        "video"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "credits"
+      ],
+      "freeTier": false,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://aivideoexpander.net/og.jpg",
+        "source": "https://aivideoexpander.net/",
+        "license": "Vendor promotional asset (aivideoexpander.net)"
+      },
+      "evidence": {
+        "editOps:reframe": "Turns vertical video into widescreen or reframes clips for Reels without cropping (aivideoexpander.net).",
+        "exports:mp4": "Preview framing and estimate render cost for 480p, 720p, or 1080p MP4 outputs (aivideoexpander.net/pricing)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://aivideoexpander.net/",
+      "verified_at": "2026-12-24"
+    },
+    {
       "slug": "mcp-for-blender",
       "name": "Blender MCP",
       "url": "https://github.com/ahujasid/mcp-for-blender",
@@ -8944,6 +9050,55 @@
       "verified_at": "2026-12-09"
     },
     {
+      "slug": "happywan-model",
+      "name": "HappyWan Model",
+      "url": "https://happywanmodel.com/",
+      "pricingUrl": "https://happywanmodel.com/pricing",
+      "framestackUrl": "https://framestack.tools/tools/happywan-model",
+      "alternativesUrl": "https://framestack.tools/alternatives/happywan-model",
+      "summary": "Browser-based AI video generator creating 2 to 45 second MP4 clips with native synchronized audio in 480p, 720p, or 1080p. Supports text-to-video, first/last frame image-to-video, and reference-to-video using per-second credits.",
+      "categories": [
+        "prompt-to-video"
+      ],
+      "controlSurface": [
+        "app"
+      ],
+      "autonomy": "assist",
+      "editOps": [
+        "generate"
+      ],
+      "inputs": [
+        "prompt",
+        "image"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "credits"
+      ],
+      "freeTier": false,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://happywanmodel.com/og.jpg",
+        "source": "https://happywanmodel.com/",
+        "license": "Vendor promotional asset (happywanmodel.com)"
+      },
+      "evidence": {
+        "editOps:generate": "Creates 2 to 45 second AI video clips with native audio in 480p, 720p, or 1080p from text, first/last frames, or reference images (happywanmodel.com).",
+        "exports:mp4": "Watermark-free MP4 exports with transparent per-second credit pricing (happywanmodel.com/pricing)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://happywanmodel.com/",
+      "verified_at": "2026-12-24"
+    },
+    {
       "slug": "hedra",
       "name": "Hedra",
       "url": "https://www.hedra.com",
@@ -8993,6 +9148,56 @@
       "agent_features_since": "2025-09",
       "agent_features_source": "https://www.hedra.com",
       "verified_at": "2026-12-09"
+    },
+    {
+      "slug": "imagivid",
+      "name": "Imagivid",
+      "url": "https://imagivid.com/",
+      "pricingUrl": "https://imagivid.com/pricing",
+      "framestackUrl": "https://framestack.tools/tools/imagivid",
+      "alternativesUrl": "https://framestack.tools/alternatives/imagivid",
+      "summary": "Browser-based photo-to-video AI maker turning a still JPG, PNG, or WebP image into 5s or 10s MP4 clips with scene-matched ambient sound using selectable models (MiniMax Hailuo, Veo, Kling) and preset motion effects.",
+      "categories": [
+        "prompt-to-video"
+      ],
+      "controlSurface": [
+        "app",
+        "chat"
+      ],
+      "autonomy": "assist",
+      "editOps": [
+        "generate"
+      ],
+      "inputs": [
+        "image",
+        "prompt"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "credits"
+      ],
+      "freeTier": false,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://imagivid.com/og.png",
+        "source": "https://imagivid.com/",
+        "license": "Vendor promotional asset (imagivid.com)"
+      },
+      "evidence": {
+        "editOps:generate": "Upload one photo, describe motion or pick preset effects to generate 5s or 10s MP4 clips with sound (imagivid.com).",
+        "exports:mp4": "Credit-based pricing for 9:16 and 16:9 MP4 exports (imagivid.com/pricing)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://imagivid.com/",
+      "verified_at": "2026-12-24"
     },
     {
       "slug": "invideo",
@@ -9673,6 +9878,109 @@
       "verified_at": "2026-11-04"
     },
     {
+      "slug": "scenemixer",
+      "name": "SceneMixer",
+      "url": "https://scenemixer.com/",
+      "pricingUrl": "https://scenemixer.com/pricing/",
+      "framestackUrl": "https://framestack.tools/tools/scenemixer",
+      "alternativesUrl": "https://framestack.tools/alternatives/scenemixer",
+      "summary": "AI short drama, series, and movie maker that converts scripts or novels into storyboard shots with dialogue across live-action, anime, or cartoon styles. Edit one shot, regenerate that take, merge episodes, and export.",
+      "categories": [
+        "prompt-to-video"
+      ],
+      "controlSurface": [
+        "app",
+        "chat"
+      ],
+      "autonomy": "copilot",
+      "editOps": [
+        "storyboard",
+        "generate",
+        "story"
+      ],
+      "inputs": [
+        "script",
+        "prompt"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "credits"
+      ],
+      "freeTier": null,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://scenemixer.com/og-image.png",
+        "source": "https://scenemixer.com/",
+        "license": "Vendor promotional asset (scenemixer.com)"
+      },
+      "evidence": {
+        "editOps:storyboard": "Turns scripts or novels into storyboard episodes with consistent cast and dialogue in 15 languages (scenemixer.com).",
+        "pricingModel:credits": "Credit pricing plans published at scenemixer.com/pricing/."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://scenemixer.com/",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "social-charm",
+      "name": "Social Charm",
+      "url": "https://socialcharm.io/use-cases/video-podcast-to-clips",
+      "pricingUrl": "https://socialcharm.io/pricing",
+      "framestackUrl": "https://framestack.tools/tools/social-charm",
+      "alternativesUrl": "https://framestack.tools/alternatives/social-charm",
+      "summary": "Cloud video podcast clipping tool that extracts standalone vertical clips from episodes or links, lets you correct caption words and trim either end before downloading MP4s for clients or social channels.",
+      "categories": [
+        "captions-shorts"
+      ],
+      "controlSurface": [
+        "app"
+      ],
+      "autonomy": "assist",
+      "editOps": [
+        "clipping",
+        "captions",
+        "reframe"
+      ],
+      "inputs": [
+        "video",
+        "url"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "freemium"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://socialcharm.io/social-share-preview.png",
+        "source": "https://socialcharm.io/use-cases/video-podcast-to-clips",
+        "license": "Vendor promotional asset (socialcharm.io)"
+      },
+      "evidence": {
+        "editOps:clipping": "Upload a video podcast episode or paste a link to cut standalone vertical clips with captions (socialcharm.io/use-cases/video-podcast-to-clips).",
+        "freeTier": "Free tier listed on socialcharm.io/pricing."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://socialcharm.io/use-cases/video-podcast-to-clips",
+      "verified_at": "2026-12-24"
+    },
+    {
       "slug": "synthesia",
       "name": "Synthesia",
       "url": "https://www.synthesia.io",
@@ -9775,6 +10083,54 @@
       "verified_at": "2026-12-12"
     },
     {
+      "slug": "tweenslopvideo",
+      "name": "TweenSlopVideo",
+      "url": "https://tweenslopvideo.com/",
+      "pricingUrl": "https://tweenslopvideo.com/pricing",
+      "framestackUrl": "https://framestack.tools/tools/tweenslopvideo",
+      "alternativesUrl": "https://framestack.tools/alternatives/tweenslopvideo",
+      "summary": "Single-purpose browser editor for replacing the performer in four preset reaction clips using a single portrait photo. Renders beat-timed 720p or 1080p MP4 meme clips using paid credits; no custom video upload or public API.",
+      "categories": [
+        "generative-edit"
+      ],
+      "controlSurface": [
+        "app"
+      ],
+      "autonomy": "assist",
+      "editOps": [
+        "generative-edit"
+      ],
+      "inputs": [
+        "image"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "credits"
+      ],
+      "freeTier": false,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://img.tweenslopvideo.com/s_5x601w55202q3e/share.bc0526f03e.png",
+        "source": "https://tweenslopvideo.com/",
+        "license": "Vendor promotional asset (tweenslopvideo.com)"
+      },
+      "evidence": {
+        "editOps:generative-edit": "Turns one photo into a beat-timed reaction clip based on four preset performances (tweenslopvideo.com).",
+        "exports:mp4": "Downloads 720p or 1080p MP4 with paid credits (tweenslopvideo.com/pricing)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://tweenslopvideo.com/",
+      "verified_at": "2026-12-24"
+    },
+    {
       "slug": "twelvelabs",
       "name": "Twelve Labs",
       "url": "https://www.twelvelabs.io",
@@ -9824,6 +10180,57 @@
       "agent_features_since": null,
       "agent_features_source": null,
       "verified_at": "2026-12-09"
+    },
+    {
+      "slug": "uselipsync",
+      "name": "UseLipSync",
+      "url": "https://uselipsync.com/",
+      "pricingUrl": "https://uselipsync.com/pricing",
+      "framestackUrl": "https://framestack.tools/tools/uselipsync",
+      "alternativesUrl": "https://framestack.tools/alternatives/uselipsync",
+      "summary": "Browser-based AI lip-sync and performance recast editor. Start from a photo or existing video clip, type, upload, or record replacement audio, review credit pricing before generating, and export the resulting MP4.",
+      "categories": [
+        "generative-edit"
+      ],
+      "controlSurface": [
+        "app"
+      ],
+      "autonomy": "assist",
+      "editOps": [
+        "generative-edit",
+        "dubbing"
+      ],
+      "inputs": [
+        "image",
+        "video",
+        "audio"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "credits"
+      ],
+      "freeTier": null,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://uselipsync.com/opengraph-image?0ff498ff9e28d64f",
+        "source": "https://uselipsync.com/",
+        "license": "Vendor promotional asset (uselipsync.com)"
+      },
+      "evidence": {
+        "editOps:generative-edit": "Recast a short performance with an authorized reference image or match a single speaker mouth to replacement audio in browser (uselipsync.com).",
+        "exports:mp4": "Exports MP4 clips and shows price before generating (uselipsync.com/pricing)."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://uselipsync.com/",
+      "verified_at": "2026-12-24"
     },
     {
       "slug": "veed",
@@ -10013,6 +10420,58 @@
       "agent_features_since": "2026-12",
       "agent_features_source": "https://vimezzo.com/en-us/pricing",
       "verified_at": "2026-12-19"
+    },
+    {
+      "slug": "vinano-ai",
+      "name": "ViNano AI",
+      "url": "https://vinano.ai/",
+      "pricingUrl": "https://vinano.ai/pricing",
+      "framestackUrl": "https://framestack.tools/tools/vinano-ai",
+      "alternativesUrl": "https://framestack.tools/alternatives/vinano-ai",
+      "summary": "Cloud AI photo editing and video creation platform to edit images via natural-language prompts, animate stills into short videos, and run AI Flow templates with API mentions and freemium credits.",
+      "categories": [
+        "generative-edit"
+      ],
+      "controlSurface": [
+        "app"
+      ],
+      "autonomy": "assist",
+      "editOps": [
+        "generate",
+        "generative-edit",
+        "templates"
+      ],
+      "inputs": [
+        "image",
+        "prompt"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "freemium",
+        "credits"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://vinano.ai/images/og/vinano-home-2026-12.jpg",
+        "source": "https://vinano.ai/",
+        "license": "Vendor promotional asset (vinano.ai)"
+      },
+      "evidence": {
+        "editOps:generate": "Edit a photo with one sentence, turn it into a short video, or create from an AI Flow template (vinano.ai).",
+        "freeTier": "Freemium credits model listed on vinano.ai/pricing."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://vinano.ai/",
+      "verified_at": "2026-12-24"
     },
     {
       "slug": "vlog-auto-edit-skill",
