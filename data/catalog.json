@@ -1,12 +1,12 @@
 {
   "source": "https://framestack.tools",
   "syncedFrom": "local-framestack-repo",
-  "syncedAt": "2026-12-24",
+  "syncedAt": "2026-12-25",
   "stats": {
-    "tools": 219,
+    "tools": 225,
     "hubs": 11,
     "curatedPairs": 40,
-    "comparePairs": 185
+    "comparePairs": 190
   },
   "hubs": [
     {
@@ -33,7 +33,7 @@
       "titleZh": "剪辑 MCP 服务器",
       "keyword": "video editing MCP server",
       "intro": "MCP servers that let an AI agent operate Premiere Pro, DaVinci Resolve, CapCut, FFmpeg or a cloud editing API through typed tool calls.",
-      "toolCount": 86,
+      "toolCount": 88,
       "url": "https://framestack.tools/category/mcp-servers"
     },
     {
@@ -42,7 +42,7 @@
       "titleZh": "编程 Agent 视频技能",
       "keyword": "Claude Code video editing skill",
       "intro": "Installable skills and CLI toolkits that teach a coding agent to transcribe, cut, caption and render footage on your machine.",
-      "toolCount": 46,
+      "toolCount": 47,
       "url": "https://framestack.tools/category/agent-skills"
     },
     {
@@ -60,7 +60,7 @@
       "titleZh": "视频编辑 API 与 SDK",
       "keyword": "video editing API",
       "intro": "Cloud render APIs, embeddable editor SDKs and video-understanding APIs that a backend or agent can call to build edits at scale.",
-      "toolCount": 40,
+      "toolCount": 41,
       "url": "https://framestack.tools/category/video-apis"
     },
     {
@@ -78,7 +78,7 @@
       "titleZh": "去静音与自动粗剪",
       "keyword": "remove silence from video automatically",
       "intro": "Tools that detect silences, filler words and bad takes and produce a jump-cut rough edit in seconds, often as an editable NLE timeline.",
-      "toolCount": 13,
+      "toolCount": 14,
       "url": "https://framestack.tools/category/silence-cutters"
     },
     {
@@ -87,7 +87,7 @@
       "titleZh": "自动字幕·切片·横转竖",
       "keyword": "AI clip long video into shorts",
       "intro": "Autopilot tools that turn a long video, podcast or stream into captioned, reframed vertical clips — many now with APIs and MCP servers for agents.",
-      "toolCount": 40,
+      "toolCount": 43,
       "url": "https://framestack.tools/category/captions-shorts"
     },
     {
@@ -96,7 +96,7 @@
       "titleZh": "提示词成片 Agent",
       "keyword": "AI video agent from script",
       "intro": "Agents that take a prompt, script, URL or slides and assemble a full edit — scenes, B-roll, voice-over and captions — that you then refine.",
-      "toolCount": 29,
+      "toolCount": 31,
       "url": "https://framestack.tools/category/prompt-to-video"
     },
     {
@@ -702,9 +702,9 @@
     },
     {
       "a": "animgen",
-      "b": "runway-aleph",
-      "slug": "animgen-vs-runway-aleph",
-      "url": "https://framestack.tools/compare/animgen-vs-runway-aleph",
+      "b": "callmodels",
+      "slug": "animgen-vs-callmodels",
+      "url": "https://framestack.tools/compare/animgen-vs-callmodels",
       "curated": false
     },
     {
@@ -1387,6 +1387,20 @@
       "curated": false
     },
     {
+      "a": "sekans",
+      "b": "ghost-editor",
+      "slug": "sekans-vs-ghost-editor",
+      "url": "https://framestack.tools/compare/sekans-vs-ghost-editor",
+      "curated": false
+    },
+    {
+      "a": "short-now",
+      "b": "opus-clip",
+      "slug": "short-now-vs-opus-clip",
+      "url": "https://framestack.tools/compare/short-now-vs-opus-clip",
+      "curated": false
+    },
+    {
       "a": "shorts-studio-skills",
       "b": "claude-shorts",
       "slug": "shorts-studio-skills-vs-claude-shorts",
@@ -1419,6 +1433,13 @@
       "b": "descript",
       "slug": "siu-vs-descript",
       "url": "https://framestack.tools/compare/siu-vs-descript",
+      "curated": false
+    },
+    {
+      "a": "skillruns",
+      "b": "orkas",
+      "slug": "skillruns-vs-orkas",
+      "url": "https://framestack.tools/compare/skillruns-vs-orkas",
       "curated": false
     },
     {
@@ -1520,6 +1541,13 @@
       "curated": false
     },
     {
+      "a": "urlvideoai",
+      "b": "akool",
+      "slug": "urlvideoai-vs-akool",
+      "url": "https://framestack.tools/compare/urlvideoai-vs-akool",
+      "curated": false
+    },
+    {
       "a": "uselipsync",
       "b": "akool",
       "slug": "uselipsync-vs-akool",
@@ -1618,6 +1646,13 @@
       "curated": false
     },
     {
+      "a": "voxsave-clip-maker",
+      "b": "opus-clip",
+      "slug": "voxsave-clip-maker-vs-opus-clip",
+      "url": "https://framestack.tools/compare/voxsave-clip-maker-vs-opus-clip",
+      "curated": false
+    },
+    {
       "a": "weftcut",
       "b": "diffusion-studio",
       "slug": "weftcut-vs-diffusion-studio",
@@ -1633,9 +1668,9 @@
     },
     {
       "a": "wisecut",
-      "b": "ghost-editor",
-      "slug": "wisecut-vs-ghost-editor",
-      "url": "https://framestack.tools/compare/wisecut-vs-ghost-editor",
+      "b": "sekans",
+      "slug": "wisecut-vs-sekans",
+      "url": "https://framestack.tools/compare/wisecut-vs-sekans",
       "curated": false
     },
     {
@@ -3840,6 +3875,70 @@
       "verified_at": "2026-12-09"
     },
     {
+      "slug": "callmodels",
+      "name": "Callmodels",
+      "url": "https://callmodels.dev/",
+      "pricingUrl": "https://callmodels.dev/docs/billing",
+      "framestackUrl": "https://framestack.tools/tools/callmodels",
+      "alternativesUrl": "https://framestack.tools/alternatives/callmodels",
+      "summary": "Pay-as-you-go AI media hub and hosted OAuth 2.1 MCP server (https://mcp.callmodels.dev/mcp) connecting Claude, ChatGPT, Codex, and Cursor to synced-audio video (Seedance), image, music (Suno), and voice (Seed Audio, IndexTTS) models with no monthly subscription and zero charge on failed runs.",
+      "summaryZh": "按量付费的多模态 AI 模型平台与远程 OAuth 2.1 MCP 服务器（https://mcp.callmodels.dev/mcp），无需 API Key 或月度订阅即可在 Claude、ChatGPT、Codex 与 Cursor 中直连 Seedance 视频、Suno 音乐、Seed Audio 与 IndexTTS 语音模型；注册送 15 积分，$10 起充且生成失败 0 扣费。",
+      "categories": [
+        "mcp-servers",
+        "video-apis",
+        "prompt-to-video"
+      ],
+      "controlSurface": [
+        "mcp",
+        "api",
+        "app",
+        "chat"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "generate",
+        "dubbing",
+        "voiceover",
+        "audio-mix"
+      ],
+      "inputs": [
+        "prompt",
+        "image",
+        "audio",
+        "video"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "credits",
+        "usage-based"
+      ],
+      "freeTier": true,
+      "apiPricing": "$1 USD = 100 Credits, min top-up $10 (1,000 + 50 bonus credits on 1st top-up), 0 credits on failed runs",
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://callmodels.dev/og/default.png",
+        "source": "https://callmodels.dev/",
+        "license": "Vendor promotional asset (callmodels.dev)"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Connect Claude, ChatGPT, and Codex via the hosted OAuth 2.1 MCP endpoint at https://mcp.callmodels.dev/mcp with zero API keys.",
+        "controlSurface:api": "One shared account balance ($1 = 100 Credits) supports unlimited server-side API keys with optional daily caps, model allowlists, and post-completion billing.",
+        "autonomy": "Bring image, synced-audio video, 2-speaker podcast, voice clone, and music models into chat with exact USD and credit quotes before every run.",
+        "freeTier": "Start free with 15 Credits (no card required), then pay only as you go with no monthly subscription.",
+        "apiPricing": "Fixed rate of $1 USD = 100 Credits (min $10 top-up, never expires) with a zero-charge failure guarantee returning 100% of held credits."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://callmodels.dev/mcp",
+      "verified_at": "2026-12-25"
+    },
+    {
       "slug": "captions",
       "name": "Captions (Mirage)",
       "url": "https://www.captions.ai",
@@ -4971,6 +5070,66 @@
       "agent_features_since": null,
       "agent_features_source": null,
       "verified_at": "2026-12-09"
+    },
+    {
+      "slug": "urlvideoai",
+      "name": "urlvideoai",
+      "url": "https://urlvideoai.com/",
+      "pricingUrl": "https://urlvideoai.com/pricing",
+      "framestackUrl": "https://framestack.tools/tools/urlvideoai",
+      "alternativesUrl": "https://framestack.tools/alternatives/urlvideoai",
+      "summary": "Converts any public website or GitHub repository URL into a 12, 20, or 30-second promo video with editable music and captions or a PNG poster, with built-in MCP support so AI assistants can check credit balance, find saved projects, and generate promo videos from chat.",
+      "summaryZh": "将任意公开网页或 GitHub 仓库链接一键转化为 12/20/30 秒产品宣传视频（支持配乐与字幕调整）或 PNG 海报，并提供原生 MCP 接入，支持 AI 助手在对话中查询积分、检索历史项目并直接生成视频，支持 MP4/WebM 导出与一次性积分包。",
+      "categories": [
+        "prompt-to-video",
+        "mcp-servers"
+      ],
+      "controlSurface": [
+        "app",
+        "mcp"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "generate",
+        "captions",
+        "audio-mix",
+        "storyboard"
+      ],
+      "inputs": [
+        "url",
+        "prompt"
+      ],
+      "exports": [
+        "mp4",
+        "webm"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "credits",
+        "one-time"
+      ],
+      "freeTier": true,
+      "apiPricing": "One-time Stripe credit packs (no subscription); 5 free welcome credits after verification; 1-3 credits per DeepSeek video",
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://img.urlvideoai.com/s_6s6d1q3u700p0a/share.983aca3152.png",
+        "source": "https://urlvideoai.com/",
+        "license": "Vendor promotional asset (urlvideoai.com)"
+      },
+      "evidence": {
+        "controlSurface:mcp": "Connect your AI assistant with MCP to check your balance, find saved projects, or turn public page text into a video or poster from chat.",
+        "controlSurface:app": "Turn a public website or GitHub repository URL into a 12, 20, or 30-second promo video with editable music or a PNG poster.",
+        "exports:mp4": "Download a PNG poster or a WebM or MP4 video with saved music and volume, or share a free public link.",
+        "exports:webm": "Supports downloading generated promo videos in WebM or MP4 format directly from the browser.",
+        "freeTier": "New accounts receive 5 welcome credits once after verification with no subscription; failed requests release reserved credits."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://urlvideoai.com/#mcp",
+      "verified_at": "2026-12-25"
     },
     {
       "slug": "video-use",
@@ -6443,6 +6602,125 @@
       "verified_at": "2026-12-24"
     },
     {
+      "slug": "sekans",
+      "name": "Sekans",
+      "url": "https://sekansmedia.com/",
+      "pricingUrl": "https://sekansmedia.com/?lang=en#premium",
+      "framestackUrl": "https://framestack.tools/tools/sekans",
+      "alternativesUrl": "https://framestack.tools/alternatives/sekans",
+      "summary": "Windows 10/11 desktop AI video editor built for long recordings such as streams, gameplay, and podcasts. Automatically removes silences and pauses while keeping every cut restorable in one click, suggests highlights and chapters, adds editable word-by-word captions, and exports watermark-free on the free tier.",
+      "summaryZh": "面向长视频、直播录像、游戏实况与播客的 Windows 10/11 桌面 AI 视频剪辑软件，自动检测并剪除静音与停顿（每段删减保留原因并可一键恢复），自动提炼高光片段与章节、生成可编辑字幕，免费版支持无水印导出。",
+      "categories": [
+        "silence-cutters",
+        "captions-shorts"
+      ],
+      "controlSurface": [
+        "app"
+      ],
+      "autonomy": "autopilot",
+      "editOps": [
+        "silence-removal",
+        "captions",
+        "chapters",
+        "clipping",
+        "rough-cut",
+        "reframe"
+      ],
+      "inputs": [
+        "video",
+        "recording",
+        "media-url"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "desktop"
+      ],
+      "pricingModel": [
+        "freemium",
+        "subscription"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://sekansmedia.com/og/sekans-en.png",
+        "source": "https://sekansmedia.com/",
+        "license": "Vendor promotional asset (sekansmedia.com)"
+      },
+      "evidence": {
+        "controlSurface:app": "Hand over your footage to the Windows 10/11 desktop app and Sekans finds the best moments, trims them, and adds captions and music.",
+        "autonomy": "Watches long streams, gameplay, and podcasts end to end, removes silences and pauses while keeping every cut restorable in one click.",
+        "exports:mp4": "Exports finished videos in landscape, vertical, or square framing with editable word-by-word captions and music.",
+        "freeTier": "Offers a free desktop tier exporting without a watermark alongside paid Premium plans."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://sekansmedia.com/",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "slug": "skillruns",
+      "name": "SkillRuns",
+      "url": "https://skillruns.com/",
+      "pricingUrl": "https://skillruns.com/pricing",
+      "framestackUrl": "https://framestack.tools/tools/skillruns",
+      "alternativesUrl": "https://framestack.tools/alternatives/skillruns",
+      "summary": "Directory and live browser workbench for discovering, testing, and benchmarking AI Agent Skills (SKILL.md) for Claude Code, Cursor, Codex, and Antigravity with verified execution replays, raw AI diffs, 46 MIT open-source skills, and Pro cloud runs supporting AI MP4 video rendering.",
+      "summaryZh": "面向 Claude Code、Cursor、Codex 与 Antigravity 的 AI Agent Skills（SKILL.md）在线实测与基准回放平台，提供 71 组真实执行回放与原生 AI 对比 Diff、46 套 MIT 开源 Skill 免费下载，以及支持 AI MP4 视频渲染的云端工作台。",
+      "categories": [
+        "agent-skills"
+      ],
+      "controlSurface": [
+        "skill",
+        "app"
+      ],
+      "autonomy": "agentic",
+      "editOps": [
+        "render",
+        "storyboard",
+        "templates"
+      ],
+      "inputs": [
+        "prompt",
+        "code",
+        "url"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud",
+        "open-source-self-host"
+      ],
+      "pricingModel": [
+        "freemium",
+        "credits",
+        "subscription"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://skillruns.com/blog/replay-workbench-cover.jpg",
+        "source": "https://skillruns.com/",
+        "license": "Vendor promotional asset (skillruns.com)"
+      },
+      "evidence": {
+        "controlSurface:skill": "Discover, test online, and compare verified AI Agent Skills (SKILL.md) for Claude Code, Cursor, Codex, and Antigravity with real execution replays.",
+        "autonomy": "Runs modular AI agent skills in cloud sandboxes with verified execution traces, raw AI diffs, and automatic credit refunds on upstream failures.",
+        "exports:mp4": "Pro tier supports high-volume cloud runs, AI MP4 video rendering, and local .zip Pro Skill source bundles.",
+        "freeTier": "Inspect all 71 verified replays and benchmarks free, download 46 MIT Open-Source Skills, plus 30 welcome cloud run credits."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://skillruns.com/",
+      "verified_at": "2026-12-25"
+    },
+    {
       "slug": "submagic",
       "name": "Submagic",
       "url": "https://www.submagic.co",
@@ -6606,6 +6884,62 @@
       "agent_features_since": null,
       "agent_features_source": null,
       "verified_at": "2026-11-04"
+    },
+    {
+      "slug": "voxsave-clip-maker",
+      "name": "VoxSave Clip Maker",
+      "url": "https://en.voxsave.net/clip-maker/",
+      "pricingUrl": "https://en.voxsave.net/pricing/",
+      "framestackUrl": "https://framestack.tools/tools/voxsave-clip-maker",
+      "alternativesUrl": "https://framestack.tools/alternatives/voxsave-clip-maker",
+      "summary": "Local-first browser clip maker that turns long-video transcripts or SRT/VTT subtitles into scored Shorts moments with hooks, titles, thumbnail text, and captions. Cuts chosen clips directly in the browser as WebM without uploading your video and exports JSON/TXT clip packs with offline ffmpeg commands.",
+      "summaryZh": "本地优先的浏览器短视频切片工具，上传长视频文稿或 SRT/VTT 字幕即可生成带爆款评分、开头钩子、标题、封面文案与字幕的切片方案；视频全程留在本地设备，支持浏览器内直接剪切导出 WebM 以及含离线 ffmpeg 命令的剪辑包，免注册免费使用。",
+      "categories": [
+        "captions-shorts"
+      ],
+      "controlSurface": [
+        "app"
+      ],
+      "autonomy": "assist",
+      "editOps": [
+        "clipping",
+        "captions",
+        "summarize",
+        "selects"
+      ],
+      "inputs": [
+        "transcript",
+        "video"
+      ],
+      "exports": [
+        "webm"
+      ],
+      "hosting": [
+        "local-desktop",
+        "cloud"
+      ],
+      "pricingModel": [
+        "freemium"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://en.voxsave.net/poster.jpg",
+        "source": "https://en.voxsave.net/clip-maker/",
+        "license": "Vendor promotional asset (en.voxsave.net)"
+      },
+      "evidence": {
+        "controlSurface:app": "Paste a transcript or load .srt/.vtt subtitles in the browser to get scored Shorts moments with hooks, titles, thumbnail text, and captions.",
+        "exports:webm": "Cuts your chosen clip in the browser as WebM while your video stays on your device, and exports a JSON/TXT clip pack with ffmpeg commands.",
+        "autonomy": "Scores candidate Shorts clips with hooks, titles, captions (.srt), and ready-to-run ffmpeg commands for exact offline cuts.",
+        "freeTier": "Everything live today is free with no account needed and no watermark on downloaded clips."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://en.voxsave.net/clip-maker/",
+      "verified_at": "2026-12-25"
     },
     {
       "slug": "wayinvideo",
@@ -10952,6 +11286,61 @@
       "agent_features_since": "2026-02",
       "agent_features_source": "https://github.com/dexhunter/seedance2-skill",
       "verified_at": "2026-12-24"
+    },
+    {
+      "slug": "short-now",
+      "name": "Short.now",
+      "url": "https://short.now/",
+      "pricingUrl": "https://short.now/#pricing",
+      "framestackUrl": "https://framestack.tools/tools/short-now",
+      "alternativesUrl": "https://framestack.tools/alternatives/short-now",
+      "summary": "AI clip maker that turns long YouTube videos and podcasts into captioned 9:16 vertical Shorts automatically. Paste a link or upload footage to detect highlight moments, generate captions, and export watermark-free clips on the free tier (3 free videos upfront, then 1 per week).",
+      "summaryZh": "自动将长视频与播客转化为带字幕 9:16 竖屏短视频的 AI 切片工具，粘贴 YouTube 链接或上传视频即可自动识别高光片段、生成字幕并智能构图，免费版无水印（注册送 3 次免费视频，之后每周 1 次）。",
+      "categories": [
+        "captions-shorts"
+      ],
+      "controlSurface": [
+        "app"
+      ],
+      "autonomy": "autopilot",
+      "editOps": [
+        "clipping",
+        "captions",
+        "reframe",
+        "selects"
+      ],
+      "inputs": [
+        "video",
+        "media-url"
+      ],
+      "exports": [
+        "mp4"
+      ],
+      "hosting": [
+        "cloud"
+      ],
+      "pricingModel": [
+        "freemium",
+        "subscription"
+      ],
+      "freeTier": true,
+      "apiPricing": null,
+      "openSource": false,
+      "license": null,
+      "demo": {
+        "type": "og-image",
+        "url": "https://short.now/og-default.jpg",
+        "source": "https://short.now/",
+        "license": "Vendor promotional asset (short.now)"
+      },
+      "evidence": {
+        "controlSurface:app": "Paste a YouTube link or upload a file directly to Short.now in the web app to generate captioned vertical clips.",
+        "autonomy": "Automatically analyzes long videos and podcasts to find captivating moments, write captions, and reframe clips to 9:16.",
+        "freeTier": "Free plan includes 3 free videos upfront, then 1 every week with no watermark and no card required."
+      },
+      "agent_features_since": "2026-12",
+      "agent_features_source": "https://short.now/",
+      "verified_at": "2026-12-25"
     },
     {
       "slug": "shorts-studio-skills",
